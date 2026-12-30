@@ -1,0 +1,229 @@
+{
+  "disciplina": "matematica",
+  "questoes": [
+    {
+      "id": "Q-MAT-0017", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T03"],
+      "assunto": "Razão e proporção", "subassunto": "Razão", "dificuldade": 1,
+      "enunciado": "Em uma sala de audiências estão 12 homens e 18 mulheres. A razão entre o número de homens e o número de mulheres é",
+      "alternativas": { "A": "2/5.", "B": "3/5.", "C": "2/3.", "D": "3/2.", "E": "5/3." },
+      "correta": "C",
+      "justificativa": "Homens/mulheres = 12/18. Dividindo por 6: 2/3.",
+      "porQueErradas": {
+        "A": "2/5 = 12/30 é a razão entre homens e o total de pessoas.",
+        "B": "3/5 = 18/30 é a razão entre mulheres e o total.",
+        "D": "3/2 = 18/12 é a razão entre mulheres e homens (ordem invertida).",
+        "E": "5/3 = 30/18 é a razão entre o total e as mulheres."
+      }
+    },
+    {
+      "id": "Q-MAT-0018", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T03", "MAT-T13"],
+      "assunto": "Razão e proporção", "subassunto": "Escala", "dificuldade": 2,
+      "enunciado": "Em um mapa na escala 1:50.000, a distância entre dois fóruns é de 6 cm. A distância real entre eles é de",
+      "alternativas": { "A": "0,3 km.", "B": "3 km.", "C": "30 km.", "D": "300 km.", "E": "3.000 km." },
+      "correta": "B",
+      "justificativa": "6 × 50.000 = 300.000 cm = 3.000 m = 3 km.",
+      "porQueErradas": {
+        "A": "Dividiu 300.000 por 1.000.000 (conversão errada de cm para km).",
+        "C": "Dividiu 300.000 por 10.000 (conversão errada).",
+        "D": "Dividiu 300.000 por 1.000, como se fossem metros.",
+        "E": "3.000 é o valor em metros, não em quilômetros."
+      }
+    },
+    {
+      "id": "Q-MAT-0019", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T03"],
+      "assunto": "Razão e proporção", "subassunto": "Proporção", "dificuldade": 1,
+      "enunciado": "Na proporção x/12 = 15/20, o valor de x é",
+      "alternativas": { "A": "7.", "B": "9.", "C": "16.", "D": "17.", "E": "25." },
+      "correta": "B",
+      "justificativa": "Produto em cruz: 20x = 12 × 15 = 180, logo x = 9.",
+      "porQueErradas": {
+        "A": "Raciocínio aditivo: 20 − 15 = 5 e 12 − 5 = 7.",
+        "C": "Inverteu a segunda razão: x/12 = 20/15 → x = 16.",
+        "D": "Raciocínio aditivo: 12 + 5 = 17.",
+        "E": "Montou x/15 = 20/12 → x = 25."
+      }
+    },
+    {
+      "id": "Q-MAT-0020", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T03", "MAT-T13"],
+      "assunto": "Razão e proporção", "subassunto": "Divisão proporcional", "dificuldade": 2,
+      "enunciado": "Duas servidoras dividirão um prêmio de R$ 3.600,00 em partes diretamente proporcionais aos dias trabalhados em um mutirão: 4 dias e 5 dias. A servidora que trabalhou 5 dias receberá",
+      "alternativas": { "A": "R$ 400,00.", "B": "R$ 1.600,00.", "C": "R$ 1.800,00.", "D": "R$ 2.000,00.", "E": "R$ 2.880,00." },
+      "correta": "D",
+      "justificativa": "Total de partes: 4 + 5 = 9. Uma parte: 3.600 ÷ 9 = 400. Cinco partes: 5 × 400 = 2.000.",
+      "porQueErradas": {
+        "A": "R$ 400,00 é o valor de uma parte.",
+        "B": "R$ 1.600,00 é o que recebe a servidora que trabalhou 4 dias.",
+        "C": "Dividiu o prêmio em partes iguais.",
+        "E": "Calculou 4/5 de 3.600, confundindo a proporção com uma fração do total."
+      }
+    },
+    {
+      "id": "Q-MAT-0021", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04"],
+      "assunto": "Porcentagem", "subassunto": "Cálculo de porcentagem", "dificuldade": 1,
+      "enunciado": "Um cartório recebeu 240 processos no mês, dos quais 35% eram de família. O número de processos de família foi",
+      "alternativas": { "A": "24.", "B": "72.", "C": "84.", "D": "96.", "E": "156." },
+      "correta": "C",
+      "justificativa": "10% de 240 = 24; 30% = 72; 5% = 12; 35% = 72 + 12 = 84.",
+      "porQueErradas": {
+        "A": "24 corresponde a 10%.",
+        "B": "72 corresponde a 30%.",
+        "D": "96 corresponde a 40%.",
+        "E": "156 corresponde a 65% (os processos que não são de família)."
+      }
+    },
+    {
+      "id": "Q-MAT-0022", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04", "MAT-T13"],
+      "assunto": "Porcentagem", "subassunto": "Desconto", "dificuldade": 1,
+      "enunciado": "Um produto de R$ 250,00 foi vendido com desconto de 12%. O preço final pago foi",
+      "alternativas": { "A": "R$ 30,00.", "B": "R$ 220,00.", "C": "R$ 238,00.", "D": "R$ 262,00.", "E": "R$ 280,00." },
+      "correta": "B",
+      "justificativa": "Fator do desconto: 1 − 0,12 = 0,88. 250 × 0,88 = 220.",
+      "porQueErradas": {
+        "A": "R$ 30,00 é o valor do desconto, não o preço final.",
+        "C": "Descontou R$ 12,00 em vez de 12%.",
+        "D": "Somou R$ 12,00 ao preço.",
+        "E": "Aplicou um aumento de 12%."
+      }
+    },
+    {
+      "id": "Q-MAT-0023", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04"],
+      "assunto": "Porcentagem", "subassunto": "Aumentos sucessivos", "dificuldade": 2,
+      "enunciado": "O preço de um serviço aumentou 10% em um mês e, no mês seguinte, aumentou mais 20% sobre o novo valor. Em relação ao preço inicial, o aumento acumulado foi de",
+      "alternativas": { "A": "20%.", "B": "30%.", "C": "32%.", "D": "132%.", "E": "200%." },
+      "correta": "C",
+      "justificativa": "Fatores: 1,10 × 1,20 = 1,32. Aumento acumulado: 1,32 − 1 = 0,32 = 32%.",
+      "porQueErradas": {
+        "A": "Considerou apenas o maior dos aumentos.",
+        "B": "Somou as porcentagens, ignorando que o segundo aumento incide sobre o valor já aumentado.",
+        "D": "132% é o valor final em relação ao inicial (fator 1,32), não o aumento.",
+        "E": "Multiplicou 10 por 20."
+      }
+    },
+    {
+      "id": "Q-MAT-0024", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04"],
+      "assunto": "Porcentagem", "subassunto": "Variação percentual", "dificuldade": 2,
+      "enunciado": "O número de atendimentos diários de um setor passou de 80 para 100. A variação percentual foi de",
+      "alternativas": { "A": "0,25%.", "B": "2,5%.", "C": "20%.", "D": "25%.", "E": "125%." },
+      "correta": "D",
+      "justificativa": "Diferença: 100 − 80 = 20. Sobre o valor inicial: 20 ÷ 80 = 0,25 = 25%.",
+      "porQueErradas": {
+        "A": "Encontrou 0,25 e escreveu 0,25%, esquecendo de multiplicar por 100.",
+        "B": "Erro de vírgula na conversão de 0,25 para porcentagem.",
+        "C": "Dividiu a diferença pelo valor final (20 ÷ 100).",
+        "E": "Dividiu 100 por 80 (fator 1,25) sem subtrair o valor inicial."
+      }
+    },
+    {
+      "id": "Q-MAT-0025", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04", "MAT-T13"],
+      "assunto": "Porcentagem", "subassunto": "Porcentagem de porcentagem", "dificuldade": 2,
+      "enunciado": "Em uma turma de 40 alunos, 60% são mulheres. Dessas, 25% usam óculos. O número de mulheres que usam óculos é",
+      "alternativas": { "A": "6.", "B": "10.", "C": "14.", "D": "18.", "E": "24." },
+      "correta": "A",
+      "justificativa": "Mulheres: 0,6 × 40 = 24. Dessas, 25%: 0,25 × 24 = 6.",
+      "porQueErradas": {
+        "B": "Calculou 25% de 40 (a turma toda), ignorando “dessas”.",
+        "C": "Subtraiu as porcentagens (60% − 25% = 35%) e calculou 35% de 40.",
+        "D": "18 é o número de mulheres que não usam óculos.",
+        "E": "24 é o total de mulheres."
+      }
+    },
+    {
+      "id": "Q-MAT-0026", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04"],
+      "assunto": "Porcentagem", "subassunto": "Quanto representa", "dificuldade": 1,
+      "enunciado": "De 72 servidores convocados para um treinamento, 54 compareceram. O percentual de comparecimento foi de",
+      "alternativas": { "A": "18%.", "B": "25%.", "C": "54%.", "D": "72%.", "E": "75%." },
+      "correta": "E",
+      "justificativa": "54 ÷ 72 = 0,75 = 75%.",
+      "porQueErradas": {
+        "A": "Usou o número de ausentes (18) como se fosse porcentagem.",
+        "B": "25% é o percentual de ausentes (18 ÷ 72).",
+        "C": "Usou o número de presentes como se fosse porcentagem.",
+        "D": "Usou o total de convocados como se fosse porcentagem."
+      }
+    },
+    {
+      "id": "Q-MAT-0027", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T03", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Razão e proporção", "subassunto": "Grandezas diretamente proporcionais", "dificuldade": 1,
+      "enunciado": "Se 3 kg de um produto custam R$ 18,00, então 5 kg do mesmo produto custam",
+      "alternativas": { "A": "R$ 20,00.", "B": "R$ 30,00.", "C": "R$ 36,00.", "D": "R$ 54,00.", "E": "R$ 90,00." },
+      "correta": "B",
+      "justificativa": "1 kg custa 18 ÷ 3 = 6. Logo, 5 kg custam 5 × 6 = 30.",
+      "porQueErradas": {
+        "A": "Raciocínio aditivo: somou R$ 2,00 porque a quantidade aumentou 2 kg.",
+        "C": "Dobrou o valor, como se a quantidade tivesse dobrado.",
+        "D": "Multiplicou 18 por 3.",
+        "E": "Multiplicou 18 por 5 sem dividir por 3."
+      }
+    },
+    {
+      "id": "Q-MAT-0028", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Porcentagem", "subassunto": "Aumento", "dificuldade": 1,
+      "enunciado": "Um salário de R$ 2.500,00 recebeu reajuste de 8%. O novo salário é",
+      "alternativas": { "A": "R$ 200,00.", "B": "R$ 2.508,00.", "C": "R$ 2.520,00.", "D": "R$ 2.700,00.", "E": "R$ 4.500,00." },
+      "correta": "D",
+      "justificativa": "Fator: 1,08. 2.500 × 1,08 = 2.700.",
+      "porQueErradas": {
+        "A": "R$ 200,00 é o valor do reajuste, não o novo salário.",
+        "B": "Somou R$ 8,00 em vez de 8%.",
+        "C": "Aplicou 0,8% (fator 1,008).",
+        "E": "Usou o fator 1,8 (80%) em vez de 1,08."
+      }
+    },
+    {
+      "id": "Q-MAT-0029", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Porcentagem", "subassunto": "Descontos sucessivos", "dificuldade": 2,
+      "enunciado": "Um equipamento de R$ 500,00 teve desconto de 20% e, em seguida, um novo desconto de 10% sobre o preço já reduzido. O preço final foi",
+      "alternativas": { "A": "R$ 140,00.", "B": "R$ 350,00.", "C": "R$ 360,00.", "D": "R$ 400,00.", "E": "R$ 450,00." },
+      "correta": "C",
+      "justificativa": "500 × 0,80 = 400; 400 × 0,90 = 360.",
+      "porQueErradas": {
+        "A": "R$ 140,00 é o desconto total, não o preço final.",
+        "B": "Somou os descontos (30%) e aplicou sobre R$ 500,00.",
+        "D": "Aplicou apenas o primeiro desconto.",
+        "E": "Aplicou apenas o segundo desconto."
+      }
+    },
+    {
+      "id": "Q-MAT-0030", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T03", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Razão e proporção", "subassunto": "Escala", "dificuldade": 2,
+      "enunciado": "Em uma maquete construída na escala 1:200, a altura de um prédio é de 15 cm. A altura real do prédio é de",
+      "alternativas": { "A": "0,075 m.", "B": "0,3 m.", "C": "3 m.", "D": "15 m.", "E": "30 m." },
+      "correta": "E",
+      "justificativa": "15 × 200 = 3.000 cm = 30 m.",
+      "porQueErradas": {
+        "A": "Dividiu 15 por 200 em vez de multiplicar.",
+        "B": "Converteu 3.000 cm dividindo por 10.000.",
+        "C": "Converteu 3.000 cm dividindo por 1.000.",
+        "D": "Multiplicou por 100 em vez de 200."
+      }
+    },
+    {
+      "id": "Q-MAT-0031", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T03", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Razão e proporção", "subassunto": "Divisão proporcional", "dificuldade": 2,
+      "enunciado": "Uma quantia de R$ 1.800,00 foi dividida entre três irmãos em partes diretamente proporcionais às suas idades: 2, 3 e 4 anos. O irmão mais novo recebeu",
+      "alternativas": { "A": "R$ 400,00.", "B": "R$ 450,00.", "C": "R$ 600,00.", "D": "R$ 800,00.", "E": "R$ 900,00." },
+      "correta": "A",
+      "justificativa": "Total de partes: 2 + 3 + 4 = 9. Uma parte: 1.800 ÷ 9 = 200. O mais novo (2 partes) recebe 400.",
+      "porQueErradas": {
+        "B": "Dividiu 1.800 por 4 (a maior idade).",
+        "C": "Dividiu em partes iguais (1.800 ÷ 3).",
+        "D": "R$ 800,00 é a parte do irmão mais velho.",
+        "E": "Calculou a metade da quantia."
+      }
+    },
+    {
+      "id": "Q-MAT-0032", "categoria": "autoral", "capitulo": "MAT-C02", "topicosEdital": ["MAT-T04"], "avaliacaoFinal": true,
+      "assunto": "Porcentagem", "subassunto": "Quanto representa", "dificuldade": 1,
+      "enunciado": "De 250 processos de uma vara, 40 são urgentes. Os processos urgentes representam",
+      "alternativas": { "A": "1,6%.", "B": "4%.", "C": "6,25%.", "D": "16%.", "E": "84%." },
+      "correta": "D",
+      "justificativa": "40 ÷ 250 = 0,16 = 16%.",
+      "porQueErradas": {
+        "A": "Erro de vírgula ao converter 0,16 em porcentagem.",
+        "B": "Dividiu 40 por 1.000.",
+        "C": "Inverteu a divisão: 250 ÷ 40 = 6,25.",
+        "E": "84% é o percentual de processos não urgentes."
+      }
+    }
+  ]
+}

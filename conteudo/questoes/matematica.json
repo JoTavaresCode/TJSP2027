@@ -1,0 +1,247 @@
+{
+  "disciplina": "matematica",
+  "questoes": [
+    {
+      "id": "Q-MAT-0001", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01"],
+      "assunto": "Números reais", "subassunto": "Conjuntos numéricos", "dificuldade": 1,
+      "enunciado": "Assinale a alternativa que apresenta um número irracional.",
+      "alternativas": { "A": "0,25", "B": "−3", "C": "7/2", "D": "√9", "E": "√2" },
+      "correta": "E",
+      "justificativa": "√2 = 1,4142... tem infinitas casas decimais sem repetição e não pode ser escrito como fração de inteiros: é irracional.",
+      "porQueErradas": {
+        "A": "0,25 = 1/4: decimal finito, portanto racional.",
+        "B": "−3 é um número inteiro (e todo inteiro é racional).",
+        "C": "7/2 é uma fração de inteiros: racional.",
+        "D": "√9 = 3, que é natural (raiz exata)."
+      }
+    },
+    {
+      "id": "Q-MAT-0002", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01"],
+      "assunto": "Números reais", "subassunto": "Ordem das operações", "dificuldade": 2,
+      "enunciado": "O valor da expressão 18 − 3 × (8 − 2²) ÷ 6 é",
+      "alternativas": { "A": "1.", "B": "10.", "C": "15.", "D": "16.", "E": "60." },
+      "correta": "D",
+      "justificativa": "Parênteses com potência: 2² = 4 e 8 − 4 = 4. Multiplicação e divisão da esquerda para a direita: 3 × 4 = 12 e 12 ÷ 6 = 2. Por fim, 18 − 2 = 16.",
+      "porQueErradas": {
+        "A": "Resultado de (18 − 3 × 4) ÷ 6 = 6 ÷ 6: dividiu a expressão inteira por 6.",
+        "B": "Resultado de fazer 18 − 3 primeiro: 15 × 4 ÷ 6 = 10 (desrespeitou a ordem das operações).",
+        "C": "Resultado de considerar 2² = 2: 8 − 2 = 6; 3 × 6 ÷ 6 = 3; 18 − 3 = 15.",
+        "E": "Resultado de (18 − 3) × 4 = 60, esquecendo a divisão e a ordem das operações."
+      }
+    },
+    {
+      "id": "Q-MAT-0003", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01", "MAT-T02"],
+      "assunto": "Números reais", "subassunto": "Frações", "dificuldade": 1,
+      "enunciado": "O resultado de 2/3 + 1/4 é",
+      "alternativas": { "A": "1/6.", "B": "3/7.", "C": "3/4.", "D": "11/12.", "E": "11/7." },
+      "correta": "D",
+      "justificativa": "MMC(3, 4) = 12. 2/3 = 8/12 e 1/4 = 3/12. Somando os numeradores: 8/12 + 3/12 = 11/12.",
+      "porQueErradas": {
+        "A": "Resultado de multiplicar as frações (2/12 = 1/6) em vez de somar.",
+        "B": "Resultado de somar numeradores e denominadores: (2 + 1)/(3 + 4) — erro clássico.",
+        "C": "Resultado de somar os numeradores (3) e usar o maior denominador (4), sem converter as frações.",
+        "E": "Numerador correto (8 + 3), mas os denominadores foram somados (3 + 4)."
+      }
+    },
+    {
+      "id": "Q-MAT-0004", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01", "MAT-T13"],
+      "assunto": "Números reais", "subassunto": "Decimais em situação-problema", "dificuldade": 1,
+      "enunciado": "Uma pessoa comprou 3 cadernos de R$ 12,50 cada e 2 canetas de R$ 3,75 cada, pagando com uma nota de R$ 50,00. O troco recebido foi de",
+      "alternativas": { "A": "R$ 2,50.", "B": "R$ 5,00.", "C": "R$ 7,50.", "D": "R$ 12,50.", "E": "R$ 45,00." },
+      "correta": "B",
+      "justificativa": "Cadernos: 3 × 12,50 = 37,50. Canetas: 2 × 3,75 = 7,50. Total: 37,50 + 7,50 = 45,00. Troco: 50,00 − 45,00 = 5,00.",
+      "porQueErradas": {
+        "A": "Resultado de calcular os cadernos como R$ 40,00 (erro na multiplicação): 50 − 47,50 = 2,50.",
+        "C": "É o valor gasto com as canetas, não o troco.",
+        "D": "Resultado de esquecer as canetas: 50 − 37,50 = 12,50.",
+        "E": "É o total gasto, não o troco."
+      }
+    },
+    {
+      "id": "Q-MAT-0005", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01"],
+      "assunto": "Números reais", "subassunto": "Regra de sinais", "dificuldade": 2,
+      "enunciado": "O valor de (−4) × (+3) − (−6) ÷ (−2) é",
+      "alternativas": { "A": "−18.", "B": "−15.", "C": "−9.", "D": "9.", "E": "15." },
+      "correta": "B",
+      "justificativa": "(−4) × (+3) = −12 (sinais diferentes). (−6) ÷ (−2) = +3 (sinais iguais). Então −12 − (+3) = −12 − 3 = −15.",
+      "porQueErradas": {
+        "A": "Resultado de ignorar a divisão e fazer −12 − 6.",
+        "C": "Resultado de errar o sinal da divisão (−3): −12 − (−3) = −9.",
+        "D": "Resultado de errar o sinal do produto (+12): 12 − 3 = 9.",
+        "E": "Resultado de errar os dois sinais: 12 + 3 = 15."
+      }
+    },
+    {
+      "id": "Q-MAT-0006", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01"],
+      "assunto": "Números reais", "subassunto": "Potências e raízes", "dificuldade": 1,
+      "enunciado": "O valor de √49 + 2³ − 5⁰ é",
+      "alternativas": { "A": "9.", "B": "12.", "C": "14.", "D": "15.", "E": "56." },
+      "correta": "C",
+      "justificativa": "√49 = 7; 2³ = 2 × 2 × 2 = 8; 5⁰ = 1. Logo, 7 + 8 − 1 = 14.",
+      "porQueErradas": {
+        "A": "Resultado de trocar 2³ pelo próprio expoente 3: 7 + 3 − 1.",
+        "B": "Resultado de calcular 2³ como 2 × 3 = 6: 7 + 6 − 1.",
+        "D": "Resultado de considerar 5⁰ = 0: 7 + 8 − 0.",
+        "E": "Resultado de não extrair a raiz: 49 + 8 − 1."
+      }
+    },
+    {
+      "id": "Q-MAT-0007", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T02", "MAT-T13"],
+      "assunto": "MMC e MDC", "subassunto": "Problema de MMC", "dificuldade": 2,
+      "enunciado": "Três ônibus partem juntos de um terminal às 6h00. O primeiro volta a partir a cada 12 minutos, o segundo a cada 15 minutos e o terceiro a cada 20 minutos. Os três partirão juntos novamente, pela primeira vez, às",
+      "alternativas": { "A": "6h20.", "B": "6h47.", "C": "7h00.", "D": "10h00.", "E": "12h00." },
+      "correta": "C",
+      "justificativa": "Ciclos que voltam a coincidir → MMC. MMC(12, 15, 20) = 60 minutos = 1 hora. 6h00 + 1h = 7h00.",
+      "porQueErradas": {
+        "A": "Usou apenas o maior intervalo (20 minutos).",
+        "B": "Somou os intervalos (12 + 15 + 20 = 47 minutos), o que não indica coincidência.",
+        "D": "Usou 12 × 20 = 240 minutos (4 horas), que é múltiplo comum, mas não o menor.",
+        "E": "Usou 360 minutos (6 horas), outro múltiplo comum que não é o menor."
+      }
+    },
+    {
+      "id": "Q-MAT-0008", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T02", "MAT-T13"],
+      "assunto": "MMC e MDC", "subassunto": "Problema de MDC", "dificuldade": 2,
+      "enunciado": "Uma servidora vai montar kits iguais com 48 canetas e 72 lápis, usando todo o material e montando o maior número possível de kits. Cada kit terá",
+      "alternativas": { "A": "2 lápis.", "B": "3 lápis.", "C": "4 lápis.", "D": "6 lápis.", "E": "24 lápis." },
+      "correta": "B",
+      "justificativa": "Kits iguais, máximo de kits, sem sobra → MDC(48, 72) = 24 kits. Lápis por kit: 72 ÷ 24 = 3.",
+      "porQueErradas": {
+        "A": "2 é o número de canetas por kit (48 ÷ 24), não de lápis.",
+        "C": "Resultado de usar 18 kits, que não dividem 48 em partes iguais.",
+        "D": "Resultado de usar 12 kits (divisor comum, mas não o maior): 72 ÷ 12 = 6.",
+        "E": "24 é o número de kits (o MDC), não a quantidade de lápis em cada um."
+      }
+    },
+    {
+      "id": "Q-MAT-0009", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T02"],
+      "assunto": "MMC e MDC", "subassunto": "Cálculo de MMC e MDC", "dificuldade": 2,
+      "enunciado": "Sobre os números 18 e 24, é correto afirmar que",
+      "alternativas": {
+        "A": "o MDC é 3 e o MMC é 432.",
+        "B": "o MDC é 6 e o MMC é 144.",
+        "C": "o MDC é 2 e o MMC é 72.",
+        "D": "o MDC é 12 e o MMC é 36.",
+        "E": "o MDC é 6 e o MMC é 72."
+      },
+      "correta": "E",
+      "justificativa": "18 = 2 × 3² e 24 = 2³ × 3. MDC = 2 × 3 = 6. MMC = 2³ × 3² = 72. Conferência: 6 × 72 = 432 = 18 × 24.",
+      "porQueErradas": {
+        "A": "3 é divisor comum, mas não o maior; 432 é o produto 18 × 24, não o menor múltiplo comum.",
+        "B": "O MDC está certo, mas 144 é múltiplo comum e não o menor.",
+        "C": "2 é divisor comum, mas não o maior.",
+        "D": "12 não divide 18; e 36 não é múltiplo de 24."
+      }
+    },
+    {
+      "id": "Q-MAT-0010", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01"],
+      "assunto": "Números reais", "subassunto": "Comparação de frações e decimais", "dificuldade": 2,
+      "enunciado": "Os números 0,5; 2/5; 0,45 e 3/8, colocados em ordem crescente, ficam:",
+      "alternativas": {
+        "A": "3/8 < 2/5 < 0,45 < 0,5",
+        "B": "2/5 < 3/8 < 0,45 < 0,5",
+        "C": "0,45 < 0,5 < 2/5 < 3/8",
+        "D": "3/8 < 0,45 < 2/5 < 0,5",
+        "E": "0,5 < 0,45 < 2/5 < 3/8"
+      },
+      "correta": "A",
+      "justificativa": "Convertendo para decimais: 3/8 = 0,375; 2/5 = 0,4; 0,45; 0,5. Em ordem crescente: 0,375 < 0,4 < 0,45 < 0,5.",
+      "porQueErradas": {
+        "B": "2/5 = 0,4 é maior que 3/8 = 0,375.",
+        "C": "Colocou os decimais antes das frações sem convertê-las.",
+        "D": "0,45 é maior que 2/5 = 0,40.",
+        "E": "0,5 é o maior dos quatro números e não pode ser o primeiro numa ordem crescente."
+      }
+    },
+    {
+      "id": "Q-MAT-0011", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01"], "avaliacaoFinal": true,
+      "assunto": "Números reais", "subassunto": "Decimais e frações", "dificuldade": 2,
+      "enunciado": "O valor de 2,5 × 0,4 + 3/4 é",
+      "alternativas": { "A": "0,85.", "B": "1,00.", "C": "1,75.", "D": "2,875.", "E": "3,65." },
+      "correta": "C",
+      "justificativa": "Multiplicação primeiro: 2,5 × 0,4 = 1 (25 × 4 = 100, com 2 casas decimais = 1,00). 3/4 = 0,75. Soma: 1 + 0,75 = 1,75.",
+      "porQueErradas": {
+        "A": "Resultado de errar a vírgula (2,5 × 0,4 = 0,10): 0,10 + 0,75.",
+        "B": "Resultado de esquecer a fração 3/4.",
+        "D": "Resultado de somar antes de multiplicar: 2,5 × (0,4 + 0,75).",
+        "E": "Resultado de somar todos os números: 2,5 + 0,4 + 0,75."
+      }
+    },
+    {
+      "id": "Q-MAT-0012", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T02"], "avaliacaoFinal": true,
+      "assunto": "MMC e MDC", "subassunto": "Cálculo de MMC", "dificuldade": 1,
+      "enunciado": "O mínimo múltiplo comum de 4, 6 e 10 é",
+      "alternativas": { "A": "12.", "B": "20.", "C": "30.", "D": "60.", "E": "240." },
+      "correta": "D",
+      "justificativa": "Fatoração simultânea: 4, 6, 10 ÷ 2 → 2, 3, 5 ÷ 2 → 1, 3, 5 ÷ 3 → 1, 1, 5 ÷ 5 → 1, 1, 1. MMC = 2 × 2 × 3 × 5 = 60.",
+      "porQueErradas": {
+        "A": "É o MMC apenas de 4 e 6; não é múltiplo de 10.",
+        "B": "É o MMC apenas de 4 e 10; não é múltiplo de 6.",
+        "C": "É o MMC apenas de 6 e 10; não é múltiplo de 4.",
+        "E": "É o produto 4 × 6 × 10: múltiplo comum, mas não o menor."
+      }
+    },
+    {
+      "id": "Q-MAT-0013", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T02", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "MMC e MDC", "subassunto": "Problema de MDC", "dificuldade": 2,
+      "enunciado": "Duas faixas de tecido, com 90 cm e 120 cm, serão cortadas em pedaços de mesmo comprimento, o maior possível, sem sobras. Cada pedaço terá",
+      "alternativas": { "A": "5 cm.", "B": "10 cm.", "C": "15 cm.", "D": "20 cm.", "E": "30 cm." },
+      "correta": "E",
+      "justificativa": "Pedaços iguais, maior tamanho possível, sem sobras → MDC(90, 120). 120 ÷ 90 = 1, resto 30; 90 ÷ 30 = 3, resto 0. MDC = 30 cm.",
+      "porQueErradas": {
+        "A": "5 cm divide as duas faixas, mas não é o maior comprimento possível.",
+        "B": "10 cm divide as duas faixas, mas não é o maior comprimento possível.",
+        "C": "15 cm divide as duas faixas, mas não é o maior comprimento possível.",
+        "D": "20 cm não divide 90 cm em partes iguais (sobrariam 10 cm)."
+      }
+    },
+    {
+      "id": "Q-MAT-0014", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01"], "avaliacaoFinal": true,
+      "assunto": "Números reais", "subassunto": "Potências com base negativa", "dificuldade": 2,
+      "enunciado": "O valor de (−2)³ + (−3)² é",
+      "alternativas": { "A": "−17.", "B": "−12.", "C": "−1.", "D": "1.", "E": "17." },
+      "correta": "D",
+      "justificativa": "(−2)³ = (−2) × (−2) × (−2) = −8 (expoente ímpar). (−3)² = (−3) × (−3) = 9 (expoente par). −8 + 9 = 1.",
+      "porQueErradas": {
+        "A": "Considerou (−3)² = −9: −8 − 9.",
+        "B": "Multiplicou a base pelo expoente: (−2) × 3 + (−3) × 2 = −6 − 6.",
+        "C": "Considerou (−2)³ = 8 e (−3)² = −9: 8 − 9.",
+        "E": "Ignorou os sinais: 8 + 9."
+      }
+    },
+    {
+      "id": "Q-MAT-0015", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01"], "avaliacaoFinal": true,
+      "assunto": "Números reais", "subassunto": "Conjuntos numéricos", "dificuldade": 1,
+      "enunciado": "Sobre os conjuntos numéricos, é correto afirmar que",
+      "alternativas": {
+        "A": "todo número natural é inteiro, todo inteiro é racional, e racionais e irracionais formam juntos os números reais.",
+        "B": "todo número racional é inteiro.",
+        "C": "o número 0,333... é irracional, porque tem infinitas casas decimais.",
+        "D": "toda raiz quadrada é um número irracional.",
+        "E": "os números negativos não pertencem ao conjunto dos números reais."
+      },
+      "correta": "A",
+      "justificativa": "ℕ ⊂ ℤ ⊂ ℚ, e ℝ é a união de ℚ com os irracionais. É a organização dos conjuntos numéricos.",
+      "porQueErradas": {
+        "B": "Falso: 1/2 é racional e não é inteiro.",
+        "C": "Falso: 0,333... é dízima periódica (as casas se repetem) e vale 1/3, portanto é racional.",
+        "D": "Falso: √25 = 5 é natural. Só são irracionais as raízes não exatas.",
+        "E": "Falso: os negativos são inteiros e, portanto, reais."
+      }
+    },
+    {
+      "id": "Q-MAT-0016", "categoria": "autoral", "capitulo": "MAT-C01", "topicosEdital": ["MAT-T01", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Números reais", "subassunto": "Frações em situação-problema", "dificuldade": 3,
+      "enunciado": "Ana tinha R$ 120,00. Gastou 1/3 desse valor no mercado e, depois, 1/4 do que sobrou na farmácia. Restaram a Ana",
+      "alternativas": { "A": "R$ 30,00.", "B": "R$ 50,00.", "C": "R$ 60,00.", "D": "R$ 70,00.", "E": "R$ 80,00." },
+      "correta": "C",
+      "justificativa": "Mercado: 1/3 de 120 = 40; sobraram 80. Farmácia: 1/4 de 80 = 20; sobraram 80 − 20 = 60.",
+      "porQueErradas": {
+        "A": "R$ 30,00 é 1/4 de 120: calculou o gasto da farmácia sobre o valor inicial.",
+        "B": "Calculou 1/4 sobre o valor inicial (30) em vez de sobre o que sobrou: 120 − 40 − 30.",
+        "D": "R$ 70,00 é o gasto total com o erro anterior (40 + 30), não o que restou.",
+        "E": "Descontou apenas o gasto no mercado."
+      }
+    }
+  ]
+}

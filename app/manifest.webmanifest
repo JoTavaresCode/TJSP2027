@@ -1,0 +1,12 @@
+{
+  "name": "TJSP Aprovação 2027",
+  "short_name": "TJSP 2027",
+  "description": "Plataforma offline de preparação para Escrevente Técnico Judiciário. Material independente.",
+  "lang": "pt-BR",
+  "start_url": "./index.html#/inicio",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#1b2a4a",
+  "icons": [{ "src": "assets/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

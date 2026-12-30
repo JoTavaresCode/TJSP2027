@@ -1,0 +1,246 @@
+{
+  "id": "RED-C03",
+  "disciplina": "redacao",
+  "numero": 3,
+  "titulo": "Como identificar o problema apresentado",
+  "topicosEdital": ["RED-T02"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. As propostas de redação, os textos de apoio, os exemplos e as questões foram criados para fins didáticos e não reproduzem propostas de provas reais.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Cap. XI, item 7.1, “a” (tema) e “b” (estrutura e coerência: posicionamento claro, compreensão dos textos de apoio, desenvolvimento dos argumentos).",
+    "Sequência: tema (RED-C02) → problema (RED-C03) → tese (RED-C04)."
+  ],
+  "textos": [
+    {
+      "id": "TXT-RED-P2-FRASE",
+      "titulo": "Proposta de treino 2 — Frase temática",
+      "genero": "Proposta de redação (autoral)",
+      "autoria": "Proposta autoral criada para treino. Não reproduz proposta de prova real.",
+      "paragrafos": [
+        "Com base nos textos a seguir e em seus conhecimentos, escreva um texto dissertativo-argumentativo, em norma-padrão da língua portuguesa, sobre o tema:",
+        "**Os desafios para combater o isolamento social de idosos no Brasil**"
+      ]
+    },
+    {
+      "id": "TXT-RED-P2-T1",
+      "titulo": "Proposta 2 — Texto I",
+      "genero": "Texto de apoio (expositivo)",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "A população brasileira está envelhecendo, e cresce o número de idosos que moram sozinhos. Famílias menores, filhos que trabalham longe e bairros pensados para carros, e não para pedestres, tornam mais difícil que pessoas mais velhas mantenham uma rotina de encontros. O isolamento prolongado costuma estar associado a tristeza, perda de autonomia e piora da saúde."
+      ]
+    },
+    {
+      "id": "TXT-RED-P2-T2",
+      "titulo": "Proposta 2 — Texto II",
+      "genero": "Texto de apoio (depoimento fictício)",
+      "autoria": "Depoimento fictício, criado para fins didáticos.",
+      "paragrafos": [
+        "“Depois que me aposentei e minha esposa faleceu, os dias ficaram compridos. Meus filhos ligam, mas moram longe. O centro de convivência mais próximo fica a duas conduções daqui, e a calçada até o ponto de ônibus é toda esburacada.” — Sr. Osvaldo, 78 anos (personagem fictício)."
+      ]
+    },
+    {
+      "id": "TXT-RED-P2-T3",
+      "titulo": "Proposta 2 — Texto III",
+      "genero": "Texto de apoio (opinião)",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "A tecnologia pode aproximar avós e netos por meio de chamadas de vídeo. Para muitos idosos, porém, o celular é mais uma barreira do que uma ponte: aplicativos confusos, golpes frequentes e a falta de alguém com paciência para ensinar transformam a ferramenta em fonte de insegurança."
+      ]
+    }
+  ],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai transformar uma frase temática em uma pergunta-problema, identificar causas, consequências e agentes envolvidos, usar a coletânea para levantar o problema e diferenciar um texto que problematiza de um texto que apenas descreve.",
+    "oQueVaiAprender": [
+      "O que é **problematizar** um tema.",
+      "Como transformar a frase temática numa **pergunta-problema**.",
+      "As **perguntas de investigação**: o quê, por quê, quem, quais consequências, o que impede a solução.",
+      "Como identificar **causas** e **consequências**.",
+      "Como usar a coletânea para encontrar o problema (sem copiá-la).",
+      "A diferença entre **descrever** e **problematizar**."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "No capítulo anterior, você aprendeu a entender **de que** o tema fala. Agora o passo é descobrir **qual é a questão** que existe dentro dele. Todo bom tema de redação esconde um problema: algo que não vai bem, que gera discussão, que tem causas e consequências." },
+      { "tipo": "p", "texto": "Pense num médico. Antes de receitar qualquer coisa, ele pergunta: o que está sentindo? desde quando? o que pode ter causado? A redação funciona assim: antes de defender uma tese, você precisa “diagnosticar” o problema. Sem esse diagnóstico, o texto fica genérico e repete o óbvio." },
+      { "tipo": "atencao", "titulo": "Ligação com o edital", "texto": "O critério “b” avalia, entre outros pontos, a compreensão dos textos de apoio, a pertinência dos argumentos e a capacidade de desenvolver e encadear as ideias, e considera negativa a falta de posicionamento (Cap. XI, 7.1, “b”). Identificar bem o problema é o que torna possível um posicionamento claro e argumentos pertinentes." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Problematizar", "texto": "Transformar o tema numa questão a ser discutida, mostrando o que está em jogo: o que acontece, por quê, com quais efeitos." },
+      { "tipo": "definicao", "termo": "Pergunta-problema", "texto": "Pergunta que resume a questão central do tema. A tese será a resposta a ela. Ex.: “O que dificulta combater o isolamento de idosos no Brasil?”." },
+      { "tipo": "definicao", "termo": "Causa", "texto": "Aquilo que provoca ou mantém o problema (ex.: falta de transporte acessível)." },
+      { "tipo": "definicao", "termo": "Consequência", "texto": "Efeito produzido pelo problema (ex.: tristeza, perda de autonomia, piora da saúde)." },
+      { "tipo": "definicao", "termo": "Agentes", "texto": "Quem está envolvido: quem sofre o problema e quem pode agir sobre ele (família, comunidade, poder público, escolas, empresas)." },
+      { "tipo": "definicao", "termo": "Descrever", "texto": "Apenas relatar que algo existe (“há muitos idosos sozinhos”). Necessário, mas insuficiente." },
+      { "tipo": "definicao", "termo": "Constatação óbvia", "texto": "Afirmação que ninguém discute (“o isolamento é ruim”). Não serve como problema nem como tese." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Do tema à pergunta-problema",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-RED-P2-FRASE" },
+          { "tipo": "passos", "itens": ["Identifique núcleo, enfoque e delimitador (Capítulo 2): isolamento social de idosos · desafios para combater · no Brasil.", "Transforme o enfoque em pergunta: “desafios para combater” → “o que dificulta combater…?”.", "Escreva a pergunta-problema completa: **“O que dificulta combater o isolamento social de idosos no Brasil?”**", "Confira: a pergunta mantém todas as palavras-chave? Se uma resposta a ela atender ao tema, a pergunta está boa."] },
+          { "tipo": "tabela", "cabecalho": ["Enfoque", "Pergunta-problema típica"], "linhas": [["Desafios para…", "O que dificulta…? Quais obstáculos impedem…?"], ["Impactos de…", "Quais as consequências de…?"], ["Caminhos para…", "Como é possível…?"], ["Importância de…", "Por que… é relevante?"], ["Persistência de…", "Por que… continua existindo?"]] }
+        ]
+      },
+      {
+        "titulo": "2. As perguntas de investigação",
+        "blocos": [
+          { "tipo": "p", "texto": "Depois de ter a pergunta-problema, investigue o tema com perguntas menores. As respostas viram a matéria-prima dos seus argumentos." },
+          { "tipo": "tabela", "cabecalho": ["Pergunta", "Resposta para a Proposta 2"], "linhas": [["O quê? (qual é a situação)", "Muitos idosos vivem com pouco contato social."], ["Por quê? (causas)", "Famílias menores e distantes; cidades pouco acessíveis; dificuldade com a tecnologia."], ["Quem é afetado?", "Idosos, especialmente os que moram sozinhos e têm menos renda ou mobilidade."], ["Quais consequências?", "Tristeza, perda de autonomia, piora da saúde."], ["O que impede a solução? (desafios)", "Transporte e calçadas inadequados; equipamentos de convivência distantes; exclusão digital e medo de golpes."]] },
+          { "tipo": "atencao", "texto": "Como o tema pede **desafios**, a última pergunta (o que impede a solução) é a mais importante. Causas e consequências ajudam a contextualizar, mas o centro do texto deve ser os obstáculos." }
+        ]
+      },
+      {
+        "titulo": "3. Usando a coletânea para encontrar o problema",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-RED-P2-T1" },
+          { "tipo": "texto", "ref": "TXT-RED-P2-T2" },
+          { "tipo": "texto", "ref": "TXT-RED-P2-T3" },
+          { "tipo": "tabela", "cabecalho": ["Texto", "Problema que ele revela", "Como reescrever com suas palavras"], "linhas": [["I", "Mudanças nas famílias e cidades desfavoráveis ao idoso", "A estrutura urbana e familiar atual dificulta a manutenção de vínculos na velhice."], ["II", "Distância dos equipamentos de convivência e falta de acessibilidade", "Locais de encontro existem, mas muitas vezes são de difícil acesso para quem tem mobilidade reduzida."], ["III", "A tecnologia como barreira (golpes, falta de ensino)", "A inclusão digital, que poderia aproximar, ainda exclui muitos idosos por falta de orientação e segurança."]] },
+          { "tipo": "atencao", "texto": "Note que a coletânea **não entrega a tese pronta**. Ela oferece pistas. Quem relaciona as pistas e escolhe a posição é você." }
+        ]
+      },
+      {
+        "titulo": "4. Descrever × problematizar",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Descreve (insuficiente)", "Problematiza (o que se espera)"], "linhas": [["“Há muitos idosos que moram sozinhos no Brasil.”", "“O aumento de idosos que vivem sozinhos torna urgente uma rede de convivência que as cidades brasileiras ainda não oferecem.”"], ["“A tecnologia está presente na vida de todos.”", "“A tecnologia, que poderia reduzir a distância entre gerações, muitas vezes exclui o idoso por falta de orientação e de segurança.”"], ["“O isolamento faz mal.”", "“O isolamento prolongado compromete a autonomia do idoso, o que aumenta a dependência e os custos de cuidado para famílias e serviços públicos.”"]] },
+          { "tipo": "p", "texto": "A diferença está nas **relações**: problematizar é mostrar ligações de causa, consequência, contradição ou obstáculo. Palavras como “porém”, “embora”, “o que gera”, “porque”, “apesar de” costumam aparecer em frases problematizadoras." }
+        ]
+      },
+      {
+        "titulo": "5. Cuidados ao recortar o problema",
+        "blocos": [
+          { "tipo": "lista", "itens": [
+            "**Não troque o problema:** em “isolamento de idosos”, falar da violência urbana em geral desvia o foco (a não ser que você a relacione diretamente ao isolamento).",
+            "**Não escolha problemas demais:** dois desafios bem desenvolvidos valem mais que cinco apenas citados.",
+            "**Não fique no óbvio:** “o isolamento é ruim” não precisa ser provado; o que precisa de argumento é **por que** ele persiste e **o que** impede seu combate.",
+            "**Mantenha o delimitador:** a discussão é sobre o Brasil."
+          ] }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Tema: “Os impactos do uso excessivo de celulares na convivência familiar”", "texto": "Pergunta-problema: “Quais as consequências do uso excessivo de celulares para a convivência em família?”. Possíveis respostas: diminuição do diálogo, conflitos de atenção entre pais e filhos." },
+      { "tipo": "exemplo", "titulo": "Tema: “Caminhos para ampliar o acesso à leitura no Brasil”", "texto": "Pergunta-problema: “Como ampliar o acesso à leitura no Brasil?”. Investigação: o que impede hoje? (preço dos livros, poucas bibliotecas, falta de hábito em casa)." },
+      { "tipo": "exemplo", "titulo": "Tema da Proposta 1 (Capítulo 2)", "texto": "“Os desafios para reduzir o desperdício de alimentos no Brasil” → “O que dificulta reduzir o desperdício de alimentos no Brasil?”. Desafios: falta de logística para doação; desinformação do consumidor sobre validade; insegurança dos comerciantes para doar." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Formulando a pergunta-problema",
+        "pergunta": "Qual é a pergunta-problema do tema “A persistência do trabalho infantil no Brasil”?",
+        "passos": ["Núcleo: trabalho infantil. Enfoque: persistência. Delimitador: Brasil.", "“Persistência” pede o motivo de o problema continuar existindo.", "Pergunta: “Por que o trabalho infantil continua existindo no Brasil?”"],
+        "resposta": "“Por que o trabalho infantil continua existindo no Brasil?”"
+      },
+      {
+        "titulo": "Exemplo 2 — Separando causa e consequência",
+        "pergunta": "Na Proposta 2, classifique: (a) calçadas esburacadas; (b) piora da saúde; (c) filhos que moram longe; (d) perda de autonomia.",
+        "passos": ["Causas (provocam o isolamento): (a) e (c).", "Consequências (resultam do isolamento): (b) e (d).", "Como o tema pede desafios, as causas que **impedem o combate** — como (a) — são as mais úteis para os argumentos."],
+        "resposta": "Causas: a, c. Consequências: b, d."
+      },
+      {
+        "titulo": "Exemplo 3 — De descrição a problematização",
+        "pergunta": "Transforme a descrição “Muitos idosos não sabem usar o celular” numa frase problematizadora.",
+        "passos": ["Pergunte: por que isso é um problema para o tema?", "Relacione: o celular poderia aproximar o idoso da família, mas a falta de orientação o impede.", "Use um conector de contraste ou consequência."],
+        "resposta": "“Embora o celular possa aproximar o idoso de familiares distantes, a falta de orientação e o medo de golpes fazem com que muitos deixem de usá-lo, o que aprofunda o isolamento.”"
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "As regras desta seção vêm do Edital 02/2026 (Cap. XI). As propostas desta apostila são apenas treino." },
+      { "tipo": "lista", "itens": [
+        "O edital espera um texto a partir da leitura e compreensão de textos auxiliares, que servem de referencial para ampliar os argumentos do próprio candidato (Cap. XI, 7).",
+        "No critério “b”, são observados o nível de compreensão dos textos de apoio, o repertório, a pertinência dos argumentos e o encadeamento das ideias.",
+        "Falta de posicionamento e falta de desenvolvimento dos argumentos são aspectos negativos — e ambos costumam nascer de um problema mal identificado."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Escrever sem saber qual é a questão do tema.", "correcao": "Formule a pergunta-problema no rascunho antes de começar." },
+      { "erro": "Apenas descrever a situação.", "correcao": "Mostre relações: por que acontece, o que gera, o que impede a solução." },
+      { "erro": "Responder a outro enfoque (consequências quando o tema pede desafios).", "correcao": "A pergunta-problema deve nascer do enfoque da frase temática." },
+      { "erro": "Listar muitos problemas sem desenvolver nenhum.", "correcao": "Escolha dois desafios e desenvolva cada um num parágrafo." },
+      { "erro": "Copiar a coletânea para “explicar” o problema.", "correcao": "Extraia a ideia e reescreva com suas palavras." },
+      { "erro": "Ficar na constatação óbvia (“isso é ruim”).", "correcao": "Discuta o porquê e o que dificulta a solução." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Etapa", "O que fazer", "Exemplo (Proposta 2)"],
+      "linhas": [
+        ["Tema", "Núcleo, enfoque, delimitador", "Isolamento de idosos · desafios para combater · Brasil"],
+        ["Pergunta-problema", "Transformar o enfoque em pergunta", "O que dificulta combater o isolamento de idosos no Brasil?"],
+        ["Causas", "Por que acontece?", "Famílias distantes; cidades pouco acessíveis"],
+        ["Consequências", "O que provoca?", "Tristeza; perda de autonomia"],
+        ["Desafios", "O que impede a solução?", "Acessibilidade; exclusão digital; equipamentos distantes"],
+        ["Agentes", "Quem sofre e quem pode agir?", "Idosos; famílias; comunidade; poder público"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Identificar o problema",
+      "filhos": [
+        { "rotulo": "Pergunta-problema", "filhos": [{ "rotulo": "Nasce do enfoque" }, { "rotulo": "Mantém palavras-chave" }] },
+        { "rotulo": "Investigação", "filhos": [{ "rotulo": "O quê?" }, { "rotulo": "Por quê?" }, { "rotulo": "Quem?" }, { "rotulo": "Consequências?" }, { "rotulo": "O que impede?" }] },
+        { "rotulo": "Coletânea", "filhos": [{ "rotulo": "Pistas, não tese pronta" }, { "rotulo": "Reescrever" }] },
+        { "rotulo": "Problematizar", "filhos": [{ "rotulo": "Mostrar relações" }, { "rotulo": "Não só descrever" }, { "rotulo": "Fugir do óbvio" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-RED-C03-01", "tipo": "multipla", "enunciado": "Qual pergunta-problema corresponde ao tema “Os impactos da automação no mercado de trabalho brasileiro”?", "alternativas": ["O que é automação?", "Quais as consequências da automação para o mercado de trabalho no Brasil?", "Como funcionam os robôs?", "Por que a tecnologia é importante?", "Quais profissões existem no Brasil?"], "correta": 1, "explicacao": "“Impactos” pede consequências; a pergunta mantém núcleo (automação), recorte (mercado de trabalho) e delimitador (Brasil)." },
+      { "id": "EX-RED-C03-02", "tipo": "associacao", "enunciado": "Na Proposta 2, classifique cada item.", "opcoes": ["Causa / desafio", "Consequência"], "itens": [
+        { "texto": "Calçadas esburacadas até o ponto de ônibus", "resposta": "Causa / desafio" },
+        { "texto": "Perda de autonomia", "resposta": "Consequência" },
+        { "texto": "Medo de golpes no celular", "resposta": "Causa / desafio" },
+        { "texto": "Tristeza e piora da saúde", "resposta": "Consequência" }
+      ], "explicacao": "Causas e desafios explicam por que o isolamento existe e é difícil de combater; consequências são seus efeitos." },
+      { "id": "EX-RED-C03-03", "tipo": "certo-errado", "enunciado": "A frase “Existem muitos idosos no Brasil” problematiza o tema da Proposta 2.", "correta": false, "explicacao": "Errado. Ela apenas descreve uma situação, sem relação de causa, consequência ou obstáculo." },
+      { "id": "EX-RED-C03-04", "tipo": "certo-errado", "enunciado": "A coletânea costuma oferecer pistas para o problema, mas a tese deve ser construída pelo próprio candidato.", "correta": true, "explicacao": "Certo. Os textos auxiliares são referencial para ampliar os argumentos do candidato (Cap. XI, 7)." },
+      { "id": "EX-RED-C03-05", "tipo": "lacuna", "enunciado": "Para o enfoque “persistência de…”, a pergunta-problema começa com [1]; para o enfoque “caminhos para…”, começa com [2].", "lacunas": [
+        { "opcoes": ["Por que", "Como", "Quais"], "resposta": "Por que" },
+        { "opcoes": ["Por que", "Como", "Quais"], "resposta": "Como" }
+      ], "explicacao": "Persistência → por que continua existindo; caminhos → como resolver." },
+      { "id": "EX-RED-C03-06", "tipo": "multipla", "enunciado": "Qual frase problematiza melhor o tema da Proposta 2?", "alternativas": ["O isolamento é ruim.", "Os idosos merecem respeito.", "Embora existam centros de convivência, a distância e a falta de acessibilidade impedem que muitos idosos os frequentem.", "O Brasil é um país grande.", "A tecnologia existe há muito tempo."], "correta": 2, "explicacao": "A frase relaciona a existência de um recurso com o obstáculo que impede seu uso — é uma problematização ligada ao enfoque “desafios”." },
+      { "id": "EX-RED-C03-07", "tipo": "resposta-curta", "enunciado": "Para o tema da Proposta 1 (“Os desafios para reduzir o desperdício de alimentos no Brasil”), escreva a pergunta-problema e dois desafios, cada um em uma frase problematizadora (com relação de causa, consequência ou contraste).", "modelo": "Pergunta-problema: O que dificulta reduzir o desperdício de alimentos no Brasil? Desafio 1: Embora muitas sobras ainda estejam próprias para consumo, a falta de estrutura para recolhê-las faz com que sejam descartadas. Desafio 2: A confusão de muitos consumidores entre a data de validade e o momento ideal de consumo leva ao descarte de alimentos que poderiam ser aproveitados.", "criterios": ["A pergunta mantém núcleo, enfoque e delimitador.", "Os dois desafios são obstáculos à redução do desperdício.", "Cada frase mostra uma relação (causa, consequência ou contraste).", "Não copiei frases da coletânea."] }
+    ],
+    "questoesEstiloVunesp": ["Q-RED-0033", "Q-RED-0034", "Q-RED-0035", "Q-RED-0036", "Q-RED-0037", "Q-RED-0038", "Q-RED-0039", "Q-RED-0040", "Q-RED-0041", "Q-RED-0042"],
+    "resumo": [
+      "**Problematizar** é transformar o tema numa questão a ser discutida.",
+      "A **pergunta-problema** nasce do enfoque da frase temática e mantém as palavras-chave; a tese será a resposta a ela.",
+      "Investigue com perguntas: **o quê, por quê, quem, quais consequências, o que impede a solução**.",
+      "**Causas** provocam o problema; **consequências** são seus efeitos; **desafios** são obstáculos à solução.",
+      "A **coletânea** oferece pistas, não a tese pronta. Reescreva as ideias com suas palavras.",
+      "**Descrever** não basta: problematizar é mostrar relações. Escolha poucos desafios e desenvolva-os bem."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "O que é pergunta-problema?", "resposta": "A pergunta que resume a questão central do tema; a tese responde a ela." },
+      { "pergunta": "Que pergunta nasce do enfoque “desafios para…”?", "resposta": "“O que dificulta…?”" },
+      { "pergunta": "Calçadas esburacadas são causa ou consequência do isolamento?", "resposta": "Causa (e um desafio para combatê-lo)." },
+      { "pergunta": "“Há muitos idosos sozinhos” problematiza?", "resposta": "Não, apenas descreve." },
+      { "pergunta": "Quantos desafios desenvolver?", "resposta": "Poucos (por exemplo, dois), bem desenvolvidos." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Diagnóstico de dois temas",
+      "instrucoes": [
+        "Para a Proposta 1 e para a Proposta 2, escreva a pergunta-problema.",
+        "Monte, para cada uma, a tabela de investigação (o quê, por quê, quem, consequências, o que impede).",
+        "Escolha os dois desafios mais fortes de cada proposta e escreva uma frase problematizadora para cada.",
+        "Guarde esse material: no Capítulo 4 você vai transformá-lo em tese."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue, para qualquer tema, escrever a pergunta-problema e dois desafios problematizados em até cinco minutos.",
+      "checklist": [
+        "Formulo a pergunta-problema a partir do enfoque.",
+        "Uso as perguntas de investigação.",
+        "Separo causas, consequências e desafios.",
+        "Extraio pistas da coletânea sem copiar.",
+        "Diferencio descrição de problematização.",
+        "Escolho poucos desafios e mantenho o recorte."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "questoes": ["Q-RED-0043", "Q-RED-0044", "Q-RED-0045", "Q-RED-0046", "Q-RED-0047", "Q-RED-0048"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

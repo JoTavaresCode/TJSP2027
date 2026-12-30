@@ -1,0 +1,232 @@
+{
+  "id": "MAT-C03",
+  "disciplina": "matematica",
+  "numero": 3,
+  "titulo": "Regra de três simples e composta; médias",
+  "topicosEdital": ["MAT-T05", "MAT-T06", "MAT-T13"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Todos os exemplos e questões foram criados para fins didáticos.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco III, Matemática, itens 5 (regra de três simples e composta), 6 (média aritmética simples e ponderada) e 13 (resolução de situações-problema).",
+    "Usa os conceitos de razão e proporção do Capítulo 2 (MAT-C02)."
+  ],
+  "textos": [],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai identificar se duas grandezas são diretamente ou inversamente proporcionais, resolver problemas de regra de três simples e composta pelo método das setas e calcular médias aritméticas simples e ponderadas, inclusive a nota necessária para atingir uma média.",
+    "oQueVaiAprender": [
+      "Como saber se as grandezas são **diretamente** ou **inversamente** proporcionais.",
+      "**Regra de três simples** direta e inversa, com o método das setas.",
+      "**Regra de três composta**, com três ou mais grandezas.",
+      "**Média aritmética simples** e **ponderada**.",
+      "Como calcular a nota que falta para atingir uma média.",
+      "Como a média muda quando um valor é acrescentado."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "A regra de três é uma das ferramentas mais úteis da matemática do dia a dia. Se 2 kg de feijão custam R$ 16, quanto custam 5 kg? Se 4 pessoas fazem um trabalho em 6 dias, em quantos dias 8 pessoas fazem o mesmo trabalho? Em ambos os casos, conhecemos três valores e queremos descobrir o quarto." },
+      { "tipo": "p", "texto": "O segredo não é a conta, que é sempre parecida, e sim descobrir se as grandezas “andam juntas” (quando uma aumenta, a outra aumenta) ou “andam em sentidos opostos” (quando uma aumenta, a outra diminui). Errar esse passo leva a uma das alternativas erradas da prova." },
+      { "tipo": "atencao", "titulo": "Pergunta-chave", "texto": "Antes de montar qualquer conta, pergunte: **se esta grandeza aumentar, a outra aumenta ou diminui?** Responda pensando na situação real, e não nos números." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Grandeza", "texto": "Tudo o que pode ser medido ou contado: preço, tempo, quantidade de pessoas, velocidade, distância." },
+      { "tipo": "definicao", "termo": "Grandezas diretamente proporcionais", "texto": "Quando uma dobra, a outra dobra; quando uma cai pela metade, a outra também cai. Ex.: quantidade de produtos e preço total." },
+      { "tipo": "definicao", "termo": "Grandezas inversamente proporcionais", "texto": "Quando uma dobra, a outra cai pela metade. Ex.: número de trabalhadores e tempo para terminar o mesmo serviço; velocidade e tempo de viagem para a mesma distância." },
+      { "tipo": "definicao", "termo": "Regra de três simples", "texto": "Problema com duas grandezas, em que se conhecem três valores e se procura o quarto." },
+      { "tipo": "definicao", "termo": "Regra de três composta", "texto": "Problema com três ou mais grandezas." },
+      { "tipo": "definicao", "termo": "Média aritmética simples", "texto": "Soma dos valores dividida pela quantidade de valores." },
+      { "tipo": "definicao", "termo": "Média aritmética ponderada", "texto": "Cada valor é multiplicado pelo seu peso; soma-se tudo e divide-se pela soma dos pesos." },
+      { "tipo": "definicao", "termo": "Peso", "texto": "Número que indica a importância de cada valor numa média ponderada." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Direta ou inversa?",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Grandezas", "Se uma aumenta, a outra…", "Relação"], "linhas": [["Quantidade comprada × preço total", "aumenta", "Direta"], ["Distância × combustível gasto (mesmo carro)", "aumenta", "Direta"], ["Número de trabalhadores × dias para o mesmo serviço", "diminui", "Inversa"], ["Velocidade × tempo de viagem (mesma distância)", "diminui", "Inversa"], ["Número de torneiras × tempo para encher o tanque", "diminui", "Inversa"], ["Horas trabalhadas por dia × dias para o mesmo serviço", "diminui", "Inversa"]] },
+          { "tipo": "atencao", "texto": "Nem tudo é proporcional. A idade de uma pessoa e a sua altura, por exemplo, não mantêm proporção. A regra de três só vale quando a proporção existe." }
+        ]
+      },
+      {
+        "titulo": "2. Regra de três simples direta",
+        "blocos": [
+          { "tipo": "passos", "itens": ["Problema: 5 resmas de papel custam R$ 120. Quanto custam 8 resmas?", "Organize em colunas: Resmas | Preço → 5 | 120 e 8 | x.", "Pergunta-chave: mais resmas → preço maior → **direta**.", "Como é direta, multiplique em cruz: 5x = 8 × 120 = 960.", "x = 960 ÷ 5 = **192**. Resposta: R$ 192."] },
+          { "tipo": "atencao", "texto": "Atalho útil: descubra o valor unitário. 120 ÷ 5 = 24 por resma; 8 × 24 = 192." }
+        ]
+      },
+      {
+        "titulo": "3. Regra de três simples inversa",
+        "blocos": [
+          { "tipo": "passos", "itens": ["Problema: 6 servidores digitalizam um acervo em 12 dias. Em quantos dias 9 servidores fazem o mesmo trabalho?", "Colunas: Servidores | Dias → 6 | 12 e 9 | x.", "Pergunta-chave: mais servidores → menos dias → **inversa**.", "Na inversa, **inverta uma das colunas** antes de multiplicar em cruz: 6/9 = x/12.", "9x = 6 × 12 = 72 → x = **8 dias**."] },
+          { "tipo": "p", "texto": "**Atalho da inversa:** o produto se mantém. 6 servidores × 12 dias = 72 “servidor-dias”. Com 9 servidores: 72 ÷ 9 = 8 dias." },
+          { "tipo": "atencao", "texto": "Se você fizesse a regra de três como direta, encontraria 18 dias, o que não faz sentido: com mais gente, o serviço não pode demorar mais." }
+        ]
+      },
+      {
+        "titulo": "4. O método das setas",
+        "blocos": [
+          { "tipo": "passos", "itens": ["Coloque uma seta (para baixo) na coluna da incógnita (x).", "Para cada outra coluna, compare com a coluna do x: se for **direta**, seta no **mesmo sentido**; se for **inversa**, seta no **sentido oposto**.", "Monte a proporção lendo todas as colunas no sentido das setas: a razão da coluna do x é igual ao produto das outras razões.", "Resolva a equação."] },
+          { "tipo": "atencao", "texto": "Compare **sempre com a coluna do x**, uma grandeza de cada vez, imaginando que as outras ficam fixas." }
+        ]
+      },
+      {
+        "titulo": "5. Regra de três composta",
+        "blocos": [
+          { "tipo": "p", "texto": "**Problema:** 8 escreventes, trabalhando 6 horas por dia, analisam 480 processos em 5 dias. Quantos processos 10 escreventes, trabalhando 8 horas por dia, analisam em 3 dias?" },
+          { "tipo": "tabela", "cabecalho": ["Escreventes", "Horas/dia", "Dias", "Processos"], "linhas": [["8", "6", "5", "480"], ["10", "8", "3", "x"]] },
+          { "tipo": "passos", "itens": ["Incógnita: processos.", "Escreventes × processos: mais escreventes → mais processos → **direta**.", "Horas/dia × processos: mais horas → mais processos → **direta**.", "Dias × processos: mais dias → mais processos → **direta**.", "Todas diretas: x = 480 × (10/8) × (8/6) × (3/5).", "10/8 = 1,25; 8/6 = 4/3; 3/5 = 0,6. 1,25 × 4/3 × 0,6 = 1.", "x = 480 × 1 = **480 processos**."] },
+          { "tipo": "p", "texto": "**Problema com grandeza inversa:** 6 operários, trabalhando 8 horas por dia, constroem um muro em 10 dias. Em quantos dias 4 operários, trabalhando 6 horas por dia, constroem o mesmo muro?" },
+          { "tipo": "passos", "itens": ["Incógnita: dias.", "Operários × dias: menos operários → mais dias → **inversa** → usa-se 6/4.", "Horas/dia × dias: menos horas → mais dias → **inversa** → usa-se 8/6.", "x = 10 × (6/4) × (8/6) = 10 × 1,5 × 4/3 = **20 dias**."] },
+          { "tipo": "atencao", "titulo": "Regra prática", "texto": "Partindo do valor conhecido da incógnita, multiplique por uma fração para cada grandeza. Se a grandeza **aumenta o resultado**, use a fração “maior sobre menor”; se **diminui**, “menor sobre maior”. Confira se o resultado faz sentido." }
+        ]
+      },
+      {
+        "titulo": "6. Média aritmética simples",
+        "blocos": [
+          { "tipo": "passos", "itens": ["Notas: 6, 7, 8 e 9.", "Soma: 6 + 7 + 8 + 9 = 30.", "Quantidade: 4.", "Média: 30 ÷ 4 = **7,5**."] },
+          { "tipo": "p", "texto": "**Nota necessária para atingir a média:** se a média de 4 provas precisa ser 7, a soma das quatro notas precisa ser 4 × 7 = 28. Quem tirou 5, 6 e 8 (soma 19) precisa de 28 − 19 = **9** na última prova." },
+          { "tipo": "p", "texto": "**Acrescentando um valor:** a média de 5 números é 8 (soma 40). Ao acrescentar 14, a soma fica 54 e a quantidade, 6: nova média = 54 ÷ 6 = **9**." },
+          { "tipo": "atencao", "texto": "Para mexer em médias, trabalhe com a **soma**: soma = média × quantidade. É o caminho mais seguro." }
+        ]
+      },
+      {
+        "titulo": "7. Média aritmética ponderada",
+        "blocos": [
+          { "tipo": "passos", "itens": ["Prova com nota 4 (peso 1), trabalho com nota 6 (peso 2) e seminário com nota 9 (peso 2).", "Multiplique cada nota pelo peso: 4 × 1 = 4; 6 × 2 = 12; 9 × 2 = 18.", "Some: 4 + 12 + 18 = 34.", "Some os pesos: 1 + 2 + 2 = 5.", "Média: 34 ÷ 5 = **6,8**."] },
+          { "tipo": "atencao", "texto": "Na ponderada, divida pela **soma dos pesos**, e não pela quantidade de notas. A média simples dessas notas seria 19 ÷ 3 ≈ 6,33, um resultado diferente." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Cópias (direta)", "texto": "Se 2 copiadoras fazem 600 cópias por hora, 3 copiadoras iguais fazem 900 cópias por hora." },
+      { "tipo": "exemplo", "titulo": "Viagem (inversa)", "texto": "A 60 km/h, uma viagem leva 3 horas. A 90 km/h, a mesma distância (180 km) leva 2 horas." },
+      { "tipo": "exemplo", "titulo": "Média do curso", "texto": "Notas 7 (peso 2) e 9 (peso 3): (14 + 27) ÷ 5 = 8,2." },
+      { "tipo": "exemplo", "titulo": "Planejando o estudo", "texto": "Você quer estudar em média 10 horas por semana em 4 semanas (40 horas). Já estudou 8, 9 e 11 horas (28). Na quarta semana, precisa de 12 horas." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Simples inversa",
+        "pergunta": "Uma viagem leva 3 horas a 60 km/h. Quanto tempo leva a 90 km/h, pela mesma estrada?",
+        "passos": ["Velocidade maior → tempo menor → inversa.", "Produto constante: 60 × 3 = 180 (é a distância).", "Tempo: 180 ÷ 90 = 2 horas."],
+        "resposta": "2 horas."
+      },
+      {
+        "titulo": "Exemplo 2 — Composta",
+        "pergunta": "Com 3 máquinas funcionando 8 horas por dia, imprimem-se 7.200 folhetos num dia. Quantos folhetos 4 máquinas, funcionando 6 horas por dia, imprimem num dia?",
+        "passos": ["Incógnita: folhetos.", "Mais máquinas → mais folhetos (direta): 4/3.", "Menos horas → menos folhetos (direta): 6/8.", "x = 7.200 × 4/3 × 6/8 = 7.200 × 1 = 7.200."],
+        "resposta": "7.200 folhetos."
+      },
+      {
+        "titulo": "Exemplo 3 — Média ponderada",
+        "pergunta": "Uma candidata tirou 9 numa prova de peso 1 e 6 numa prova de peso 3. Qual a média ponderada?",
+        "passos": ["9 × 1 = 9; 6 × 3 = 18.", "Soma: 27; soma dos pesos: 4.", "27 ÷ 4 = 6,75.", "Repare: a nota de maior peso (6) “puxa” a média para baixo."],
+        "resposta": "6,75."
+      },
+      {
+        "titulo": "Exemplo 4 — Nota necessária",
+        "pergunta": "Para ser aprovada, a média de 3 provas deve ser 6. Uma aluna tirou 4 e 5. Quanto precisa tirar na terceira?",
+        "passos": ["Soma necessária: 3 × 6 = 18.", "Soma atual: 4 + 5 = 9.", "Falta: 18 − 9 = 9."],
+        "resposta": "9."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de Matemática de nível médio. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Regra de três aparece em situações de trabalho (equipes, máquinas, prazos), consumo e viagens.",
+        "As alternativas erradas costumam corresponder a montar a proporção como direta quando é inversa (ou o contrário) e a ignorar uma das grandezas na composta.",
+        "Médias ponderadas aparecem em notas de concursos, cursos e avaliações; questões de “nota necessária” são frequentes.",
+        "Muitas vezes, os números são escolhidos para que as frações se simplifiquem. Simplifique antes de multiplicar."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Tratar como direta uma relação inversa (mais trabalhadores → mais dias).", "correcao": "Faça a pergunta-chave pensando na situação real." },
+      { "erro": "Na composta, comparar as grandezas entre si, e não com a incógnita.", "correcao": "Compare cada grandeza apenas com a coluna do x." },
+      { "erro": "Ignorar uma das grandezas na composta.", "correcao": "Uma fração para cada grandeza além da incógnita." },
+      { "erro": "Na média ponderada, dividir pela quantidade de notas.", "correcao": "Divida pela soma dos pesos." },
+      { "erro": "Calcular a nota necessária usando a média das notas já obtidas.", "correcao": "Trabalhe com somas: soma necessária − soma atual." },
+      { "erro": "Não conferir se a resposta faz sentido.", "correcao": "Mais gente trabalhando deve levar menos tempo; mais produtos devem custar mais." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Assunto", "Regra", "Exemplo"],
+      "linhas": [
+        ["Direta", "Uma aumenta, a outra aumenta → multiplica em cruz", "5 resmas R$ 120 → 8 resmas R$ 192"],
+        ["Inversa", "Uma aumenta, a outra diminui → produto constante", "6 servidores 12 dias → 9 servidores 8 dias"],
+        ["Composta", "Uma fração por grandeza, comparando com x", "10 × 6/4 × 8/6 = 20 dias"],
+        ["Média simples", "soma ÷ quantidade", "6, 7, 8, 9 → 7,5"],
+        ["Média ponderada", "Σ(nota × peso) ÷ Σ(pesos)", "4·1 + 6·2 + 9·2 = 34 ÷ 5 = 6,8"],
+        ["Nota necessária", "média × n − soma atual", "4 × 7 − 19 = 9"],
+        ["Novo valor", "(soma antiga + novo) ÷ (n + 1)", "(40 + 14) ÷ 6 = 9"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Regra de três e médias",
+      "filhos": [
+        { "rotulo": "Grandezas", "filhos": [{ "rotulo": "Direta: sobem juntas" }, { "rotulo": "Inversa: uma sobe, outra desce" }] },
+        { "rotulo": "Simples", "filhos": [{ "rotulo": "Direta: cruz" }, { "rotulo": "Inversa: produto constante" }] },
+        { "rotulo": "Composta", "filhos": [{ "rotulo": "Setas" }, { "rotulo": "Comparar com o x" }, { "rotulo": "Uma fração por grandeza" }] },
+        { "rotulo": "Médias", "filhos": [{ "rotulo": "Simples: soma ÷ n" }, { "rotulo": "Ponderada: ÷ soma dos pesos" }, { "rotulo": "Use a soma" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-MAT-C03-01", "tipo": "associacao", "enunciado": "Classifique cada par de grandezas.", "opcoes": ["Diretamente proporcionais", "Inversamente proporcionais"], "itens": [
+        { "texto": "Quantidade de canetas compradas e preço total", "resposta": "Diretamente proporcionais" },
+        { "texto": "Número de pintores e dias para pintar o mesmo prédio", "resposta": "Inversamente proporcionais" },
+        { "texto": "Velocidade e tempo para percorrer a mesma distância", "resposta": "Inversamente proporcionais" },
+        { "texto": "Distância percorrida e combustível gasto (mesmo carro)", "resposta": "Diretamente proporcionais" }
+      ], "explicacao": "Direta: as duas aumentam juntas. Inversa: quando uma aumenta, a outra diminui." },
+      { "id": "EX-MAT-C03-02", "tipo": "multipla", "enunciado": "Se 4 cadernos custam R$ 30, quanto custam 6 cadernos?", "alternativas": ["R$ 20", "R$ 32", "R$ 36", "R$ 45", "R$ 180"], "correta": 3, "explicacao": "Direta: 30 ÷ 4 = 7,50 por caderno; 6 × 7,50 = 45." },
+      { "id": "EX-MAT-C03-03", "tipo": "multipla", "enunciado": "Se 3 torneiras enchem um tanque em 8 horas, em quantas horas 4 torneiras iguais enchem o mesmo tanque?", "alternativas": ["4", "6", "9", "10,67", "12"], "correta": 1, "explicacao": "Inversa: 3 × 8 = 24; 24 ÷ 4 = 6 horas." },
+      { "id": "EX-MAT-C03-04", "tipo": "certo-errado", "enunciado": "Na média ponderada, divide-se a soma dos produtos (nota × peso) pela quantidade de notas.", "correta": false, "explicacao": "Errado. Divide-se pela soma dos pesos." },
+      { "id": "EX-MAT-C03-05", "tipo": "multipla", "enunciado": "Qual é a média simples de 5, 7, 7 e 9?", "alternativas": ["6", "6,5", "7", "7,5", "28"], "correta": 2, "explicacao": "Soma 28 ÷ 4 = 7." },
+      { "id": "EX-MAT-C03-06", "tipo": "lacuna", "enunciado": "Na regra de três composta, cada grandeza deve ser comparada com a [1]. Se a relação for inversa, a fração dessa grandeza deve ser [2].", "lacunas": [
+        { "opcoes": ["grandeza da incógnita", "maior grandeza"], "resposta": "grandeza da incógnita" },
+        { "opcoes": ["invertida", "ignorada"], "resposta": "invertida" }
+      ], "explicacao": "Compare sempre com a coluna do x; relações inversas exigem inverter a fração." },
+      { "id": "EX-MAT-C03-07", "tipo": "multipla", "enunciado": "A média de 4 provas deve ser 8. Uma candidata tirou 7, 8 e 9. Quanto precisa tirar na quarta?", "alternativas": ["6", "7", "8", "9", "10"], "correta": 2, "explicacao": "Soma necessária: 4 × 8 = 32. Soma atual: 24. Falta: 8." },
+      { "id": "EX-MAT-C03-08", "tipo": "certo-errado", "enunciado": "Se 5 pessoas fazem um trabalho em 10 dias, 10 pessoas farão o mesmo trabalho em 20 dias.", "correta": false, "explicacao": "Errado. A relação é inversa: 10 pessoas levam 5 dias." },
+      { "id": "EX-MAT-C03-09", "tipo": "resposta-curta", "enunciado": "Explique, com suas palavras, como decidir se uma regra de três é direta ou inversa, e dê um exemplo de cada.", "modelo": "Pergunto: se uma grandeza aumentar, a outra aumenta ou diminui? Se aumenta, é direta (ex.: mais quilos de arroz, maior o preço). Se diminui, é inversa (ex.: mais pedreiros, menos dias para construir a mesma casa).", "criterios": ["Expliquei a pergunta-chave (aumenta ou diminui).", "Dei um exemplo correto de grandezas diretas.", "Dei um exemplo correto de grandezas inversas.", "Pensei na situação real, e não apenas nos números."] }
+    ],
+    "questoesEstiloVunesp": ["Q-MAT-0033", "Q-MAT-0034", "Q-MAT-0035", "Q-MAT-0036", "Q-MAT-0037", "Q-MAT-0038", "Q-MAT-0039", "Q-MAT-0040", "Q-MAT-0041", "Q-MAT-0042"],
+    "resumo": [
+      "**Direta:** quando uma grandeza aumenta, a outra aumenta; multiplica-se em cruz.",
+      "**Inversa:** quando uma aumenta, a outra diminui; o produto se mantém (inverta uma coluna).",
+      "**Composta:** compare cada grandeza com a da incógnita e use uma fração para cada uma.",
+      "**Média simples:** soma ÷ quantidade. **Ponderada:** Σ(valor × peso) ÷ Σ(pesos).",
+      "Para nota necessária ou acréscimo de valor, trabalhe com a **soma**.",
+      "Sempre confira se o resultado faz sentido na situação real."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Trabalhadores × dias para o mesmo serviço: direta ou inversa?", "resposta": "Inversa." },
+      { "pergunta": "6 pessoas, 12 dias. 9 pessoas: quantos dias?", "resposta": "8 dias (6 × 12 = 72; 72 ÷ 9)." },
+      { "pergunta": "Média simples de 6, 7, 8 e 9?", "resposta": "7,5." },
+      { "pergunta": "Notas 4 (peso 1), 6 (peso 2), 9 (peso 2): média?", "resposta": "34 ÷ 5 = 6,8." },
+      { "pergunta": "Média de 5 números é 8. Acrescenta-se 14. Nova média?", "resposta": "54 ÷ 6 = 9." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Regra de três na rotina",
+      "instrucoes": [
+        "Calcule o preço por unidade de três produtos de embalagens diferentes no mercado e descubra qual compensa mais.",
+        "Monte um problema de regra de três inversa com a sua rotina (ex.: tempo para chegar ao trabalho a pé e de bicicleta).",
+        "Crie um problema de regra de três composta com três grandezas e resolva pelo método das setas.",
+        "Calcule a média ponderada que você precisaria numa prova em que português tem peso 2 e as demais matérias peso 1, usando notas inventadas."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e resolve uma regra de três composta com uma grandeza inversa sem consultar a apostila.",
+      "checklist": [
+        "Identifico grandezas diretas e inversas.",
+        "Resolvo regra de três simples direta e inversa.",
+        "Resolvo regra de três composta pelo método das setas.",
+        "Calculo médias simples e ponderadas.",
+        "Calculo a nota necessária para atingir uma média.",
+        "Confiro se o resultado faz sentido."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Resolva as 6 questões sem consultar a apostila e sem calculadora. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "questoes": ["Q-MAT-0043", "Q-MAT-0044", "Q-MAT-0045", "Q-MAT-0046", "Q-MAT-0047", "Q-MAT-0048"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "disciplina": "informatica",
+  "questoes": [
+    {
+      "id": "Q-INF-0017", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Guias", "dificuldade": 1,
+      "enunciado": "No Microsoft Word (Microsoft 365, em português, configuração padrão), os comandos Margens, Orientação e Colunas estão localizados na guia",
+      "alternativas": { "A": "Página Inicial.", "B": "Inserir.", "C": "Referências.", "D": "Layout.", "E": "Exibir." },
+      "correta": "D",
+      "justificativa": "Margens, Orientação, Tamanho, Colunas e Quebras ficam no grupo Configurar Página da guia Layout.",
+      "porQueErradas": {
+        "A": "A guia Página Inicial reúne Fonte, Parágrafo, Estilos e Edição.",
+        "B": "A guia Inserir reúne tabelas, imagens, cabeçalho, rodapé e caixas de texto.",
+        "C": "A guia Referências reúne sumário, notas, legendas e índice.",
+        "E": "A guia Exibir reúne modos de exibição, régua e zoom."
+      }
+    },
+    {
+      "id": "Q-INF-0018", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Atalhos", "dificuldade": 1,
+      "enunciado": "No Word em português, os atalhos Ctrl+N, Ctrl+I e Ctrl+S aplicam, respectivamente,",
+      "alternativas": {
+        "A": "negrito, itálico e sublinhado.",
+        "B": "novo documento, imprimir e salvar.",
+        "C": "negrito, inserir e salvar.",
+        "D": "numeração, itálico e sublinhado.",
+        "E": "novo documento, itálico e salvar."
+      },
+      "correta": "A",
+      "justificativa": "Na versão em português, Ctrl+N = negrito, Ctrl+I = itálico e Ctrl+S = sublinhado.",
+      "porQueErradas": {
+        "B": "No Word em português, novo documento é Ctrl+O, imprimir é Ctrl+P e salvar é Ctrl+B.",
+        "C": "Ctrl+I é itálico e Ctrl+S é sublinhado.",
+        "D": "Ctrl+N não aplica numeração.",
+        "E": "Ctrl+N é negrito e Ctrl+S é sublinhado no Word em português."
+      }
+    },
+    {
+      "id": "Q-INF-0019", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Quebras", "dificuldade": 2,
+      "enunciado": "Um escrevente precisa que uma única página, no meio de um relatório em orientação retrato, fique em orientação paisagem. O recurso adequado é",
+      "alternativas": {
+        "A": "inserir uma quebra de página antes e depois da página e mudar a orientação do documento.",
+        "B": "inserir uma quebra de coluna.",
+        "C": "inserir quebras de seção antes e depois da página e mudar a orientação apenas daquela seção.",
+        "D": "inserir uma caixa de texto girada.",
+        "E": "usar o modo de exibição Layout da Web."
+      },
+      "correta": "C",
+      "justificativa": "A quebra de seção permite que cada parte do documento tenha configurações de página próprias, como a orientação.",
+      "porQueErradas": {
+        "A": "A quebra de página não cria partes independentes: mudar a orientação afetaria todo o documento.",
+        "B": "A quebra de coluna só faz o texto passar para a próxima coluna.",
+        "D": "Girar uma caixa de texto não muda a orientação da página.",
+        "E": "O modo de exibição não altera a configuração de impressão das páginas."
+      }
+    },
+    {
+      "id": "Q-INF-0020", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Sumário", "dificuldade": 2,
+      "enunciado": "Para que o Word gere automaticamente o sumário de um documento, é necessário que os títulos estejam formatados com",
+      "alternativas": {
+        "A": "negrito e tamanho de fonte maior.",
+        "B": "marcadores numéricos.",
+        "C": "caixas de texto.",
+        "D": "legendas.",
+        "E": "estilos de título, como Título 1 e Título 2."
+      },
+      "correta": "E",
+      "justificativa": "O sumário automático (guia Referências) usa os estilos de título para montar a lista e as páginas.",
+      "porQueErradas": {
+        "A": "Apenas a aparência visual não é reconhecida pelo sumário.",
+        "B": "Marcadores e numeração não identificam títulos para o sumário.",
+        "C": "Caixas de texto não são usadas para gerar o sumário.",
+        "D": "Legendas alimentam o índice de ilustrações, não o sumário."
+      }
+    },
+    {
+      "id": "Q-INF-0021", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Tabelas", "dificuldade": 1,
+      "enunciado": "Em uma tabela do Word, o comando que une duas ou mais células selecionadas em uma única célula é",
+      "alternativas": { "A": "Dividir Células.", "B": "Mesclar Células.", "C": "Distribuir Linhas.", "D": "Converter em Texto.", "E": "Classificar." },
+      "correta": "B",
+      "justificativa": "Mesclar Células, na guia contextual Layout da tabela, une as células selecionadas.",
+      "porQueErradas": {
+        "A": "Dividir Células faz o oposto: separa uma célula em várias.",
+        "C": "Distribuir Linhas iguala a altura das linhas.",
+        "D": "Converter em Texto transforma a tabela em texto comum.",
+        "E": "Classificar ordena as linhas da tabela."
+      }
+    },
+    {
+      "id": "Q-INF-0022", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Quebras", "dificuldade": 1,
+      "enunciado": "No Word, o atalho Ctrl+Enter insere",
+      "alternativas": { "A": "uma quebra de linha.", "B": "uma quebra de página.", "C": "uma quebra de coluna.", "D": "uma quebra de seção contínua.", "E": "uma nova tabela." },
+      "correta": "B",
+      "justificativa": "Ctrl+Enter insere quebra de página: o texto seguinte começa na próxima página.",
+      "porQueErradas": {
+        "A": "A quebra de linha manual é Shift+Enter.",
+        "C": "A quebra de coluna é Ctrl+Shift+Enter.",
+        "D": "A quebra de seção é inserida pela guia Layout > Quebras.",
+        "E": "A tabela é inserida pela guia Inserir."
+      }
+    },
+    {
+      "id": "Q-INF-0023", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Legendas", "dificuldade": 2,
+      "enunciado": "Um usuário deseja que as figuras de um documento recebam rótulos numerados automaticamente (“Figura 1”, “Figura 2”…), que se ajustem se uma nova figura for incluída. Ele deve usar o recurso",
+      "alternativas": {
+        "A": "Caixa de Texto, da guia Inserir.",
+        "B": "Numeração, do grupo Parágrafo.",
+        "C": "Nota de Rodapé, da guia Referências.",
+        "D": "WordArt, da guia Inserir.",
+        "E": "Inserir Legenda, da guia Referências."
+      },
+      "correta": "E",
+      "justificativa": "Inserir Legenda (Referências) cria rótulos numerados automaticamente, que se reorganizam quando novas figuras são incluídas.",
+      "porQueErradas": {
+        "A": "A caixa de texto não numera automaticamente as figuras.",
+        "B": "A numeração do parágrafo cria listas, não rótulos de figuras.",
+        "C": "A nota de rodapé cria notas numeradas no pé da página.",
+        "D": "WordArt é um texto decorativo."
+      }
+    },
+    {
+      "id": "Q-INF-0024", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Campos e cabeçalho", "dificuldade": 2,
+      "enunciado": "Para que o rodapé de todas as páginas exiba “Página X de Y”, com valores atualizados automaticamente, devem ser inseridos no rodapé",
+      "alternativas": {
+        "A": "caixas de texto com os números digitados.",
+        "B": "uma tabela com os números das páginas.",
+        "C": "legendas numeradas.",
+        "D": "os campos de número da página e de total de páginas.",
+        "E": "notas de fim."
+      },
+      "correta": "D",
+      "justificativa": "Os campos Page (número da página) e NumPages (total de páginas) são preenchidos e atualizados pelo Word.",
+      "porQueErradas": {
+        "A": "Números digitados não se atualizam.",
+        "B": "Uma tabela não preenche números de página automaticamente.",
+        "C": "Legendas numeram figuras e tabelas, não páginas.",
+        "E": "Notas de fim ficam no final do documento e não numeram páginas."
+      }
+    },
+    {
+      "id": "Q-INF-0025", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Parágrafo", "dificuldade": 2,
+      "enunciado": "No grupo Parágrafo do Word, a opção “Controle de linhas órfãs/viúvas” serve para",
+      "alternativas": {
+        "A": "evitar que a primeira ou a última linha de um parágrafo fique isolada no topo ou no pé de uma página.",
+        "B": "eliminar linhas em branco entre parágrafos.",
+        "C": "numerar as linhas do documento.",
+        "D": "impedir a hifenização automática.",
+        "E": "aplicar recuo à primeira linha de cada parágrafo."
+      },
+      "correta": "A",
+      "justificativa": "O controle de linhas órfãs/viúvas impede que uma linha do parágrafo fique sozinha no início ou no fim de uma página.",
+      "porQueErradas": {
+        "B": "Essa opção não remove linhas em branco.",
+        "C": "A numeração de linhas fica em Layout > Números de Linha.",
+        "D": "A hifenização é configurada em Layout > Hifenização.",
+        "E": "O recuo de primeira linha é definido em Recuo > Especial."
+      }
+    },
+    {
+      "id": "Q-INF-0026", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"],
+      "assunto": "Microsoft Word", "subassunto": "Formatação", "dificuldade": 2,
+      "enunciado": "Para copiar a formatação de um trecho e aplicá-la a vários outros trechos, sem precisar clicar no botão a cada vez, o usuário deve",
+      "alternativas": {
+        "A": "pressionar Ctrl+C e depois Ctrl+V em cada trecho.",
+        "B": "usar Localizar e Substituir.",
+        "C": "dar duplo clique no Pincel de Formatação e clicar em cada trecho.",
+        "D": "aplicar uma Letra Capitular.",
+        "E": "clicar uma vez no Pincel de Formatação."
+      },
+      "correta": "C",
+      "justificativa": "Com duplo clique, o Pincel de Formatação fica ativo para várias aplicações, até que se pressione Esc.",
+      "porQueErradas": {
+        "A": "Ctrl+C e Ctrl+V copiam o conteúdo, não apenas a formatação.",
+        "B": "Localizar e Substituir troca palavras, não é a ferramenta para copiar formatação entre trechos.",
+        "D": "A Letra Capitular destaca a primeira letra do parágrafo.",
+        "E": "Com um clique, o Pincel aplica a formatação uma única vez."
+      }
+    },
+    {
+      "id": "Q-INF-0027", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"], "avaliacaoFinal": true,
+      "assunto": "Microsoft Word", "subassunto": "Guias", "dificuldade": 1,
+      "enunciado": "No Word, os recursos Sumário, Notas de Rodapé, Inserir Legenda e Inserir Índice encontram-se na guia",
+      "alternativas": { "A": "Inserir.", "B": "Revisão.", "C": "Layout.", "D": "Design.", "E": "Referências." },
+      "correta": "E",
+      "justificativa": "A guia Referências reúne os recursos de documentos longos: sumário, notas, citações, legendas e índice.",
+      "porQueErradas": {
+        "A": "A guia Inserir reúne tabelas, imagens, cabeçalho, rodapé e caixas de texto.",
+        "B": "A guia Revisão reúne ortografia, comentários e controle de alterações.",
+        "C": "A guia Layout reúne margens, orientação, colunas e quebras.",
+        "D": "A guia Design reúne temas, marca d'água e bordas de página."
+      }
+    },
+    {
+      "id": "Q-INF-0028", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"], "avaliacaoFinal": true,
+      "assunto": "Microsoft Word", "subassunto": "Atalhos", "dificuldade": 1,
+      "enunciado": "No Word em português, o atalho para salvar o documento é",
+      "alternativas": { "A": "Ctrl+S.", "B": "Ctrl+N.", "C": "Ctrl+B.", "D": "Ctrl+P.", "E": "Ctrl+O." },
+      "correta": "C",
+      "justificativa": "No Word em português, Ctrl+B salva o documento (F12 abre Salvar como).",
+      "porQueErradas": {
+        "A": "Ctrl+S aplica sublinhado no Word em português.",
+        "B": "Ctrl+N aplica negrito.",
+        "D": "Ctrl+P abre a impressão.",
+        "E": "Ctrl+O cria novo documento no Word em português."
+      }
+    },
+    {
+      "id": "Q-INF-0029", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"], "avaliacaoFinal": true,
+      "assunto": "Microsoft Word", "subassunto": "Sumário e índice", "dificuldade": 2,
+      "enunciado": "Assinale a alternativa correta sobre sumário e índice remissivo no Word.",
+      "alternativas": {
+        "A": "O sumário segue a ordem do documento e baseia-se nos títulos; o índice lista, em ordem alfabética, as entradas marcadas.",
+        "B": "O sumário e o índice são gerados apenas com base nas legendas.",
+        "C": "O índice segue a ordem do documento; o sumário segue a ordem alfabética.",
+        "D": "O sumário atualiza-se automaticamente a cada palavra digitada.",
+        "E": "O índice remissivo é inserido pela guia Layout."
+      },
+      "correta": "A",
+      "justificativa": "Sumário: títulos, na ordem em que aparecem. Índice remissivo: entradas marcadas (Marcar Entrada), em ordem alfabética, com as páginas.",
+      "porQueErradas": {
+        "B": "As legendas alimentam o índice de ilustrações.",
+        "C": "A ordem está invertida.",
+        "D": "O sumário precisa ser atualizado (Atualizar Sumário).",
+        "E": "O índice é inserido pela guia Referências."
+      }
+    },
+    {
+      "id": "Q-INF-0030", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"], "avaliacaoFinal": true,
+      "assunto": "Microsoft Word", "subassunto": "Numeração de páginas", "dificuldade": 3,
+      "enunciado": "Em um relatório, as páginas iniciais devem ser numeradas com algarismos romanos (i, ii, iii) e o corpo do texto deve começar a numeração em 1, com algarismos arábicos. Para isso, o usuário deve",
+      "alternativas": {
+        "A": "inserir uma quebra de página entre as partes e digitar os números manualmente.",
+        "B": "aplicar estilos de título às páginas iniciais.",
+        "C": "inserir uma quebra de coluna entre as partes.",
+        "D": "inserir uma quebra de seção entre as partes, desvincular o rodapé da seção anterior e formatar a numeração de cada seção.",
+        "E": "usar o modo de exibição Estrutura de Tópicos."
+      },
+      "correta": "D",
+      "justificativa": "Só a quebra de seção permite formatos e reinício de numeração diferentes; o rodapé da nova seção deve ser desvinculado (Vincular ao Anterior) e formatado.",
+      "porQueErradas": {
+        "A": "A quebra de página não cria partes com numeração independente, e números digitados não se atualizam.",
+        "B": "Estilos de título não alteram o formato da numeração.",
+        "C": "A quebra de coluna só move o texto para a próxima coluna.",
+        "E": "O modo de exibição não altera a numeração."
+      }
+    },
+    {
+      "id": "Q-INF-0031", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"], "avaliacaoFinal": true,
+      "assunto": "Microsoft Word", "subassunto": "Caixa de texto e objetos", "dificuldade": 2,
+      "enunciado": "Um bloco de texto independente, que pode ser posicionado livremente em qualquer lugar da página, com bordas e preenchimento próprios, é inserido no Word pelo recurso",
+      "alternativas": { "A": "Letra Capitular.", "B": "Caixa de Texto.", "C": "Nota de Rodapé.", "D": "Quebra de Seção.", "E": "Marcadores." },
+      "correta": "B",
+      "justificativa": "A Caixa de Texto (guia Inserir) cria um bloco de texto que pode ser movido e formatado de forma independente.",
+      "porQueErradas": {
+        "A": "A Letra Capitular destaca a primeira letra de um parágrafo.",
+        "C": "A Nota de Rodapé insere nota numerada no pé da página.",
+        "D": "A Quebra de Seção divide o documento em partes com configurações próprias.",
+        "E": "Marcadores criam listas."
+      }
+    },
+    {
+      "id": "Q-INF-0032", "categoria": "autoral", "capitulo": "INF-C02", "topicosEdital": ["INF-T02"], "avaliacaoFinal": true,
+      "assunto": "Microsoft Word", "subassunto": "Impressão", "dificuldade": 1,
+      "enunciado": "Na tela Arquivo > Imprimir do Word, o usuário pode",
+      "alternativas": {
+        "A": "escolher a impressora, o número de cópias e imprimir apenas a página atual ou um intervalo personalizado de páginas.",
+        "B": "apenas imprimir todas as páginas, sem visualizar o documento.",
+        "C": "gerar automaticamente o sumário do documento.",
+        "D": "inserir cabeçalho e rodapé.",
+        "E": "converter o documento em tabela."
+      },
+      "correta": "A",
+      "justificativa": "A tela de impressão mostra a visualização e permite escolher impressora, cópias, páginas (todas, atual, seleção ou intervalo), frente e verso, orientação e outras opções.",
+      "porQueErradas": {
+        "B": "É possível visualizar e escolher quais páginas imprimir.",
+        "C": "O sumário é inserido pela guia Referências.",
+        "D": "Cabeçalho e rodapé ficam na guia Inserir.",
+        "E": "Essa conversão não é feita pela tela de impressão."
+      }
+    }
+  ]
+}

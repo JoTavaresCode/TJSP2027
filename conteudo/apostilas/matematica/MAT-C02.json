@@ -1,0 +1,262 @@
+{
+  "id": "MAT-C02",
+  "disciplina": "matematica",
+  "numero": 2,
+  "titulo": "Razão, proporção e porcentagem",
+  "topicosEdital": ["MAT-T03", "MAT-T04", "MAT-T13"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Todos os exemplos, figuras e questões foram criados para fins didáticos.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco III, Matemática, itens 3 (razão e proporção), 4 (porcentagem) e 13 (resolução de situações-problema).",
+    "Grandezas diretamente e inversamente proporcionais são aprofundadas no Capítulo 3 (regra de três)."
+  ],
+  "textos": [],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai calcular e interpretar razões (inclusive escalas), resolver proporções, dividir uma quantia em partes proporcionais e resolver com segurança problemas de porcentagem: parte de um todo, aumentos, descontos, aumentos e descontos sucessivos e variação percentual.",
+    "oQueVaiAprender": [
+      "O que é **razão** e como ler “a está para b”.",
+      "Como usar **escalas** de mapas e plantas.",
+      "O que é **proporção** e a sua propriedade fundamental (produto cruzado).",
+      "Como fazer **divisão proporcional** (repartir uma quantia em partes proporcionais).",
+      "O que é **porcentagem** e como calcular x% de um valor.",
+      "Como calcular **aumentos e descontos** com o fator multiplicativo.",
+      "Por que dois aumentos de 10% **não** dão 20%.",
+      "Como calcular a **variação percentual** e quanto um valor representa de outro."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "Razão, proporção e porcentagem são formas diferentes de **comparar** quantidades. Quando você diz que “de cada 10 pessoas da fila, 3 eram idosas”, está usando uma razão. Quando diz que “a receita para 4 pessoas usa 2 xícaras de arroz, então para 8 pessoas uso 4 xícaras”, está usando uma proporção. E quando vê “desconto de 20%”, está diante de uma porcentagem." },
+      { "tipo": "p", "texto": "Esses três assuntos estão ligados: uma porcentagem é uma razão com denominador 100, e muitos problemas de porcentagem se resolvem com uma proporção. Entender a ligação entre eles facilita muito." },
+      { "tipo": "atencao", "titulo": "O que mais erra quem está começando", "texto": "Somar porcentagens que deveriam ser multiplicadas (aumentos sucessivos) e calcular a variação percentual sobre o valor errado. Esta aula mostra, passo a passo, como evitar os dois erros." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Razão", "texto": "Comparação entre dois números por meio de uma divisão. A razão entre a e b (com b ≠ 0) é a/b, lida “a está para b”. O primeiro número é o **antecedente**; o segundo, o **consequente**." },
+      { "tipo": "definicao", "termo": "Escala", "texto": "Razão entre uma medida no desenho (mapa, planta, maquete) e a medida real, **na mesma unidade**. Escala 1:50.000 = 1 cm no mapa corresponde a 50.000 cm na realidade." },
+      { "tipo": "definicao", "termo": "Proporção", "texto": "Igualdade entre duas razões: a/b = c/d. Lê-se “a está para b assim como c está para d”." },
+      { "tipo": "definicao", "termo": "Propriedade fundamental", "texto": "Em toda proporção, o produto dos meios é igual ao produto dos extremos: se a/b = c/d, então a × d = b × c (o famoso “multiplicar em cruz”)." },
+      { "tipo": "definicao", "termo": "Grandezas diretamente proporcionais", "texto": "Quando uma dobra, a outra também dobra (ex.: quantidade comprada e valor pago)." },
+      { "tipo": "definicao", "termo": "Grandezas inversamente proporcionais", "texto": "Quando uma dobra, a outra cai pela metade (ex.: número de trabalhadores e tempo para fazer o mesmo serviço). Aprofundado no Capítulo 3." },
+      { "tipo": "definicao", "termo": "Divisão proporcional", "texto": "Repartir uma quantia em partes proporcionais a certos números (ex.: dividir um prêmio na proporção do tempo trabalhado por cada pessoa)." },
+      { "tipo": "definicao", "termo": "Porcentagem", "texto": "Razão com denominador 100. 25% = 25/100 = 0,25 = 1/4." },
+      { "tipo": "definicao", "termo": "Fator multiplicativo", "texto": "Número pelo qual se multiplica um valor para aplicar um aumento ou desconto. Aumento de i%: fator (1 + i/100). Desconto de i%: fator (1 − i/100)." },
+      { "tipo": "definicao", "termo": "Variação percentual", "texto": "Quanto um valor mudou em relação ao valor **inicial**: (valor final − valor inicial) ÷ valor inicial × 100." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Razão",
+        "blocos": [
+          { "tipo": "p", "texto": "Numa sala há 12 homens e 18 mulheres. A razão entre homens e mulheres é 12/18, que simplificada dá **2/3**: para cada 2 homens, há 3 mulheres." },
+          { "tipo": "tabela", "cabecalho": ["Razão pedida", "Conta", "Resultado"], "linhas": [["Homens para mulheres", "12/18", "2/3"], ["Mulheres para homens", "18/12", "3/2"], ["Homens para o total", "12/30", "2/5"], ["Mulheres para o total", "18/30", "3/5"]] },
+          { "tipo": "atencao", "titulo": "A ordem importa", "texto": "“Razão entre A e B” = A/B. Trocar a ordem dá outro resultado. Leia com atenção qual grandeza vem primeiro e se a comparação é com a outra parte ou com o **total**." },
+          { "tipo": "p", "texto": "**Razões com unidades:** velocidade média (km/h) e densidade demográfica (habitantes/km²) também são razões. Um carro que percorre 180 km em 2 horas tem velocidade média de 180 ÷ 2 = 90 km/h." }
+        ]
+      },
+      {
+        "titulo": "2. Escala",
+        "blocos": [
+          { "tipo": "p", "texto": "Escala = medida no desenho ÷ medida real, com as duas na **mesma unidade**. Na escala 1:50.000, cada 1 cm do mapa vale 50.000 cm reais." },
+          { "tipo": "passos", "itens": ["Mapa na escala 1:50.000; distância no mapa: 6 cm.", "Distância real = 6 × 50.000 = 300.000 cm.", "Converta: 300.000 cm ÷ 100 = 3.000 m; 3.000 m ÷ 1.000 = **3 km**."] },
+          { "tipo": "tabela", "cabecalho": ["De", "Para", "Faça"], "linhas": [["cm", "m", "÷ 100"], ["m", "km", "÷ 1.000"], ["cm", "km", "÷ 100.000"], ["m", "cm", "× 100"]] },
+          { "tipo": "atencao", "texto": "O erro mais comum em escala é a **conversão de unidades**. Faça a conta em centímetros e só converta no final." }
+        ]
+      },
+      {
+        "titulo": "3. Proporção e propriedade fundamental",
+        "blocos": [
+          { "tipo": "p", "texto": "Uma proporção é a igualdade entre duas razões. Para encontrar um termo desconhecido, use a propriedade fundamental (multiplicação em cruz)." },
+          { "tipo": "passos", "itens": ["Resolva x/12 = 15/20.", "Multiplique em cruz: 20 × x = 12 × 15.", "20x = 180.", "x = 180 ÷ 20 = **9**.", "Confira: 9/12 = 0,75 e 15/20 = 0,75 ✓"] },
+          { "tipo": "atencao", "titulo": "Raciocínio aditivo: o erro clássico", "texto": "Em proporções, as quantidades crescem **multiplicando**, não somando. Se 2 cadernos custam R$ 10, 4 cadernos custam R$ 20 (dobrou), e não R$ 12 (“somou 2”)." }
+        ]
+      },
+      {
+        "titulo": "4. Divisão proporcional",
+        "blocos": [
+          { "tipo": "p", "texto": "Para dividir uma quantia em partes **diretamente proporcionais** a alguns números: some os números (total de “partes”), descubra quanto vale uma parte e multiplique." },
+          { "tipo": "figura", "legenda": "R$ 3.600 divididos na proporção 4 : 5 → 9 partes de R$ 400. A recebe 4 partes (R$ 1.600) e B recebe 5 partes (R$ 2.000).", "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 120' role='img' aria-label='Barra dividida em 9 partes iguais de 400 reais: 4 partes para A e 5 partes para B'><g font-family='Segoe UI, Arial' font-size='12' text-anchor='middle'><g stroke='#1b2a4a' stroke-width='1.5'><rect x='20' y='30' width='58' height='40' fill='#fde7d5'/><rect x='78' y='30' width='58' height='40' fill='#fde7d5'/><rect x='136' y='30' width='58' height='40' fill='#fde7d5'/><rect x='194' y='30' width='58' height='40' fill='#fde7d5'/><rect x='252' y='30' width='58' height='40' fill='#e8edf6'/><rect x='310' y='30' width='58' height='40' fill='#e8edf6'/><rect x='368' y='30' width='58' height='40' fill='#e8edf6'/><rect x='426' y='30' width='58' height='40' fill='#e8edf6'/><rect x='484' y='30' width='58' height='40' fill='#e8edf6'/></g><g fill='#1f2937'><text x='49' y='55'>400</text><text x='107' y='55'>400</text><text x='165' y='55'>400</text><text x='223' y='55'>400</text><text x='281' y='55'>400</text><text x='339' y='55'>400</text><text x='397' y='55'>400</text><text x='455' y='55'>400</text><text x='513' y='55'>400</text></g><text x='136' y='22' fill='#9a3412' font-weight='700'>A: 4 partes</text><text x='397' y='22' fill='#1b2a4a' font-weight='700'>B: 5 partes</text><text x='136' y='92' fill='#9a3412'>4 × 400 = R$ 1.600</text><text x='397' y='92' fill='#1b2a4a'>5 × 400 = R$ 2.000</text><text x='281' y='114' fill='#4b5563'>Total: 9 partes = R$ 3.600</text></g></svg>" },
+          { "tipo": "passos", "itens": ["Dividir R$ 3.600 entre A e B na proporção 4 e 5.", "Total de partes: 4 + 5 = 9.", "Valor de uma parte: 3.600 ÷ 9 = 400.", "A: 4 × 400 = **R$ 1.600**; B: 5 × 400 = **R$ 2.000**.", "Confira: 1.600 + 2.000 = 3.600 ✓"] },
+          { "tipo": "atencao", "texto": "Divisão proporcional **não** é divisão em partes iguais. Quem tem o maior número da proporção recebe mais." }
+        ]
+      },
+      {
+        "titulo": "5. Porcentagem: calcular x% de um valor",
+        "blocos": [
+          { "tipo": "p", "texto": "Para calcular x% de um valor, multiplique o valor por x/100 (ou pelo decimal correspondente)." },
+          { "tipo": "tabela", "cabecalho": ["Porcentagem", "Fração", "Decimal", "Atalho"], "linhas": [["50%", "1/2", "0,5", "metade"], ["25%", "1/4", "0,25", "metade da metade"], ["10%", "1/10", "0,1", "anda a vírgula uma casa para a esquerda"], ["1%", "1/100", "0,01", "anda a vírgula duas casas"], ["20%", "1/5", "0,2", "2 × 10%"], ["75%", "3/4", "0,75", "50% + 25%"]] },
+          { "tipo": "passos", "itens": ["Calcular 35% de 240.", "10% de 240 = 24 → 30% = 3 × 24 = 72.", "5% = metade de 10% = 12.", "35% = 72 + 12 = **84**. (Ou: 240 × 0,35 = 84.)"] },
+          { "tipo": "p", "texto": "**Quanto um valor representa do outro:** divida a parte pelo todo e multiplique por 100. 54 de 72 → 54 ÷ 72 = 0,75 = **75%**." }
+        ]
+      },
+      {
+        "titulo": "6. Aumentos e descontos",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Situação", "Fator", "Exemplo"], "linhas": [["Aumento de 8%", "1,08", "R$ 2.500 × 1,08 = R$ 2.700"], ["Desconto de 12%", "0,88", "R$ 250 × 0,88 = R$ 220"], ["Aumento de 100%", "2", "o valor dobra"], ["Desconto de 50%", "0,5", "o valor cai pela metade"]] },
+          { "tipo": "atencao", "titulo": "O que a questão pergunta?", "texto": "O **valor do desconto** (R$ 30) é diferente do **preço final** (R$ 220). Releia o enunciado antes de marcar." }
+        ]
+      },
+      {
+        "titulo": "7. Aumentos e descontos sucessivos",
+        "blocos": [
+          { "tipo": "p", "texto": "Quando um aumento (ou desconto) é aplicado **sobre o valor já alterado**, os fatores se **multiplicam**. Por isso, dois aumentos seguidos não se somam." },
+          { "tipo": "passos", "itens": ["Preço sobe 10% e depois mais 20%.", "Fatores: 1,10 e 1,20.", "Fator total: 1,10 × 1,20 = 1,32.", "Aumento total: **32%** (e não 30%)."] },
+          { "tipo": "passos", "itens": ["Produto de R$ 500 com desconto de 20% e, depois, mais 10%.", "500 × 0,80 = 400.", "400 × 0,90 = **360**.", "Desconto total: 140 de 500 = 28% (e não 30%)."] },
+          { "tipo": "atencao", "texto": "Um aumento de 10% seguido de um desconto de 10% **não** volta ao valor original: 100 × 1,1 × 0,9 = 99. O valor final fica 1% menor." }
+        ]
+      },
+      {
+        "titulo": "8. Variação percentual",
+        "blocos": [
+          { "tipo": "p", "texto": "A variação percentual compara a mudança com o **valor inicial**." },
+          { "tipo": "passos", "itens": ["Um valor passou de 80 para 100.", "Diferença: 100 − 80 = 20.", "Divida pelo valor **inicial**: 20 ÷ 80 = 0,25.", "Variação: **+25%**."] },
+          { "tipo": "atencao", "titulo": "Sobre qual valor?", "texto": "Se o valor voltar de 100 para 80, a variação é 20 ÷ 100 = −20%. A mesma diferença (20) dá percentuais diferentes, porque a base (o valor inicial) mudou." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Equipe do cartório (razão)", "texto": "De 20 servidores, 8 trabalham no atendimento: a razão entre atendimento e total é 8/20 = 2/5 = 40%." },
+      { "tipo": "exemplo", "titulo": "Receita (proporção)", "texto": "Para 4 pessoas, 300 g de macarrão. Para 6 pessoas: 300/4 = x/6 → x = 450 g." },
+      { "tipo": "exemplo", "titulo": "Herança (divisão proporcional)", "texto": "R$ 1.800 divididos entre três irmãos na proporção de suas idades, 2, 3 e 4 anos: 9 partes de R$ 200 → R$ 400, R$ 600 e R$ 800." },
+      { "tipo": "exemplo", "titulo": "Liquidação (desconto)", "texto": "Uma camisa de R$ 80 com 25% de desconto: 80 × 0,75 = R$ 60." },
+      { "tipo": "exemplo", "titulo": "Conta de luz (variação)", "texto": "A conta passou de R$ 150 para R$ 180: (180 − 150) ÷ 150 = 0,2 → aumento de 20%." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Escala",
+        "pergunta": "Num mapa na escala 1:50.000, duas cidades estão a 6 cm uma da outra. Qual a distância real, em km?",
+        "passos": ["6 cm × 50.000 = 300.000 cm.", "300.000 cm ÷ 100 = 3.000 m.", "3.000 m ÷ 1.000 = 3 km."],
+        "resposta": "3 km."
+      },
+      {
+        "titulo": "Exemplo 2 — Divisão proporcional",
+        "pergunta": "Duas servidoras dividirão R$ 3.600 em partes proporcionais a 4 e 5 (dias trabalhados num mutirão). Quanto recebe a que trabalhou 5 dias?",
+        "passos": ["Total de partes: 4 + 5 = 9.", "Uma parte: 3.600 ÷ 9 = 400.", "5 partes: 5 × 400 = 2.000."],
+        "resposta": "R$ 2.000."
+      },
+      {
+        "titulo": "Exemplo 3 — Aumentos sucessivos",
+        "pergunta": "Um preço aumentou 10% num mês e 20% no mês seguinte. Qual foi o aumento total?",
+        "passos": ["Fatores: 1,1 e 1,2.", "1,1 × 1,2 = 1,32.", "1,32 − 1 = 0,32 = 32%.", "Confira com um valor: R$ 100 → R$ 110 → R$ 132."],
+        "resposta": "32%."
+      },
+      {
+        "titulo": "Exemplo 4 — Porcentagem de porcentagem",
+        "pergunta": "Numa turma de 40 alunos, 60% são mulheres e, dessas, 25% usam óculos. Quantas mulheres usam óculos?",
+        "passos": ["Mulheres: 60% de 40 = 0,6 × 40 = 24.", "25% das mulheres: 0,25 × 24 = 6.", "Atenção: os 25% são calculados sobre as mulheres, não sobre a turma toda."],
+        "resposta": "6 mulheres."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de Matemática de nível médio. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Porcentagem aparece quase sempre dentro de situações do cotidiano: preços, salários, descontos, votações, pesquisas.",
+        "Questões com duas etapas (desconto sobre desconto, “dessas, x%...”) são comuns e testam se você aplica a segunda porcentagem sobre o valor certo.",
+        "Alternativas erradas costumam corresponder a erros previsíveis: somar porcentagens sucessivas, calcular a variação sobre o valor final, responder o valor do desconto em vez do preço final.",
+        "Divisão proporcional (entre sócios, irmãos, setores) e escalas de mapas e plantas também são temas frequentes.",
+        "Sem calculadora: use os atalhos (10%, 5%, 25%, 50%) e as frações equivalentes."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Somar porcentagens sucessivas (10% + 20% = 30%).", "correcao": "Multiplique os fatores: 1,1 × 1,2 = 1,32 → 32%." },
+      { "erro": "Calcular a variação percentual sobre o valor final.", "correcao": "Divida a diferença pelo valor inicial." },
+      { "erro": "Responder o valor do desconto quando a pergunta pede o preço final (ou o contrário).", "correcao": "Releia a pergunta antes de marcar." },
+      { "erro": "Dividir em partes iguais quando a questão pede divisão proporcional.", "correcao": "Some os números da proporção para achar o total de partes." },
+      { "erro": "Raciocinar somando em vez de multiplicar numa proporção.", "correcao": "Em grandezas proporcionais, se uma dobra, a outra dobra." },
+      { "erro": "Errar a conversão de unidades na escala.", "correcao": "Calcule em centímetros e converta só no final (cm → m: ÷ 100; m → km: ÷ 1.000)." },
+      { "erro": "Aplicar a segunda porcentagem sobre o total em “dessas, 25%”.", "correcao": "“Dessas” indica que a base é o resultado anterior." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Assunto", "Fórmula / regra", "Exemplo"],
+      "linhas": [
+        ["Razão", "a/b (ordem importa)", "12 H e 18 M → H/M = 2/3"],
+        ["Escala", "desenho ÷ real (mesma unidade)", "1:50.000, 6 cm → 3 km"],
+        ["Proporção", "a/b = c/d → a·d = b·c", "x/12 = 15/20 → x = 9"],
+        ["Divisão proporcional", "total ÷ soma das partes × parte", "3.600 em 4:5 → 1.600 e 2.000"],
+        ["x% de V", "V × x/100", "35% de 240 = 84"],
+        ["Aumento de i%", "V × (1 + i/100)", "2.500 + 8% = 2.700"],
+        ["Desconto de i%", "V × (1 − i/100)", "250 − 12% = 220"],
+        ["Sucessivos", "multiplica os fatores", "+10% e +20% = +32%"],
+        ["Variação", "(final − inicial) ÷ inicial", "80 → 100 = +25%"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Razão, proporção e %",
+      "filhos": [
+        { "rotulo": "Razão", "filhos": [{ "rotulo": "a/b, ordem importa" }, { "rotulo": "Escala: mesma unidade" }, { "rotulo": "km/h, hab/km²" }] },
+        { "rotulo": "Proporção", "filhos": [{ "rotulo": "a/b = c/d" }, { "rotulo": "Produto em cruz" }, { "rotulo": "Multiplicar, não somar" }] },
+        { "rotulo": "Divisão proporcional", "filhos": [{ "rotulo": "Somar as partes" }, { "rotulo": "Valor de 1 parte" }] },
+        { "rotulo": "Porcentagem", "filhos": [{ "rotulo": "x/100" }, { "rotulo": "10%, 25%, 50%" }, { "rotulo": "Parte ÷ todo" }] },
+        { "rotulo": "Aumento e desconto", "filhos": [{ "rotulo": "Fator 1 + i" }, { "rotulo": "Fator 1 − i" }, { "rotulo": "Sucessivos: multiplica" }] },
+        { "rotulo": "Variação", "filhos": [{ "rotulo": "Diferença ÷ inicial" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-MAT-C02-01", "tipo": "multipla", "enunciado": "Numa equipe há 6 homens e 9 mulheres. Qual é a razão entre mulheres e homens?", "alternativas": ["2/3", "3/2", "2/5", "3/5", "6/15"], "correta": 1, "explicacao": "Mulheres/homens = 9/6 = 3/2. A ordem da razão segue a ordem do enunciado." },
+      { "id": "EX-MAT-C02-02", "tipo": "multipla", "enunciado": "Resolva a proporção x/8 = 6/4.", "alternativas": ["3", "10", "12", "16", "32"], "correta": 2, "explicacao": "4x = 8 × 6 = 48 → x = 12." },
+      { "id": "EX-MAT-C02-03", "tipo": "associacao", "enunciado": "Associe cada porcentagem à fração equivalente.", "opcoes": ["1/2", "1/4", "3/4", "1/5", "1/10"], "itens": [
+        { "texto": "50%", "resposta": "1/2" },
+        { "texto": "25%", "resposta": "1/4" },
+        { "texto": "75%", "resposta": "3/4" },
+        { "texto": "20%", "resposta": "1/5" },
+        { "texto": "10%", "resposta": "1/10" }
+      ], "explicacao": "Porcentagem é razão com denominador 100: 50/100 = 1/2, 25/100 = 1/4, 75/100 = 3/4, 20/100 = 1/5, 10/100 = 1/10." },
+      { "id": "EX-MAT-C02-04", "tipo": "certo-errado", "enunciado": "Um aumento de 10% seguido de outro aumento de 10% equivale a um aumento total de 20%.", "correta": false, "explicacao": "Errado. 1,1 × 1,1 = 1,21 → aumento total de 21%." },
+      { "id": "EX-MAT-C02-05", "tipo": "multipla", "enunciado": "Quanto é 15% de 300?", "alternativas": ["15", "30", "45", "60", "255"], "correta": 2, "explicacao": "10% de 300 = 30; 5% = 15; 15% = 45." },
+      { "id": "EX-MAT-C02-06", "tipo": "lacuna", "enunciado": "Para aplicar um desconto de 30%, multiplico o preço por [1]. Para aplicar um aumento de 30%, multiplico por [2].", "lacunas": [
+        { "opcoes": ["0,3", "0,7", "1,3"], "resposta": "0,7" },
+        { "opcoes": ["0,3", "0,7", "1,3"], "resposta": "1,3" }
+      ], "explicacao": "Desconto: 1 − 0,3 = 0,7. Aumento: 1 + 0,3 = 1,3." },
+      { "id": "EX-MAT-C02-07", "tipo": "certo-errado", "enunciado": "Se um valor passa de 50 para 60, a variação percentual é de 20%.", "correta": true, "explicacao": "Certo. (60 − 50) ÷ 50 = 10 ÷ 50 = 0,2 = 20%." },
+      { "id": "EX-MAT-C02-08", "tipo": "multipla", "enunciado": "R$ 600 serão divididos entre duas pessoas na proporção 1 : 2. Quanto recebe quem tem a parte maior?", "alternativas": ["R$ 200", "R$ 300", "R$ 400", "R$ 450", "R$ 600"], "correta": 2, "explicacao": "Total de partes: 1 + 2 = 3. Uma parte: 600 ÷ 3 = 200. Parte maior: 2 × 200 = 400." },
+      { "id": "EX-MAT-C02-09", "tipo": "resposta-curta", "enunciado": "Explique, com um exemplo de valor, por que um aumento de 10% seguido de um desconto de 10% não faz o preço voltar ao valor original.", "modelo": "Partindo de R$ 100: com aumento de 10%, vai para R$ 110. O desconto de 10% é calculado sobre R$ 110 (e não sobre R$ 100): 10% de 110 = 11, e o preço vai para R$ 99. Como as porcentagens incidem sobre bases diferentes, o resultado final é 1% menor que o original.", "criterios": ["Usei um valor de exemplo e fiz as duas etapas.", "Mostrei que o desconto incide sobre o valor já aumentado.", "Cheguei a um resultado menor que o original.", "Expliquei que as bases de cálculo são diferentes."] }
+    ],
+    "questoesEstiloVunesp": ["Q-MAT-0017", "Q-MAT-0018", "Q-MAT-0019", "Q-MAT-0020", "Q-MAT-0021", "Q-MAT-0022", "Q-MAT-0023", "Q-MAT-0024", "Q-MAT-0025", "Q-MAT-0026"],
+    "resumo": [
+      "**Razão** compara dois números por divisão (a/b); a ordem importa. **Escala** é uma razão entre desenho e realidade, na mesma unidade.",
+      "**Proporção** é a igualdade de duas razões; resolve-se com o produto em cruz.",
+      "**Divisão proporcional:** some os números da proporção, ache o valor de uma parte e multiplique.",
+      "**Porcentagem** é razão com denominador 100; x% de V = V × x/100. Atalhos: 10%, 5%, 25%, 50%.",
+      "**Aumento:** fator 1 + i; **desconto:** fator 1 − i.",
+      "**Sucessivos:** multiplique os fatores (10% e 20% → 32%).",
+      "**Variação percentual:** (final − inicial) ÷ inicial.",
+      "Leia a pergunta: valor do desconto ≠ preço final; “dessas” indica nova base."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "12 homens e 18 mulheres: razão homens/mulheres?", "resposta": "2/3." },
+      { "pergunta": "Escala 1:100.000, 5 cm no mapa = ? km", "resposta": "500.000 cm = 5 km." },
+      { "pergunta": "Fator de um desconto de 15%?", "resposta": "0,85." },
+      { "pergunta": "+20% e depois −20%: o preço volta ao original?", "resposta": "Não: 1,2 × 0,8 = 0,96 → 4% menor." },
+      { "pergunta": "De 200 para 150: variação?", "resposta": "−50 ÷ 200 = −25%." },
+      { "pergunta": "Quanto é 25% de 64?", "resposta": "16." },
+      { "pergunta": "R$ 900 na proporção 2 e 7: maior parte?", "resposta": "9 partes de 100 → 700." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Porcentagens do dia a dia",
+      "instrucoes": [
+        "Separe três anúncios de promoção (folhetos, sites). Para cada um, calcule o preço final e confira se o anúncio está correto.",
+        "Pegue duas contas mensais (luz, água, celular) de meses diferentes e calcule a variação percentual entre elas.",
+        "Simule: um produto de R$ 200 sobe 10% e depois tem desconto de 10%. Calcule o preço final e explique o resultado a alguém.",
+        "Se tiver um mapa com escala (atlas, Google Maps impresso), meça uma distância com a régua e calcule a distância real."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e resolve aumentos sucessivos e variações percentuais sem consultar a apostila.",
+      "checklist": [
+        "Calculo razões respeitando a ordem e diferenciando parte e total.",
+        "Resolvo problemas de escala com conversão de unidades.",
+        "Resolvo proporções pelo produto em cruz.",
+        "Faço divisão proporcional.",
+        "Calculo x% de um valor com atalhos.",
+        "Aplico aumentos e descontos com fator multiplicativo.",
+        "Calculo aumentos e descontos sucessivos multiplicando fatores.",
+        "Calculo a variação percentual sobre o valor inicial."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Resolva as 6 questões sem consultar a apostila e sem calculadora. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "questoes": ["Q-MAT-0027", "Q-MAT-0028", "Q-MAT-0029", "Q-MAT-0030", "Q-MAT-0031", "Q-MAT-0032"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "disciplina": "matematica",
+  "questoes": [
+    {
+      "id": "Q-MAT-0033", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05", "MAT-T13"],
+      "assunto": "Regra de três", "subassunto": "Simples direta", "dificuldade": 1,
+      "enunciado": "Se 5 resmas de papel custam R$ 120,00, então 8 resmas do mesmo papel custam",
+      "alternativas": { "A": "R$ 75,00.", "B": "R$ 123,00.", "C": "R$ 192,00.", "D": "R$ 600,00.", "E": "R$ 960,00." },
+      "correta": "C",
+      "justificativa": "Grandezas diretas: 120 ÷ 5 = 24 por resma; 8 × 24 = 192.",
+      "porQueErradas": {
+        "A": "Tratou a relação como inversa: 120 × 5 ÷ 8 = 75.",
+        "B": "Raciocínio aditivo: somou a diferença de resmas (3) ao preço.",
+        "D": "Multiplicou 120 por 5.",
+        "E": "Multiplicou 120 por 8 e não dividiu por 5."
+      }
+    },
+    {
+      "id": "Q-MAT-0034", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05", "MAT-T13"],
+      "assunto": "Regra de três", "subassunto": "Simples inversa", "dificuldade": 2,
+      "enunciado": "Seis servidores digitalizam o acervo de um cartório em 12 dias. Mantido o mesmo ritmo de trabalho por servidor, 9 servidores digitalizariam o mesmo acervo em",
+      "alternativas": { "A": "4 dias.", "B": "8 dias.", "C": "15 dias.", "D": "18 dias.", "E": "54 dias." },
+      "correta": "B",
+      "justificativa": "Mais servidores → menos dias (inversa). 6 × 12 = 72; 72 ÷ 9 = 8.",
+      "porQueErradas": {
+        "A": "Dividiu 12 pela diferença de servidores (3).",
+        "C": "Raciocínio aditivo: 12 + 3.",
+        "D": "Tratou como direta: 12 × 9 ÷ 6 = 18.",
+        "E": "Multiplicou 6 por 9."
+      }
+    },
+    {
+      "id": "Q-MAT-0035", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05", "MAT-T13"],
+      "assunto": "Regra de três", "subassunto": "Simples inversa", "dificuldade": 1,
+      "enunciado": "Um carro faz uma viagem em 3 horas, a uma velocidade média de 60 km/h. Pela mesma estrada, a uma velocidade média de 90 km/h, a viagem duraria",
+      "alternativas": { "A": "1 hora.", "B": "1 hora e 30 minutos.", "C": "2 horas.", "D": "4 horas e 30 minutos.", "E": "6 horas." },
+      "correta": "C",
+      "justificativa": "Velocidade e tempo são inversamente proporcionais. Distância: 60 × 3 = 180 km; 180 ÷ 90 = 2 horas.",
+      "porQueErradas": {
+        "A": "Não corresponde a nenhuma relação correta entre as grandezas.",
+        "B": "Dividiu 3 horas por 2.",
+        "D": "Tratou como direta: 3 × 90 ÷ 60 = 4,5 horas.",
+        "E": "Dobrou o tempo, como se a velocidade maior aumentasse a duração."
+      }
+    },
+    {
+      "id": "Q-MAT-0036", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05", "MAT-T13"],
+      "assunto": "Regra de três", "subassunto": "Composta", "dificuldade": 3,
+      "enunciado": "Oito escreventes, trabalhando 6 horas por dia, analisam 480 processos em 5 dias. Mantido o mesmo ritmo, 10 escreventes, trabalhando 8 horas por dia, analisarão, em 3 dias,",
+      "alternativas": { "A": "288 processos.", "B": "360 processos.", "C": "480 processos.", "D": "600 processos.", "E": "800 processos." },
+      "correta": "C",
+      "justificativa": "Todas as grandezas são diretas em relação aos processos: x = 480 × (10/8) × (8/6) × (3/5) = 480 × 1 = 480.",
+      "porQueErradas": {
+        "A": "Considerou apenas a variação de dias: 480 × 3/5.",
+        "B": "Ignorou a variação de horas: 480 × 10/8 × 3/5.",
+        "D": "Considerou apenas a variação de escreventes: 480 × 10/8.",
+        "E": "Ignorou a variação de dias: 480 × 10/8 × 8/6."
+      }
+    },
+    {
+      "id": "Q-MAT-0037", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05", "MAT-T13"],
+      "assunto": "Regra de três", "subassunto": "Composta com inversas", "dificuldade": 3,
+      "enunciado": "Seis operários, trabalhando 8 horas por dia, constroem um muro em 10 dias. Mantido o mesmo ritmo por operário, 4 operários, trabalhando 6 horas por dia, construirão um muro igual em",
+      "alternativas": { "A": "5 dias.", "B": "7,5 dias.", "C": "15 dias.", "D": "20 dias.", "E": "30 dias." },
+      "correta": "D",
+      "justificativa": "Menos operários e menos horas → mais dias (as duas grandezas são inversas em relação aos dias): x = 10 × (6/4) × (8/6) = 20.",
+      "porQueErradas": {
+        "A": "Tratou as duas grandezas como diretas: 10 × 4/6 × 6/8.",
+        "B": "Considerou apenas as horas, como grandeza direta: 10 × 6/8.",
+        "C": "Considerou apenas a variação de operários: 10 × 6/4.",
+        "E": "Montou errado a razão das horas, multiplicando por 2 em vez de 8/6."
+      }
+    },
+    {
+      "id": "Q-MAT-0038", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T06"],
+      "assunto": "Médias", "subassunto": "Média simples", "dificuldade": 1,
+      "enunciado": "As notas de uma candidata em quatro simulados foram 6, 7, 8 e 9. A média aritmética dessas notas é",
+      "alternativas": { "A": "6.", "B": "6,5.", "C": "7.", "D": "7,25.", "E": "7,5." },
+      "correta": "E",
+      "justificativa": "(6 + 7 + 8 + 9) ÷ 4 = 30 ÷ 4 = 7,5.",
+      "porQueErradas": {
+        "A": "É a menor nota, não a média.",
+        "B": "É a média apenas das duas primeiras notas.",
+        "C": "É a média apenas da primeira e da terceira notas.",
+        "D": "Resulta de um erro na soma (29 em vez de 30)."
+      }
+    },
+    {
+      "id": "Q-MAT-0039", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T06"],
+      "assunto": "Médias", "subassunto": "Média ponderada", "dificuldade": 2,
+      "enunciado": "Em um curso, a nota final é a média ponderada de uma prova (peso 1), de um trabalho (peso 2) e de um seminário (peso 2). Uma aluna tirou 4 na prova, 6 no trabalho e 9 no seminário. Sua nota final foi",
+      "alternativas": { "A": "6,33.", "B": "6,8.", "C": "7.", "D": "7,5.", "E": "34." },
+      "correta": "B",
+      "justificativa": "(4 × 1 + 6 × 2 + 9 × 2) ÷ (1 + 2 + 2) = 34 ÷ 5 = 6,8.",
+      "porQueErradas": {
+        "A": "É a média simples (19 ÷ 3), sem considerar os pesos.",
+        "C": "Dividiu 34 por 5 de forma errada ou arredondou indevidamente.",
+        "D": "É a média apenas do trabalho e do seminário.",
+        "E": "É a soma ponderada, sem dividir pela soma dos pesos."
+      }
+    },
+    {
+      "id": "Q-MAT-0040", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T06", "MAT-T13"],
+      "assunto": "Médias", "subassunto": "Nota necessária", "dificuldade": 2,
+      "enunciado": "Para ser aprovado, um aluno precisa de média 7 em quatro provas. Nas três primeiras, tirou 5, 6 e 8. A nota mínima que ele precisa tirar na quarta prova é",
+      "alternativas": { "A": "6,33.", "B": "7.", "C": "8.", "D": "9.", "E": "10." },
+      "correta": "D",
+      "justificativa": "Soma necessária: 4 × 7 = 28. Soma atual: 5 + 6 + 8 = 19. Falta: 28 − 19 = 9.",
+      "porQueErradas": {
+        "A": "É a média das três primeiras notas.",
+        "B": "Achou que bastaria tirar a própria média desejada.",
+        "C": "Repetiu a maior nota obtida.",
+        "E": "É a nota máxima, mais do que o necessário."
+      }
+    },
+    {
+      "id": "Q-MAT-0041", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05"],
+      "assunto": "Regra de três", "subassunto": "Classificação de grandezas", "dificuldade": 1,
+      "enunciado": "São inversamente proporcionais as grandezas",
+      "alternativas": {
+        "A": "quantidade de produtos comprados e valor total pago.",
+        "B": "distância percorrida e combustível consumido, para o mesmo carro.",
+        "C": "número de páginas impressas e tinta gasta.",
+        "D": "horas trabalhadas e salário recebido por hora fixa.",
+        "E": "número de torneiras iguais abertas e tempo para encher o mesmo tanque."
+      },
+      "correta": "E",
+      "justificativa": "Quanto mais torneiras, menos tempo para encher o tanque: as grandezas variam em sentidos opostos.",
+      "porQueErradas": {
+        "A": "Mais produtos → maior valor: diretamente proporcionais.",
+        "B": "Mais distância → mais combustível: diretamente proporcionais.",
+        "C": "Mais páginas → mais tinta: diretamente proporcionais.",
+        "D": "Mais horas → maior salário: diretamente proporcionais."
+      }
+    },
+    {
+      "id": "Q-MAT-0042", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T06"],
+      "assunto": "Médias", "subassunto": "Acréscimo de valor", "dificuldade": 2,
+      "enunciado": "A média aritmética de 5 números é 8. Se acrescentarmos o número 14 a esse conjunto, a nova média será",
+      "alternativas": { "A": "8.", "B": "9.", "C": "10,8.", "D": "11.", "E": "22." },
+      "correta": "B",
+      "justificativa": "Soma inicial: 5 × 8 = 40. Nova soma: 40 + 14 = 54. Nova quantidade: 6. Média: 54 ÷ 6 = 9.",
+      "porQueErradas": {
+        "A": "Supôs que a média não muda.",
+        "C": "Dividiu a nova soma por 5, esquecendo que a quantidade passou a 6.",
+        "D": "Calculou a média entre 8 e 14.",
+        "E": "Somou 8 e 14."
+      }
+    },
+    {
+      "id": "Q-MAT-0043", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Regra de três", "subassunto": "Simples direta", "dificuldade": 1,
+      "enunciado": "Uma impressora imprime 450 páginas em 15 minutos. No mesmo ritmo, em 40 minutos ela imprimirá",
+      "alternativas": { "A": "1.200 páginas.", "B": "1.350 páginas.", "C": "1.800 páginas.", "D": "4.500 páginas.", "E": "18.000 páginas." },
+      "correta": "A",
+      "justificativa": "450 ÷ 15 = 30 páginas por minuto; 40 × 30 = 1.200.",
+      "porQueErradas": {
+        "B": "Multiplicou 450 por 3, aproximando 40 minutos de 45.",
+        "C": "Multiplicou 450 por 4.",
+        "D": "Multiplicou 450 por 10.",
+        "E": "Multiplicou 450 por 40 sem dividir por 15."
+      }
+    },
+    {
+      "id": "Q-MAT-0044", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Regra de três", "subassunto": "Simples inversa", "dificuldade": 1,
+      "enunciado": "Doze torneiras iguais enchem um reservatório em 5 horas. Quinze torneiras iguais a essas encherão o mesmo reservatório em",
+      "alternativas": { "A": "3 horas.", "B": "4 horas.", "C": "6,25 horas.", "D": "7 horas.", "E": "8 horas." },
+      "correta": "B",
+      "justificativa": "Inversa: 12 × 5 = 60; 60 ÷ 15 = 4 horas.",
+      "porQueErradas": {
+        "A": "Não corresponde a nenhuma relação correta entre as grandezas.",
+        "C": "Tratou como direta: 5 × 15 ÷ 12.",
+        "D": "Não corresponde a nenhuma relação correta entre as grandezas.",
+        "E": "Raciocínio aditivo: 5 + 3."
+      }
+    },
+    {
+      "id": "Q-MAT-0045", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Regra de três", "subassunto": "Composta", "dificuldade": 3,
+      "enunciado": "Três máquinas iguais, funcionando 8 horas por dia, imprimem 7.200 folhetos por dia. Quatro máquinas iguais a essas, funcionando 6 horas por dia, imprimirão, por dia,",
+      "alternativas": { "A": "4.050 folhetos.", "B": "5.400 folhetos.", "C": "6.000 folhetos.", "D": "7.200 folhetos.", "E": "9.600 folhetos." },
+      "correta": "D",
+      "justificativa": "Máquinas e horas são diretas em relação aos folhetos: 7.200 × 4/3 × 6/8 = 7.200 × 1 = 7.200.",
+      "porQueErradas": {
+        "A": "Tratou as máquinas como grandeza inversa: 7.200 × 3/4 × 6/8.",
+        "B": "Considerou apenas a redução de horas: 7.200 × 6/8.",
+        "C": "Não corresponde a nenhuma combinação correta das razões.",
+        "E": "Considerou apenas o aumento de máquinas: 7.200 × 4/3."
+      }
+    },
+    {
+      "id": "Q-MAT-0046", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T06"], "avaliacaoFinal": true,
+      "assunto": "Médias", "subassunto": "Média ponderada", "dificuldade": 2,
+      "enunciado": "Uma candidata tirou 9 em uma prova de peso 1 e 6 em uma prova de peso 3. Sua média ponderada é",
+      "alternativas": { "A": "6,75.", "B": "7.", "C": "7,5.", "D": "15.", "E": "27." },
+      "correta": "A",
+      "justificativa": "(9 × 1 + 6 × 3) ÷ (1 + 3) = 27 ÷ 4 = 6,75.",
+      "porQueErradas": {
+        "B": "Considerou a nota 6 apenas duas vezes: (9 + 6 + 6) ÷ 3.",
+        "C": "É a média simples, sem pesos.",
+        "D": "Somou as duas notas.",
+        "E": "É a soma ponderada, sem dividir pela soma dos pesos."
+      }
+    },
+    {
+      "id": "Q-MAT-0047", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T06", "MAT-T13"], "avaliacaoFinal": true,
+      "assunto": "Médias", "subassunto": "Nota necessária", "dificuldade": 2,
+      "enunciado": "Para ser aprovada, a média de 3 provas deve ser 6. Uma aluna tirou 4 e 5 nas duas primeiras. Na terceira prova, ela precisa tirar, no mínimo,",
+      "alternativas": { "A": "4,5.", "B": "6.", "C": "9.", "D": "10.", "E": "18." },
+      "correta": "C",
+      "justificativa": "Soma necessária: 3 × 6 = 18. Soma atual: 9. Falta: 9.",
+      "porQueErradas": {
+        "A": "É a média das duas primeiras notas.",
+        "B": "Achou que bastaria tirar a média exigida.",
+        "D": "É a nota máxima, mais do que o necessário.",
+        "E": "É a soma necessária, não a nota que falta."
+      }
+    },
+    {
+      "id": "Q-MAT-0048", "categoria": "autoral", "capitulo": "MAT-C03", "topicosEdital": ["MAT-T05"], "avaliacaoFinal": true,
+      "assunto": "Regra de três", "subassunto": "Classificação de grandezas", "dificuldade": 1,
+      "enunciado": "São diretamente proporcionais as grandezas",
+      "alternativas": {
+        "A": "velocidade e tempo de viagem, para a mesma distância.",
+        "B": "número de pedreiros e dias para construir a mesma casa.",
+        "C": "número de torneiras iguais e tempo para encher o mesmo tanque.",
+        "D": "horas trabalhadas por dia e dias necessários para o mesmo serviço.",
+        "E": "distância percorrida e combustível consumido, para o mesmo carro nas mesmas condições."
+      },
+      "correta": "E",
+      "justificativa": "Quanto maior a distância, maior o consumo: as grandezas aumentam juntas.",
+      "porQueErradas": {
+        "A": "Mais velocidade → menos tempo: inversas.",
+        "B": "Mais pedreiros → menos dias: inversas.",
+        "C": "Mais torneiras → menos tempo: inversas.",
+        "D": "Mais horas por dia → menos dias: inversas."
+      }
+    }
+  ]
+}

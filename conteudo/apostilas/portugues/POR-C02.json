@@ -1,0 +1,311 @@
+{
+  "id": "POR-C02",
+  "disciplina": "portugues",
+  "numero": 2,
+  "titulo": "Informações literais e inferências",
+  "topicosEdital": ["POR-T02"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Todos os textos de treino, a tirinha, os exemplos e as questões foram criados para fins didáticos.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco I, item 2: informações literais e inferências possíveis.",
+    "Este capítulo aprofunda os conceitos de informação explícita, pressuposto, subentendido e inferência apresentados no Capítulo 1 (POR-C01)."
+  ],
+  "textos": [
+    {
+      "id": "TXT-POR-C02-01",
+      "titulo": "Ciclistas na cidade",
+      "genero": "Notícia (fictícia)",
+      "autoria": "Notícia fictícia, criada para fins didáticos. A cidade, a pesquisa e as pessoas citadas não existem.",
+      "paragrafos": [
+        "Uma pesquisa realizada pela prefeitura de Vale Claro com 1.200 moradores indicou que 18% deles usam a bicicleta para ir ao trabalho pelo menos três vezes por semana. Há cinco anos, levantamento semelhante registrava 9%. A maioria dos entrevistados que pedalam afirmou que começou a fazê-lo depois da inauguração da ciclovia da Avenida Central.",
+        "Entre os que não usam a bicicleta, o motivo mais citado foi a falta de segurança no trânsito, seguido da distância entre a casa e o trabalho. Alguns entrevistados também mencionaram a ausência de bicicletários nos locais de trabalho.",
+        "Segundo o secretário de Mobilidade, Rui Matos, a ampliação da rede de ciclovias pode aumentar ainda mais o número de ciclistas, mas depende da aprovação do orçamento do próximo ano. A prefeitura não informou quantos quilômetros de novas ciclovias pretende construir."
+      ]
+    },
+    {
+      "id": "TXT-POR-C02-02",
+      "titulo": "O guarda-chuva",
+      "genero": "Crônica",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "Seu Antônio esqueceu o guarda-chuva no ônibus pela terceira vez este ano. Desta vez, porém, não voltou para casa resmungando. Desceu no ponto, olhou para o céu, que ainda ameaçava chover, e sorriu.",
+        "É que, na semana passada, a neta lhe dera de presente uma capa amarela, dessas de criança, só que do tamanho dele. Ele jurou que nunca usaria aquilo. Agora, enquanto as primeiras gotas caíam, tirou a capa da mochila, vestiu-a sem pressa e seguiu pela calçada, devagar, como quem desfila.",
+        "Os vizinhos estranharam. A neta, quando soube, apenas comentou que o avô continuava o mesmo: teimoso até a primeira chuva."
+      ]
+    },
+    {
+      "id": "TXT-POR-C02-03",
+      "titulo": "Quarto arrumado",
+      "genero": "Tirinha (texto misto)",
+      "autoria": "Tirinha autoral, criada para fins didáticos.",
+      "larguraMax": 620,
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 620 230' role='img' aria-label='Tirinha em três quadros. Quadro 1: o filho diz à mãe: Mãe, já arrumei o quarto! Quadro 2: a mãe responde: Que ótimo! Daqui a pouco eu subo para ver. Quadro 3: o filho, sozinho no quarto, empurra uma pilha de roupas para debaixo da cama e pensa: Ainda dá tempo...'><g fill='#ffffff' stroke='#1f2937' stroke-width='2'><rect x='6' y='6' width='196' height='218' rx='6'/><rect x='212' y='6' width='196' height='218' rx='6'/><rect x='418' y='6' width='196' height='218' rx='6'/></g><g font-family='Segoe UI, Arial' font-size='12' fill='#1f2937'><rect x='16' y='16' width='176' height='46' rx='10' fill='#ffffff' stroke='#1f2937'/><text x='26' y='36'>Mãe, já arrumei</text><text x='26' y='52'>o quarto!</text><rect x='222' y='16' width='176' height='46' rx='10' fill='#ffffff' stroke='#1f2937'/><text x='232' y='36'>Que ótimo! Daqui a pouco</text><text x='232' y='52'>eu subo para ver.</text><ellipse cx='516' cy='38' rx='86' ry='24' fill='#ffffff' stroke='#1f2937' stroke-dasharray='4 3'/><text x='470' y='43'>Ainda dá tempo...</text></g><g stroke='#1f2937' stroke-width='2.5' fill='none' stroke-linecap='round'><circle cx='70' cy='110' r='14'/><line x1='70' y1='124' x2='70' y2='170'/><line x1='70' y1='138' x2='52' y2='156'/><line x1='70' y1='138' x2='88' y2='150'/><line x1='70' y1='170' x2='58' y2='205'/><line x1='70' y1='170' x2='82' y2='205'/><circle cx='150' cy='100' r='16'/><line x1='150' y1='116' x2='150' y2='170'/><line x1='150' y1='132' x2='132' y2='150'/><line x1='150' y1='132' x2='168' y2='150'/><line x1='150' y1='170' x2='138' y2='205'/><line x1='150' y1='170' x2='162' y2='205'/><circle cx='300' cy='100' r='16'/><line x1='300' y1='116' x2='300' y2='170'/><line x1='300' y1='132' x2='280' y2='120'/><line x1='300' y1='132' x2='320' y2='150'/><line x1='300' y1='170' x2='288' y2='205'/><line x1='300' y1='170' x2='312' y2='205'/><circle cx='470' cy='120' r='14'/><line x1='470' y1='134' x2='482' y2='175'/><line x1='474' y1='146' x2='510' y2='166'/><line x1='482' y1='175' x2='470' y2='205'/><line x1='482' y1='175' x2='498' y2='205'/></g><path d='M53,95 l-6,-14 M58,93 l2,-15' stroke='#1f2937' stroke-width='2'/><rect x='520' y='170' width='80' height='36' fill='#e5e7eb' stroke='#1f2937'/><text x='560' y='220' text-anchor='middle' font-family='Segoe UI, Arial' font-size='10' fill='#4b5563'>cama</text><g fill='#fde7d5' stroke='#9a3412'><rect x='506' y='154' width='26' height='14' rx='3'/><rect x='512' y='142' width='22' height='12' rx='3'/><rect x='500' y='166' width='24' height='10' rx='3'/></g></svg>"
+    },
+    {
+      "id": "TXT-POR-C02-04",
+      "titulo": "O escritório dentro de casa",
+      "genero": "Artigo de opinião",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "O trabalho remoto, que muitos imaginavam passageiro, ganhou espaço em diversas profissões. Para parte dos trabalhadores, deixar de enfrentar horas de trânsito representou mais tempo com a família e menos cansaço. Seria um erro, no entanto, tratar essa mudança apenas como conquista.",
+        "Quando a casa vira escritório, o fim do expediente tende a se tornar impreciso. A mensagem que chega às nove da noite parece urgente; o relatório pode ser terminado “só mais um pouquinho”. Sem uma porta para fechar, muitos já não sabem quando param de trabalhar.",
+        "Talvez a solução não esteja em voltar ao modelo antigo, mas em criar regras claras: horários definidos, direito de não responder fora do expediente e espaços adequados. O trabalho remoto pode ser uma boa notícia — desde que não ocupe a casa inteira."
+      ]
+    },
+    {
+      "id": "TXT-POR-C02-05",
+      "titulo": "Hortas no bairro",
+      "genero": "Reportagem (fictícia)",
+      "autoria": "Reportagem fictícia, criada para fins didáticos. O bairro e as pessoas citadas não existem.",
+      "paragrafos": [
+        "No bairro Jardim das Flores, um terreno que por anos acumulou entulho deu lugar a uma horta comunitária. A iniciativa partiu de um grupo de moradores aposentados, que limpou a área e passou a cultivar alface, couve e temperos. Hoje, cerca de trinta famílias participam do projeto.",
+        "A horta não resolveu todos os problemas do bairro, admitem os organizadores. Ainda faltam iluminação na rua e uma praça para as crianças. Mas os moradores dizem que algo mudou: vizinhos que antes mal se cumprimentavam agora dividem ferramentas, sementes e receitas.",
+        "Segundo a coordenadora do grupo, Lúcia Ferraz, o próximo passo é conseguir uma caixa-d’água, porque, nos meses de seca, a irrigação depende de baldes trazidos de casa."
+      ]
+    }
+  ],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai distinguir com segurança o que um texto afirma (informação literal) do que ele permite concluir (inferência), reconhecer pressupostos e subentendidos, perceber quantificadores e graus de certeza que mudam o sentido das frases e eliminar alternativas que extrapolam, generalizam ou invertem o texto.",
+    "oQueVaiAprender": [
+      "Como encontrar uma informação **literal** mesmo quando a questão usa outras palavras (paráfrase).",
+      "Mais marcadores de **pressuposto**: só, até, também, ainda, já, de novo, outra vez, continuar, voltar a, deixar de, passar a, terceira vez.",
+      "A diferença entre inferência **garantida** e inferência apenas **possível**.",
+      "Como **quantificadores** (alguns, a maioria, todos) e **modalizadores** (pode, talvez, certamente) mudam o que pode ser concluído.",
+      "Os erros mais comuns: generalização, troca de certeza por possibilidade, inversão de causa e consequência e mudança de tempo.",
+      "Como fazer inferências em textos não verbais e mistos, como tirinhas."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "No Capítulo 1, você aprendeu que compreender é entender o que o texto **diz** e interpretar é concluir o que ele **permite**. Agora vamos treinar o olhar para os detalhes que fazem uma alternativa ser certa ou errada." },
+      { "tipo": "p", "texto": "Compare duas frases: “**Alguns** moradores reclamaram do barulho” e “**Os** moradores reclamaram do barulho”. A diferença é uma palavra, mas o sentido muda muito. Na primeira, só parte deles reclamou; na segunda, parece que todos reclamaram. A prova adora esse tipo de troca." },
+      { "tipo": "p", "texto": "Outra comparação: “O secretário **pode** ampliar as ciclovias” e “O secretário **vai** ampliar as ciclovias”. Na primeira, há uma possibilidade; na segunda, uma certeza. Se o texto diz “pode”, a alternativa que diz “vai” **foi além do texto**." },
+      { "tipo": "atencao", "titulo": "A pergunta de ouro", "texto": "Diante de cada alternativa, pergunte: **“O texto me obriga a concluir isso?”**. Se a resposta for “sim”, ela é uma inferência válida. Se for “pode ser, mas não necessariamente”, desconfie: é uma possibilidade, não uma conclusão garantida." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Informação literal", "texto": "Informação que está escrita no texto. Na questão, pode aparecer com as mesmas palavras ou em paráfrase." },
+      { "tipo": "definicao", "termo": "Paráfrase", "texto": "Reescrita que mantém o sentido com outras palavras. “Não consegue ir durante a semana” = “tem dificuldade de comparecer em dias úteis”." },
+      { "tipo": "definicao", "termo": "Inferência", "texto": "Conclusão tirada a partir de informações do texto. Na prova, só vale a inferência **garantida** pelo texto." },
+      { "tipo": "definicao", "termo": "Pressuposto", "texto": "Informação implícita indicada por uma palavra ou expressão da própria frase. Continua verdadeiro mesmo se a frase for negada: “Ele **não** voltou a fumar” ainda pressupõe que ele fumava antes." },
+      { "tipo": "definicao", "termo": "Subentendido", "texto": "Informação insinuada pelo contexto. Depende da situação e pode ser negada por quem falou (“eu não quis dizer isso”)." },
+      { "tipo": "definicao", "termo": "Quantificador", "texto": "Palavra que indica quantidade ou alcance: todos, nenhum, alguns, a maioria, a minoria, muitos, poucos, cerca de." },
+      { "tipo": "definicao", "termo": "Modalizador", "texto": "Palavra ou expressão que indica o grau de certeza, possibilidade ou obrigação: pode, deve, talvez, provavelmente, certamente, é possível, é necessário." },
+      { "tipo": "definicao", "termo": "Generalização indevida", "texto": "Tratar como regra geral o que o texto diz só sobre uma parte. Ex.: o texto fala de “alguns entrevistados” e a alternativa diz “os entrevistados”." },
+      { "tipo": "definicao", "termo": "Inversão de causa e consequência", "texto": "Afirmar que A causou B quando o texto diz que B causou A, ou relacionar como causa algo que o texto apenas menciona." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Localizando a informação literal",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-POR-C02-01" },
+          { "tipo": "passos", "itens": ["Leia o comando: “De acordo com o texto”, “Segundo o texto”, “O texto informa que” → procure a informação **escrita**.", "Identifique a palavra-chave da alternativa (ex.: “bicicletários”).", "Volte ao texto e localize o trecho exato (ex.: 2º parágrafo).", "Compare **palavra por palavra** as partes importantes: quem? quantos? quando? com que certeza?"] },
+          { "tipo": "tabela", "cabecalho": ["Texto diz", "Paráfrase correta", "Distorção"], "linhas": [["“18% deles usam a bicicleta para ir ao trabalho pelo menos três vezes por semana”", "Menos de um quinto dos entrevistados pedala até o trabalho ao menos três vezes semanais.", "18% dos entrevistados usam a bicicleta todos os dias."], ["“Há cinco anos [...] registrava 9%”", "O percentual dobrou em cinco anos.", "O percentual triplicou em cinco anos."], ["“Alguns entrevistados também mencionaram a ausência de bicicletários”", "Parte dos entrevistados citou a falta de bicicletários.", "A maioria citou a falta de bicicletários."]] },
+          { "tipo": "atencao", "texto": "“Pelo menos três vezes por semana” **não** é “todos os dias”. Expressões como “pelo menos”, “no máximo”, “cerca de” e “mais de” fazem parte da informação literal e precisam ser respeitadas." }
+        ]
+      },
+      {
+        "titulo": "2. Mais marcadores de pressuposto",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Marcador", "Exemplo", "Pressuposto"], "linhas": [["pela terceira vez", "Esqueceu o guarda-chuva pela **terceira vez** este ano.", "Já tinha esquecido duas vezes antes, no mesmo ano."], ["ainda", "O céu **ainda** ameaçava chover.", "Já ameaçava chover antes."], ["continuar", "O avô **continuava** o mesmo.", "Ele já era assim antes."], ["só / apenas", "**Só** Ana chegou no horário.", "Os outros não chegaram no horário."], ["até", "**Até** o diretor participou.", "Não se esperava a participação dele."], ["também", "Ele **também** foi aprovado.", "Outra pessoa foi aprovada."], ["de novo / outra vez", "Faltou luz **de novo**.", "Já tinha faltado luz antes."], ["verbos como “descobrir”, “lamentar”, “perceber”", "Ela **descobriu** que o prazo acabara.", "O prazo realmente tinha acabado."]] },
+          { "tipo": "atencao", "titulo": "O teste da negação", "texto": "Um pressuposto continua valendo quando a frase é negada. “Seu Antônio **não** esqueceu o guarda-chuva pela terceira vez” ainda pressupõe que ele já tinha esquecido duas vezes. Esse teste ajuda a separar pressuposto de subentendido." }
+        ]
+      },
+      {
+        "titulo": "3. Subentendidos e inferências em textos literários",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-POR-C02-02" },
+          { "tipo": "p", "texto": "A crônica não diz com todas as letras por que Seu Antônio sorriu ao esquecer o guarda-chuva. Mas o texto dá pistas: a neta lhe deu uma capa; ele jurou que não usaria; quando começa a chover, ele a veste “sem pressa” e segue “como quem desfila”." },
+          { "tipo": "exemplo", "titulo": "Inferências sobre a crônica", "itens": ["✅ **Garantida:** ele acabou usando a capa que tinha jurado nunca usar.", "✅ **Garantida (pelas pistas):** o esquecimento serviu de pretexto para usar o presente da neta.", "❌ **Não garantida:** ele esqueceu o guarda-chuva de propósito. (Pode ser, mas o texto não permite afirmar isso.)", "❌ **Contradiz o texto:** a neta ficou surpresa com a atitude do avô. (Ela disse que ele “continuava o mesmo”.)"] },
+          { "tipo": "p", "texto": "Repare na última frase: “teimoso até a primeira chuva”. Ela sugere, com humor, que a teimosia dele dura pouco, ou seja, que ele costuma mudar de ideia quando a situação aparece. É um subentendido, construído pelo contexto." }
+        ]
+      },
+      {
+        "titulo": "4. Garantido × possível: quantificadores e modalizadores",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Se o texto diz...", "Pode-se concluir...", "Não se pode concluir..."], "linhas": [["“a maioria dos entrevistados que pedalam”", "mais da metade desse grupo", "todos os ciclistas"], ["“alguns entrevistados”", "pelo menos uma parte", "a maioria; todos"], ["“pode aumentar”", "existe a possibilidade", "vai aumentar; aumentará certamente"], ["“talvez a solução esteja”", "o autor levanta uma hipótese", "o autor afirma com certeza"], ["“tende a se tornar impreciso”", "há uma tendência", "sempre se torna impreciso"], ["“muitos já não sabem”", "grande parte, mas não todos", "ninguém sabe; todos sabem"]] },
+          { "tipo": "atencao", "titulo": "A escada da certeza", "texto": "Do mais fraco ao mais forte: **talvez / pode / é possível** → **provavelmente / tende a** → **deve / certamente / sempre**. A alternativa correta fica no mesmo degrau do texto. Subir um degrau (de “pode” para “vai”) é extrapolar; descer muito (de “certamente” para “talvez”) também muda o sentido." },
+          { "tipo": "texto", "ref": "TXT-POR-C02-04" },
+          { "tipo": "p", "texto": "No artigo, o autor não diz que o trabalho remoto é ruim: diz que “seria um erro” tratá-lo “**apenas** como conquista”. Ele propõe soluções com “**Talvez**” (hipótese) e conclui que o trabalho remoto “**pode** ser uma boa notícia — **desde que**” não ocupe a casa inteira. A conclusão é condicional: depende de uma condição." }
+        ]
+      },
+      {
+        "titulo": "5. Causa, consequência e tempo",
+        "blocos": [
+          { "tipo": "p", "texto": "Muitas alternativas erradas inventam uma relação de causa que o texto não faz, ou invertem a ordem dos fatos." },
+          { "tipo": "tabela", "cabecalho": ["Texto", "Correta", "Inverte ou inventa"], "linhas": [["“A maioria [...] começou a fazê-lo depois da inauguração da ciclovia”", "Para a maioria dos ciclistas entrevistados, o início do uso da bicicleta ocorreu após a inauguração da ciclovia.", "A ciclovia foi construída porque o número de ciclistas aumentou."], ["“a ampliação [...] pode aumentar [...], mas depende da aprovação do orçamento”", "A ampliação está condicionada ao orçamento.", "O orçamento já foi aprovado."], ["“Há cinco anos [...] registrava 9%”", "Houve aumento no período.", "O percentual vem caindo."]] },
+          { "tipo": "atencao", "texto": "Atenção aos tempos verbais: “passará a funcionar” (futuro) não é “já funciona”; “pretende construir” não é “construiu”. Uma alternativa que coloca no passado o que o texto põe no futuro está errada." }
+        ]
+      },
+      {
+        "titulo": "6. Inferências em tirinhas e textos mistos",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-POR-C02-03" },
+          { "tipo": "p", "texto": "O humor da tirinha depende de uma informação que não está escrita. No primeiro quadro, o filho afirma que já arrumou o quarto. No terceiro, sozinho, ele empurra roupas para debaixo da cama e pensa “Ainda dá tempo...”." },
+          { "tipo": "passos", "itens": ["Leia as falas de cada quadro, na ordem.", "Observe o que a imagem mostra e que **contradiz** ou **completa** as falas (as roupas, o gesto de esconder).", "Pergunte: o que o leitor percebe que um personagem não sabe? (A mãe não sabe que o quarto não estava arrumado.)", "Formule a inferência: o filho mentiu e tenta “arrumar” às pressas, escondendo a bagunça, antes que a mãe chegue."] },
+          { "tipo": "atencao", "texto": "A palavra “**Ainda**”, no último balão, é um marcador importante: indica que há um prazo (a chegada da mãe) e que a tarefa não estava feita." }
+        ]
+      },
+      {
+        "titulo": "7. Método para questões de inferência",
+        "blocos": [
+          { "tipo": "fluxo", "etapas": ["Identifique se o comando pede **literal** ou **inferência**", "Localize o trecho", "Sublinhe **quantificadores, modalizadores, tempos verbais e marcadores de pressuposto**", "Compare cada alternativa no mesmo “degrau” de certeza e alcance", "Aplique a pergunta de ouro: “O texto me obriga a concluir isso?”"] },
+          { "tipo": "tabela", "cabecalho": ["Armadilha", "Como reconhecer"], "linhas": [["Generalização", "“todos”, “sempre”, “nenhum”, “os moradores” quando o texto diz “alguns”, “muitos”, “a maioria”"], ["Certeza indevida", "“vai”, “certamente”, “comprovadamente” quando o texto diz “pode”, “talvez”, “tende”"], ["Inversão de causa", "“porque”, “em razão de” ligando fatos que o texto não liga dessa forma"], ["Troca de tempo", "Passado no lugar de futuro, ou o contrário"], ["Troca de voz", "Atribuir ao autor o que é dito por uma personagem ou fonte citada"], ["Possível, mas não garantido", "A alternativa “faz sentido”, mas nada no texto a confirma"]] }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Num despacho", "texto": "“Intime-se **novamente** a parte autora.” Pressuposto: a parte já foi intimada antes (e, provavelmente, a primeira intimação não produziu o efeito esperado — isso já é um subentendido, que depende do contexto)." },
+      { "tipo": "exemplo", "titulo": "Num aviso do fórum", "texto": "“O atendimento ao público **poderá** ser suspenso em caso de chuva forte.” Não se pode concluir que o atendimento será suspenso; apenas que existe essa possibilidade." },
+      { "tipo": "exemplo", "titulo": "Numa conversa", "texto": "“**Até** o João chegou no horário hoje.” Pressuposto: não se esperava que o João chegasse no horário (talvez porque costuma atrasar — subentendido)." },
+      { "tipo": "exemplo", "titulo": "Num relatório", "texto": "“**Cerca de** metade dos processos foi digitalizada.” A alternativa que diz “exatamente 50%” ou “a maioria” distorce a informação." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Literal × distorção numérica",
+        "texto": "Texto “Ciclistas na cidade”.",
+        "pergunta": "É correto afirmar que, em cinco anos, o percentual de entrevistados que usam a bicicleta para ir ao trabalho triplicou?",
+        "passos": ["Localize os números: hoje 18%; há cinco anos, 9%.", "Calcule: 9% × 2 = 18% → **dobrou**.", "“Triplicou” exigiria 27%."],
+        "resposta": "Não. O percentual dobrou."
+      },
+      {
+        "titulo": "Exemplo 2 — Possível × garantido",
+        "texto": "“A ampliação da rede de ciclovias pode aumentar ainda mais o número de ciclistas, mas depende da aprovação do orçamento do próximo ano.”",
+        "pergunta": "Conclui-se que a prefeitura ampliará as ciclovias no próximo ano?",
+        "passos": ["Sublinhe o modalizador: “**pode** aumentar”.", "Sublinhe a condição: “**depende** da aprovação do orçamento”.", "A ampliação é uma possibilidade condicionada; o texto ainda diz que a prefeitura não informou quantos quilômetros pretende construir.", "Pergunta de ouro: o texto obriga a concluir que haverá ampliação? Não."],
+        "resposta": "Não. A ampliação é apenas possível e depende do orçamento."
+      },
+      {
+        "titulo": "Exemplo 3 — Pressuposto",
+        "texto": "“Seu Antônio esqueceu o guarda-chuva no ônibus pela terceira vez este ano.”",
+        "pergunta": "Qual informação está pressuposta?",
+        "passos": ["Marcador: “pela terceira vez”.", "Ordinal (terceira) indica que houve outras ocorrências anteriores.", "Teste da negação: “Não esqueceu pela terceira vez” continua pressupondo que esqueceu duas vezes antes.", "Limite: o pressuposto vale para “este ano”, não para a vida toda."],
+        "resposta": "Seu Antônio já havia esquecido o guarda-chuva no ônibus duas vezes antes, no mesmo ano."
+      },
+      {
+        "titulo": "Exemplo 4 — Eliminando alternativas",
+        "texto": "Texto “O escritório dentro de casa”.",
+        "pergunta": "Infere-se do texto que: (A) o autor defende o fim do trabalho remoto. (B) todos os trabalhadores remotos trabalham além do horário. (C) o autor considera que o trabalho remoto traz benefícios, mas exige regras para não invadir a vida pessoal. (D) o trabalho remoto foi passageiro. (E) o autor tem certeza de que voltar ao modelo antigo é a solução.",
+        "passos": ["(A) Contradiz: “a solução não esteja em voltar ao modelo antigo”.", "(B) Generalização: o texto diz “muitos”, não “todos”.", "(D) Contradiz: o trabalho remoto “ganhou espaço”; quem o imaginava passageiro eram “muitos”, e eles estavam errados.", "(E) Contradiz e muda o grau de certeza: o autor diz “talvez”, e justamente rejeita voltar ao modelo antigo.", "(C) Reúne o reconhecimento de benefícios (1º parágrafo) e a proposta de regras (3º parágrafo)."],
+        "resposta": "Alternativa C."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de interpretação. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Comandos de informação literal: “De acordo com o texto”, “Segundo o texto”, “O texto informa”. Comandos de inferência: “Infere-se”, “Conclui-se”, “Depreende-se”, “É possível concluir”.",
+        "As alternativas erradas costumam reaproveitar palavras do texto, mudando um detalhe: o quantificador (alguns → todos), o modalizador (pode → vai), o tempo (pretende → construiu) ou a relação de causa.",
+        "Questões sobre o sentido de palavras como “ainda”, “até”, “só”, “também” e “já” no contexto são frequentes, e se relacionam com os pressupostos.",
+        "Tirinhas e charges costumam ter uma questão sobre o que provoca o humor ou a crítica, o que quase sempre é uma informação implícita.",
+        "Dados numéricos em notícias e reportagens podem ser cobrados com pequenas distorções (dobrou × triplicou; cerca de metade × a maioria)."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Aceitar uma alternativa porque “faz sentido”.", "correcao": "Faz sentido não basta: o texto precisa garantir a conclusão." },
+      { "erro": "Trocar “alguns” por “a maioria” ou “todos”.", "correcao": "Respeite o quantificador do texto." },
+      { "erro": "Transformar possibilidade em certeza.", "correcao": "“Pode”, “talvez” e “tende a” indicam possibilidade ou tendência, nunca certeza." },
+      { "erro": "Ignorar condições (“desde que”, “depende de”, “caso”).", "correcao": "Uma afirmação condicional só vale se a condição for cumprida." },
+      { "erro": "Inverter causa e consequência.", "correcao": "Identifique no texto qual fato vem antes e qual é apresentado como resultado." },
+      { "erro": "Confundir o que a personagem pensa com o que o narrador afirma.", "correcao": "Pergunte sempre quem está falando." },
+      { "erro": "Ler só as falas de uma tirinha.", "correcao": "A imagem faz parte do texto e, muitas vezes, contradiz ou completa a fala." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Ponto", "Pergunta", "Lembre-se"],
+      "linhas": [
+        ["Literal", "Onde está escrito?", "Pode vir em paráfrase"],
+        ["Inferência", "O texto me obriga a concluir?", "“Faz sentido” não basta"],
+        ["Pressuposto", "Qual palavra indica?", "terceira vez, ainda, só, até, também, de novo, continuar, deixar de"],
+        ["Teste da negação", "Continua valendo se negar a frase?", "Se sim, é pressuposto"],
+        ["Quantificador", "Qual é o alcance?", "alguns ≠ maioria ≠ todos"],
+        ["Modalizador", "Qual é o grau de certeza?", "pode/talvez ≠ vai/certamente"],
+        ["Condição", "Existe “desde que”, “depende”?", "Conclusão condicional"],
+        ["Tempo", "Passado, presente ou futuro?", "pretende construir ≠ construiu"],
+        ["Tirinha", "O que a imagem mostra?", "O humor costuma estar no implícito"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Literal e inferência",
+      "filhos": [
+        { "rotulo": "Literal", "filhos": [{ "rotulo": "Escrito no texto" }, { "rotulo": "Paráfrase" }, { "rotulo": "Números e limites" }] },
+        { "rotulo": "Implícito", "filhos": [{ "rotulo": "Pressuposto: marcador" }, { "rotulo": "Teste da negação" }, { "rotulo": "Subentendido: contexto" }] },
+        { "rotulo": "Inferência", "filhos": [{ "rotulo": "Garantida: vale" }, { "rotulo": "Só possível: não vale" }] },
+        { "rotulo": "Alcance e certeza", "filhos": [{ "rotulo": "alguns ≠ todos" }, { "rotulo": "pode ≠ vai" }, { "rotulo": "desde que = condição" }] },
+        { "rotulo": "Armadilhas", "filhos": [{ "rotulo": "Generalização" }, { "rotulo": "Causa invertida" }, { "rotulo": "Tempo trocado" }, { "rotulo": "Voz trocada" }] },
+        { "rotulo": "Tirinhas", "filhos": [{ "rotulo": "Fala + imagem" }, { "rotulo": "Humor no implícito" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-POR-C02-01", "tipo": "multipla", "enunciado": "“Até o diretor participou da campanha.” O que está pressuposto?", "alternativas": ["O diretor organizou a campanha.", "Não se esperava a participação do diretor.", "O diretor não gosta de campanhas.", "Ninguém mais participou.", "A campanha foi um fracasso."], "correta": 1, "explicacao": "“Até” indica algo que vai além do esperado: pressupõe-se que a participação do diretor não era esperada." },
+      { "id": "EX-POR-C02-02", "tipo": "certo-errado", "enunciado": "Se o texto diz que “a medida pode reduzir as filas”, é correto concluir que a medida reduzirá as filas.", "correta": false, "explicacao": "Errado. “Pode” indica possibilidade; afirmar que “reduzirá” transforma possibilidade em certeza." },
+      { "id": "EX-POR-C02-03", "tipo": "associacao", "enunciado": "Associe cada frase ao seu grau de certeza.", "opcoes": ["Possibilidade", "Tendência", "Certeza"], "itens": [
+        { "texto": "“Talvez o prazo seja prorrogado.”", "resposta": "Possibilidade" },
+        { "texto": "“O movimento tende a crescer em dezembro.”", "resposta": "Tendência" },
+        { "texto": "“O fórum fechará no feriado.”", "resposta": "Certeza" },
+        { "texto": "“É possível que o sistema fique fora do ar.”", "resposta": "Possibilidade" }
+      ], "explicacao": "Talvez / é possível = possibilidade; tende a = tendência; futuro afirmativo sem modalizador = certeza." },
+      { "id": "EX-POR-C02-04", "tipo": "certo-errado", "enunciado": "Na frase “Ele não voltou a atrasar”, continua pressuposto que ele já tinha atrasado antes.", "correta": true, "explicacao": "Certo. O pressuposto de “voltar a” resiste à negação: é o teste da negação." },
+      { "id": "EX-POR-C02-05", "tipo": "multipla", "enunciado": "O texto diz: “Alguns entrevistados mencionaram a falta de bicicletários.” Qual paráfrase é fiel?", "alternativas": ["A maioria reclamou da falta de bicicletários.", "Todos os entrevistados querem bicicletários.", "Parte dos entrevistados citou a falta de bicicletários.", "Ninguém mencionou bicicletários.", "Os bicicletários foram a principal reclamação."], "correta": 2, "explicacao": "“Alguns” = parte. As outras alternativas mudam o alcance ou a importância da informação." },
+      { "id": "EX-POR-C02-06", "tipo": "lacuna", "enunciado": "A informação [1] está escrita no texto. A [2] é uma conclusão que o texto garante, mesmo sem dizer diretamente.", "lacunas": [
+        { "opcoes": ["literal", "inferida"], "resposta": "literal" },
+        { "opcoes": ["inferência", "paráfrase"], "resposta": "inferência" }
+      ], "explicacao": "Literal = escrita; inferência = conclusão garantida pelo texto." },
+      { "id": "EX-POR-C02-07", "tipo": "associacao", "enunciado": "Classifique cada conclusão sobre a crônica “O guarda-chuva”.", "opcoes": ["Garantida pelo texto", "Possível, mas não garantida", "Contradiz o texto"], "itens": [
+        { "texto": "Seu Antônio usou a capa que tinha jurado não usar.", "resposta": "Garantida pelo texto" },
+        { "texto": "Seu Antônio esqueceu o guarda-chuva de propósito.", "resposta": "Possível, mas não garantida" },
+        { "texto": "A neta se surpreendeu com o avô.", "resposta": "Contradiz o texto" },
+        { "texto": "Seu Antônio já tinha esquecido o guarda-chuva antes, naquele ano.", "resposta": "Garantida pelo texto" }
+      ], "explicacao": "A neta disse que o avô “continuava o mesmo”: não houve surpresa. Esquecer de propósito é uma hipótese que o texto não confirma." },
+      { "id": "EX-POR-C02-08", "tipo": "multipla", "enunciado": "Na tirinha “Quarto arrumado”, o que provoca o humor?", "alternativas": ["A mãe se recusa a ver o quarto.", "O filho afirma ter arrumado o quarto, mas a imagem mostra que ele só esconde a bagunça às pressas.", "O filho pede ajuda à mãe para arrumar.", "A mãe arruma o quarto sozinha.", "O quarto já estava arrumado desde o início."], "correta": 1, "explicacao": "O humor nasce do contraste entre a fala do 1º quadro e a imagem do 3º, que revela a informação implícita: o quarto não estava arrumado." },
+      { "id": "EX-POR-C02-09", "tipo": "resposta-curta", "enunciado": "Releia o último parágrafo de “O escritório dentro de casa”. Escreva uma conclusão GARANTIDA pelo texto e uma conclusão que seria apenas POSSÍVEL (não garantida).", "textoBase": "TXT-POR-C02-04", "modelo": "Garantida: o autor considera que o trabalho remoto pode ser positivo, desde que existam limites que o impeçam de ocupar toda a vida doméstica. Apenas possível: as empresas vão adotar o direito de não responder mensagens fora do expediente (o autor só propõe isso, com “talvez”).", "criterios": ["A conclusão garantida respeita a condição “desde que”.", "A conclusão garantida não transforma “talvez” em certeza.", "A conclusão “possível” é algo que o texto sugere, mas não confirma.", "Nenhuma das duas contradiz o texto."] }
+    ],
+    "questoesEstiloVunesp": ["Q-POR-0025", "Q-POR-0026", "Q-POR-0027", "Q-POR-0028", "Q-POR-0029", "Q-POR-0030", "Q-POR-0031", "Q-POR-0032", "Q-POR-0033", "Q-POR-0034"],
+    "resumo": [
+      "**Informação literal** está escrita no texto e pode aparecer em **paráfrase**; respeite números e limites (“pelo menos”, “cerca de”).",
+      "**Pressupostos** são indicados por marcadores (terceira vez, ainda, só, até, também, de novo, continuar, deixar de, passar a) e **resistem à negação**.",
+      "**Subentendidos** dependem do contexto e são insinuados.",
+      "A prova só aceita a **inferência garantida**; “faz sentido” não basta.",
+      "**Quantificadores** definem o alcance (alguns ≠ maioria ≠ todos); **modalizadores** definem o grau de certeza (pode/talvez ≠ vai/certamente).",
+      "Fique atenta a **condições** (desde que, depende de), **tempos verbais** e **relações de causa**.",
+      "Em **tirinhas**, leia a imagem junto com as falas: o humor costuma estar no implícito."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "“Pela terceira vez” pressupõe o quê?", "resposta": "Que o fato já ocorreu duas vezes antes." },
+      { "pergunta": "Como funciona o teste da negação?", "resposta": "Negue a frase: se a informação continuar valendo, é pressuposto." },
+      { "pergunta": "Texto: “pode aumentar”. Alternativa: “aumentará”. Está certa?", "resposta": "Não: transforma possibilidade em certeza." },
+      { "pergunta": "Texto: “alguns moradores”. Alternativa: “os moradores”. Está certa?", "resposta": "Não: generaliza." },
+      { "pergunta": "9% para 18%: dobrou ou triplicou?", "resposta": "Dobrou." },
+      { "pergunta": "O que indica “desde que”?", "resposta": "Uma condição: a conclusão só vale se ela for cumprida." },
+      { "pergunta": "Onde costuma estar o humor de uma tirinha?", "resposta": "Numa informação implícita, muitas vezes revelada pela imagem." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Caçando marcadores",
+      "instrucoes": [
+        "Escolha uma notícia de hoje em um portal ou jornal de sua preferência.",
+        "Sublinhe todos os quantificadores (alguns, maioria, cerca de, todos...) e todos os modalizadores (pode, deve, talvez, provavelmente...).",
+        "Para três frases da notícia, escreva uma paráfrase fiel e uma distorção (trocando um quantificador, um modalizador ou o tempo verbal).",
+        "Encontre um marcador de pressuposto (ainda, já, de novo, voltar a, continuar...) e escreva o que ele pressupõe. Faça o teste da negação.",
+        "Se encontrar uma tirinha ou charge, escreva em uma frase qual informação implícita provoca o humor ou a crítica."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue apontar, em cada alternativa errada, qual palavra ou relação foi distorcida.",
+      "checklist": [
+        "Localizo informações literais e reconheço paráfrases.",
+        "Respeito números e limites (“pelo menos”, “cerca de”).",
+        "Identifico pressupostos e uso o teste da negação.",
+        "Diferencio pressuposto de subentendido.",
+        "Diferencio conclusão garantida de conclusão apenas possível.",
+        "Percebo trocas de quantificador e de modalizador.",
+        "Identifico condições, tempos verbais e relações de causa.",
+        "Faço inferências em tirinhas usando fala e imagem."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Leia a reportagem “Hortas no bairro” e responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "textoBase": "TXT-POR-C02-05",
+      "questoes": ["Q-POR-0035", "Q-POR-0036", "Q-POR-0037", "Q-POR-0038", "Q-POR-0039", "Q-POR-0040"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

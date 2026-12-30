@@ -1,0 +1,283 @@
+{
+  "disciplina": "informatica",
+  "questoes": [
+    {
+      "id": "Q-INF-0001", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Atalhos de teclado", "dificuldade": 1,
+      "enunciado": "No MS-Windows 10 ou superior, em sua configuração padrão, o atalho de teclado que abre o Explorador de Arquivos é",
+      "alternativas": { "A": "Windows + D.", "B": "Windows + L.", "C": "Windows + E.", "D": "Ctrl + E.", "E": "Alt + E." },
+      "correta": "C",
+      "justificativa": "Windows + E abre o Explorador de Arquivos (E de “Explorer”).",
+      "porQueErradas": {
+        "A": "Windows + D mostra ou oculta a área de trabalho.",
+        "B": "Windows + L bloqueia o computador.",
+        "D": "Ctrl + E não abre o Explorador de Arquivos; em vários programas, aciona outras funções (como a pesquisa).",
+        "E": "Alt + E não abre o Explorador de Arquivos."
+      }
+    },
+    {
+      "id": "Q-INF-0002", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Copiar e mover arrastando", "dificuldade": 2,
+      "enunciado": "Um usuário do MS-Windows 10, em configuração padrão, arrasta com o botão esquerdo do mouse, sem pressionar nenhuma tecla, o arquivo ata.docx da pasta C:\\Documentos para um pen drive identificado como E:. Como resultado,",
+      "alternativas": {
+        "A": "o arquivo é movido para E: e deixa de existir em C:\\Documentos.",
+        "B": "o arquivo é copiado para E: e continua existindo em C:\\Documentos.",
+        "C": "é criado um atalho para o arquivo em E:.",
+        "D": "o arquivo é enviado para a Lixeira.",
+        "E": "o Windows exibe uma mensagem de erro, pois não é possível arrastar arquivos entre unidades."
+      },
+      "correta": "B",
+      "justificativa": "Arrastar sem tecla entre unidades diferentes (C: para E:) copia o item; o original permanece na origem.",
+      "porQueErradas": {
+        "A": "Mover é o padrão ao arrastar dentro da mesma unidade, não entre unidades diferentes (a não ser com Shift).",
+        "C": "O atalho é criado ao arrastar segurando Alt (ou Ctrl + Shift).",
+        "D": "Arrastar para o pen drive não exclui o arquivo.",
+        "E": "É possível arrastar entre unidades; o padrão é copiar."
+      }
+    },
+    {
+      "id": "Q-INF-0003", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Lixeira e exclusão definitiva", "dificuldade": 1,
+      "enunciado": "No MS-Windows 10 ou superior, para excluir um arquivo armazenado no disco do computador sem enviá-lo para a Lixeira, deve-se selecioná-lo e pressionar",
+      "alternativas": { "A": "Delete.", "B": "Ctrl + Delete.", "C": "Ctrl + X.", "D": "Alt + Delete.", "E": "Shift + Delete." },
+      "correta": "E",
+      "justificativa": "Shift + Delete exclui o item definitivamente, sem passar pela Lixeira, após confirmação.",
+      "porQueErradas": {
+        "A": "Delete envia o arquivo para a Lixeira, de onde pode ser restaurado.",
+        "B": "Ctrl + Delete não é o atalho padrão de exclusão definitiva no Explorador.",
+        "C": "Ctrl + X recorta o arquivo para movê-lo; não o exclui.",
+        "D": "Alt + Delete não é o atalho de exclusão definitiva."
+      }
+    },
+    {
+      "id": "Q-INF-0004", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Atalhos (ícones)", "dificuldade": 1,
+      "enunciado": "Na área de trabalho do MS-Windows, há um ícone com uma pequena seta no canto inferior esquerdo, que abre a planilha prazos.xlsx, armazenada em outra pasta. Se o usuário excluir esse ícone,",
+      "alternativas": {
+        "A": "apenas o atalho será excluído, e a planilha original permanecerá intacta.",
+        "B": "a planilha original também será excluída definitivamente.",
+        "C": "a planilha original será enviada para a Lixeira.",
+        "D": "a planilha original será movida para a área de trabalho.",
+        "E": "o Windows impedirá a exclusão, pois atalhos não podem ser apagados."
+      },
+      "correta": "A",
+      "justificativa": "O ícone com seta é um atalho: um apontador para o arquivo. Excluí-lo não afeta o arquivo original.",
+      "porQueErradas": {
+        "B": "Excluir o atalho não exclui o arquivo para o qual ele aponta.",
+        "C": "Quem vai para a Lixeira é o atalho, não a planilha.",
+        "D": "Excluir não move arquivos.",
+        "E": "Atalhos podem ser excluídos normalmente."
+      }
+    },
+    {
+      "id": "Q-INF-0005", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Explorador de Arquivos", "dificuldade": 1,
+      "enunciado": "No Explorador de Arquivos do MS-Windows 10 ou superior, com um arquivo selecionado, a tecla que permite renomeá-lo é",
+      "alternativas": { "A": "F1.", "B": "F5.", "C": "F11.", "D": "F2.", "E": "F12." },
+      "correta": "D",
+      "justificativa": "F2 coloca o nome do item selecionado em modo de edição, permitindo renomeá-lo.",
+      "porQueErradas": {
+        "A": "F1 costuma abrir a ajuda.",
+        "B": "F5 atualiza a exibição da janela.",
+        "C": "F11 alterna o modo de tela cheia em várias janelas.",
+        "E": "F12 não renomeia arquivos no Explorador."
+      }
+    },
+    {
+      "id": "Q-INF-0006", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Área de transferência", "dificuldade": 2,
+      "enunciado": "No Explorador de Arquivos, um usuário seleciona um arquivo na pasta Relatórios, pressiona Ctrl + X, abre a pasta Arquivo Morto e pressiona Ctrl + V. Ao final, o arquivo",
+      "alternativas": {
+        "A": "estará nas duas pastas.",
+        "B": "estará na Lixeira.",
+        "C": "estará apenas na pasta Arquivo Morto.",
+        "D": "estará apenas na pasta Relatórios, pois Ctrl + X desfaz a última ação.",
+        "E": "terá sido excluído definitivamente."
+      },
+      "correta": "C",
+      "justificativa": "Ctrl + X recorta e Ctrl + V cola: o arquivo é movido da pasta de origem para a de destino.",
+      "porQueErradas": {
+        "A": "Estaria nas duas pastas se tivesse sido usado Ctrl + C (copiar).",
+        "B": "Recortar e colar não envia o arquivo para a Lixeira.",
+        "D": "Quem desfaz a última ação é Ctrl + Z.",
+        "E": "O arquivo não é excluído; é movido."
+      }
+    },
+    {
+      "id": "Q-INF-0007", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Caminhos e extensões", "dificuldade": 1,
+      "enunciado": "Considere o caminho C:\\Processos\\2027\\Março\\sentenca.pdf. É correto afirmar que",
+      "alternativas": {
+        "A": "“Março” é o nome do arquivo e “pdf” é uma pasta.",
+        "B": "“sentenca” é o nome do arquivo, “.pdf” é a sua extensão e “Março” é uma subpasta de “2027”.",
+        "C": "“C:” é uma pasta criada pelo usuário dentro de “Processos”.",
+        "D": "“2027” é a extensão do arquivo.",
+        "E": "o arquivo está diretamente na unidade C:, fora de qualquer pasta."
+      },
+      "correta": "B",
+      "justificativa": "Lendo o caminho: unidade C:, pasta Processos, subpasta 2027, subpasta Março e o arquivo sentenca com extensão .pdf.",
+      "porQueErradas": {
+        "A": "Março é uma pasta; pdf é a extensão do arquivo.",
+        "C": "C: é a unidade de disco, o primeiro nível do caminho.",
+        "D": "A extensão é .pdf; 2027 é uma pasta.",
+        "E": "O arquivo está dentro de três pastas (Processos, 2027 e Março)."
+      }
+    },
+    {
+      "id": "Q-INF-0008", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Atalhos de teclado", "dificuldade": 1,
+      "enunciado": "Uma escrevente precisa se afastar da mesa por alguns minutos e quer impedir que outras pessoas usem o computador, sem fechar os programas abertos. No MS-Windows 10 ou superior, ela pode pressionar",
+      "alternativas": { "A": "Windows + D.", "B": "Alt + F4.", "C": "Ctrl + Shift + Esc.", "D": "Windows + L.", "E": "Windows + R." },
+      "correta": "D",
+      "justificativa": "Windows + L bloqueia o computador: a sessão e os programas continuam abertos, mas é preciso a senha para voltar.",
+      "porQueErradas": {
+        "A": "Windows + D apenas mostra a área de trabalho; qualquer pessoa poderia usar o computador.",
+        "B": "Alt + F4 fecha a janela ativa.",
+        "C": "Ctrl + Shift + Esc abre o Gerenciador de Tarefas.",
+        "E": "Windows + R abre a caixa Executar."
+      }
+    },
+    {
+      "id": "Q-INF-0009", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Lixeira", "dificuldade": 1,
+      "enunciado": "Um arquivo do disco C: foi excluído com a tecla Delete. Ao abrir a Lixeira, clicar com o botão direito sobre ele e escolher “Restaurar”, o arquivo",
+      "alternativas": {
+        "A": "volta para a pasta em que estava antes de ser excluído.",
+        "B": "é movido para a área de trabalho.",
+        "C": "é copiado para a pasta Documentos, permanecendo também na Lixeira.",
+        "D": "é excluído definitivamente.",
+        "E": "é aberto no programa padrão."
+      },
+      "correta": "A",
+      "justificativa": "A opção Restaurar devolve o item ao seu local original.",
+      "porQueErradas": {
+        "B": "O item volta ao local de origem, não necessariamente à área de trabalho.",
+        "C": "Restaurar retira o item da Lixeira e o devolve ao local original; não cria cópia.",
+        "D": "Excluir definitivamente é a opção “Excluir” dentro da Lixeira ou “Esvaziar Lixeira”.",
+        "E": "Restaurar não abre o arquivo."
+      }
+    },
+    {
+      "id": "Q-INF-0010", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"],
+      "assunto": "Windows", "subassunto": "Nomes de arquivos", "dificuldade": 2,
+      "enunciado": "Assinale a alternativa que apresenta um nome que o MS-Windows NÃO aceita para um arquivo.",
+      "alternativas": {
+        "A": "Ofício 15-2027.docx",
+        "B": "Relatório_final.xlsx",
+        "C": "Ata (reunião).docx",
+        "D": "Lista de presença.txt",
+        "E": "Prazo: urgente.docx"
+      },
+      "correta": "E",
+      "justificativa": "Os dois-pontos (:) estão entre os caracteres proibidos em nomes de arquivos: \\ / : * ? \" < > |.",
+      "porQueErradas": {
+        "A": "Espaços, acentos, hífen e números são permitidos.",
+        "B": "O sublinhado (_) e acentos são permitidos.",
+        "C": "Parênteses são permitidos.",
+        "D": "Espaços e acentos são permitidos."
+      }
+    },
+    {
+      "id": "Q-INF-0011", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"], "avaliacaoFinal": true,
+      "assunto": "Windows", "subassunto": "Atalhos de teclado", "dificuldade": 1,
+      "enunciado": "No MS-Windows 10 ou superior, o atalho que mostra a área de trabalho, minimizando as janelas abertas (e, se pressionado novamente, as restaura), é",
+      "alternativas": { "A": "Windows + E.", "B": "Windows + D.", "C": "Windows + I.", "D": "Alt + Tab.", "E": "Ctrl + D." },
+      "correta": "B",
+      "justificativa": "Windows + D (D de “Desktop”) mostra ou oculta a área de trabalho.",
+      "porQueErradas": {
+        "A": "Windows + E abre o Explorador de Arquivos.",
+        "C": "Windows + I abre as Configurações.",
+        "D": "Alt + Tab alterna entre as janelas abertas.",
+        "E": "Ctrl + D não mostra a área de trabalho (no Explorador, envia o item selecionado para a Lixeira)."
+      }
+    },
+    {
+      "id": "Q-INF-0012", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"], "avaliacaoFinal": true,
+      "assunto": "Windows", "subassunto": "Copiar e mover arrastando", "dificuldade": 2,
+      "enunciado": "No MS-Windows, ao arrastar um arquivo de C:\\Documentos para C:\\Backup mantendo pressionada a tecla Ctrl, o resultado padrão é",
+      "alternativas": {
+        "A": "mover o arquivo.",
+        "B": "criar um atalho para o arquivo.",
+        "C": "excluir o arquivo de origem.",
+        "D": "copiar o arquivo.",
+        "E": "compactar o arquivo."
+      },
+      "correta": "D",
+      "justificativa": "A tecla Ctrl força a cópia ao arrastar, mesmo dentro da mesma unidade.",
+      "porQueErradas": {
+        "A": "Mover seria o padrão sem tecla na mesma unidade, ou com Shift.",
+        "B": "O atalho é criado arrastando com Alt (ou Ctrl + Shift).",
+        "C": "Copiar mantém o arquivo de origem.",
+        "E": "Arrastar não compacta arquivos."
+      }
+    },
+    {
+      "id": "Q-INF-0013", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"], "avaliacaoFinal": true,
+      "assunto": "Windows", "subassunto": "Lixeira", "dificuldade": 2,
+      "enunciado": "Um usuário exclui, com a tecla Delete, um arquivo armazenado em um pen drive conectado ao computador. Na configuração padrão do MS-Windows, é correto afirmar que",
+      "alternativas": {
+        "A": "o arquivo vai para a Lixeira do computador e pode ser restaurado.",
+        "B": "o arquivo vai para uma Lixeira dentro do pen drive, que pode ser esvaziada depois.",
+        "C": "o arquivo normalmente é excluído definitivamente, sem passar pela Lixeira.",
+        "D": "o arquivo é copiado para a área de trabalho antes de ser excluído.",
+        "E": "o Windows não permite excluir arquivos de pen drives."
+      },
+      "correta": "C",
+      "justificativa": "Itens excluídos de unidades removíveis, como pen drives, normalmente são apagados definitivamente, sem passar pela Lixeira (o Windows avisa e pede confirmação).",
+      "porQueErradas": {
+        "A": "A Lixeira recebe, em regra, itens excluídos do disco do computador, não de unidades removíveis.",
+        "B": "Não há Lixeira do Windows para pen drives na configuração padrão.",
+        "D": "O Windows não faz cópia automática antes de excluir.",
+        "E": "É possível excluir arquivos de pen drives."
+      }
+    },
+    {
+      "id": "Q-INF-0014", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"], "avaliacaoFinal": true,
+      "assunto": "Windows", "subassunto": "Área de transferência", "dificuldade": 2,
+      "enunciado": "No MS-Windows 10 ou superior, o recurso que permite visualizar vários itens copiados anteriormente e escolher qual deles colar é aberto pelo atalho",
+      "alternativas": { "A": "Windows + V.", "B": "Ctrl + V.", "C": "Ctrl + Shift + V.", "D": "Windows + C.", "E": "Alt + V." },
+      "correta": "A",
+      "justificativa": "Windows + V abre o histórico da área de transferência (na primeira vez, o Windows pede para ativá-lo).",
+      "porQueErradas": {
+        "B": "Ctrl + V cola apenas o último item copiado.",
+        "C": "Ctrl + Shift + V não abre o histórico do Windows; em alguns programas, cola sem formatação.",
+        "D": "Windows + C não abre o histórico da área de transferência.",
+        "E": "Alt + V não abre o histórico da área de transferência."
+      }
+    },
+    {
+      "id": "Q-INF-0015", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"], "avaliacaoFinal": true,
+      "assunto": "Windows", "subassunto": "Seleção de itens", "dificuldade": 2,
+      "enunciado": "No Explorador de Arquivos, um usuário clica no primeiro arquivo de uma lista e, em seguida, mantém pressionada uma tecla e clica no décimo arquivo, selecionando todos os arquivos entre eles. A tecla utilizada foi",
+      "alternativas": { "A": "Ctrl.", "B": "Alt.", "C": "Tab.", "D": "Windows.", "E": "Shift." },
+      "correta": "E",
+      "justificativa": "Shift + clique seleciona um intervalo contínuo de itens, do primeiro clicado até o último.",
+      "porQueErradas": {
+        "A": "Ctrl + clique seleciona itens individuais, não um intervalo contínuo.",
+        "B": "Alt + clique não seleciona intervalos.",
+        "C": "Tab não é usada para selecionar intervalos com o mouse.",
+        "D": "A tecla Windows não seleciona intervalos de arquivos."
+      }
+    },
+    {
+      "id": "Q-INF-0016", "categoria": "autoral", "capitulo": "INF-C01", "topicosEdital": ["INF-T01"], "avaliacaoFinal": true,
+      "assunto": "Windows", "subassunto": "Integração com o Microsoft 365", "dificuldade": 2,
+      "enunciado": "No Explorador de Arquivos do MS-Windows 10 ou superior, com o OneDrive configurado, um arquivo exibe um ícone de nuvem na coluna de status. Isso indica que o arquivo",
+      "alternativas": {
+        "A": "foi excluído do OneDrive.",
+        "B": "está corrompido.",
+        "C": "está disponível apenas online e será baixado quando for aberto.",
+        "D": "está protegido por senha.",
+        "E": "nunca poderá ser aberto sem conexão com a internet, mesmo depois de baixado."
+      },
+      "correta": "C",
+      "justificativa": "O ícone de nuvem indica arquivo disponível apenas online: ele ocupa pouco espaço no computador e é baixado ao ser aberto.",
+      "porQueErradas": {
+        "A": "Arquivo excluído não aparece na pasta do OneDrive.",
+        "B": "O ícone de nuvem indica o local de armazenamento, não arquivo corrompido.",
+        "D": "O ícone não indica proteção por senha.",
+        "E": "Depois de baixado, o arquivo fica disponível no dispositivo (ícone com marca verde)."
+      }
+    }
+  ]
+}

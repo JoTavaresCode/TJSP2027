@@ -1,0 +1,280 @@
+{
+  "id": "POR-C03",
+  "disciplina": "portugues",
+  "numero": 3,
+  "titulo": "Ponto de vista do autor",
+  "topicosEdital": ["POR-T03"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Todos os textos de treino, exemplos e questões foram criados para fins didáticos.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco I, item 3: ponto de vista do autor.",
+    "Aprofunda a introdução feita no Capítulo 1 (seção 8) sobre marcas de opinião e vozes do texto."
+  ],
+  "textos": [
+    {
+      "id": "TXT-POR-C03-01",
+      "titulo": "Domingo sem livros",
+      "genero": "Editorial (fictício)",
+      "autoria": "Editorial fictício de um jornal inexistente, criado para fins didáticos.",
+      "paragrafos": [
+        "A prefeitura de Vale Claro anunciou que a biblioteca municipal deixará de abrir aos domingos a partir de janeiro, sob a justificativa de reduzir gastos. A economia prevista é pequena diante do orçamento da cidade, mas o prejuízo é grande para quem só tem o fim de semana livre para ler e estudar.",
+        "É compreensível que a administração procure cortar despesas em tempos de arrecadação menor. O equívoco está em escolher justamente um serviço barato e de enorme alcance social. Fechar a biblioteca no único dia em que trabalhadores e estudantes podem frequentá-la é tratar a leitura como luxo, e não como direito.",
+        "Ainda há tempo de rever a decisão. Uma cidade que pretende formar cidadãos não pode fechar as portas justamente para quem mais precisa delas."
+      ]
+    },
+    {
+      "id": "TXT-POR-C03-02",
+      "titulo": "Reunião de condomínio",
+      "genero": "Notícia (fictícia)",
+      "autoria": "Notícia fictícia, criada para fins didáticos. As pessoas citadas não existem.",
+      "paragrafos": [
+        "A reunião do Condomínio Primavera, realizada ontem, aprovou a instalação de câmeras nas áreas comuns. O síndico, Carlos Mendes, afirmou que a medida “vai aumentar a segurança de todos”. A moradora Teresa Lima alegou que as câmeras invadem a privacidade e anunciou que pretende recorrer da decisão.",
+        "O custo da instalação será dividido entre os 48 apartamentos. Segundo a administradora, os equipamentos devem começar a funcionar em março."
+      ]
+    },
+    {
+      "id": "TXT-POR-C03-03",
+      "titulo": "A modernidade chegou",
+      "genero": "Crônica",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "A padaria do bairro agora tem um totem de autoatendimento. Uma maravilha da tecnologia: para comprar um pão francês, basta tocar em seis telas, digitar o CPF, recusar três ofertas de cartão fidelidade e esperar a impressora decidir se vai funcionar.",
+        "Antigamente era preciso falar com a dona Cida, que sabia o nome de todo mundo e guardava o último pão quentinho para quem chegava atrasado. Que atraso. Felizmente, o progresso nos livrou dessa conversa inútil."
+      ]
+    },
+    {
+      "id": "TXT-POR-C03-04",
+      "titulo": "Calçadas para todos",
+      "genero": "Artigo de opinião",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "Em muitas cidades brasileiras, a calçada é tratada como um problema do dono do imóvel, e não como parte da rua. O resultado é conhecido: degraus improvisados, buracos, rampas íngremes e árvores sem espaço. Para quem caminha com pressa, é um incômodo; para quem usa cadeira de rodas, empurra um carrinho de bebê ou tem mais de oitenta anos, é uma barreira.",
+        "Há quem diga que padronizar calçadas seria caro demais. Caro, na verdade, é manter pessoas presas em casa por falta de condições de sair, ou tratar no hospital as quedas que poderiam ter sido evitadas.",
+        "Calçada não é detalhe urbano: é o primeiro lugar onde a cidade diz quem é bem-vindo nela."
+      ]
+    },
+    {
+      "id": "TXT-POR-C03-05",
+      "titulo": "Voluntários de ocasião",
+      "genero": "Artigo de opinião",
+      "autoria": "Texto autoral criado para fins didáticos. A pessoa citada é fictícia.",
+      "paragrafos": [
+        "Toda vez que uma tragédia acontece, as redes sociais se enchem de elogios aos voluntários que distribuem alimentos, limpam casas e acolhem desabrigados. Merecidos, sem dúvida. Mas há algo curioso nessa admiração: ela costuma durar exatamente o tempo da notícia.",
+        "Organizações que trabalham o ano inteiro com voluntários relatam a mesma dificuldade. Segundo a coordenadora de uma delas, Marta Reis, “as pessoas querem ajudar no dia da enchente, mas somem quando o trabalho vira rotina”. É verdade que nem todos dispõem de tempo livre. Ainda assim, uma hora por mês, distribuída entre muitos, faria mais diferença do que um mutirão isolado.",
+        "O voluntariado não deveria ser apenas uma reação à emergência, mas um hábito. Afinal, a fome, a solidão e o abandono não esperam a próxima tragédia para existir."
+      ]
+    }
+  ],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai identificar o ponto de vista do autor em editoriais, artigos, crônicas e notícias, separar a voz do autor das vozes citadas, reconhecer marcas de subjetividade (adjetivos, advérbios, verbos de dizer, aspas, ironia, concessão) e responder com segurança a questões do tipo “o autor defende que…”.",
+    "oQueVaiAprender": [
+      "Quem fala no texto: **autor, narrador, personagens e vozes citadas**.",
+      "Como as **marcas de subjetividade** revelam o ponto de vista.",
+      "O peso dos **verbos de dizer** (afirmou, alegou, admitiu, garantiu).",
+      "O uso das **aspas** para citar ou para se distanciar.",
+      "Como reconhecer **ironia**.",
+      "Como a **concessão** (“É compreensível que… O equívoco está…”) revela a posição do autor.",
+      "Como encontrar a **tese** em textos opinativos."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "Todo texto é escrito por alguém que faz escolhas: que fatos contar, que palavras usar, quem citar, o que deixar de fora. Às vezes o autor diz claramente o que pensa (“é um equívoco”); outras vezes, a opinião aparece de modo indireto, pela escolha de uma palavra ou por uma ironia." },
+      { "tipo": "p", "texto": "Identificar o ponto de vista do autor é responder à pergunta: **o que quem escreveu pensa sobre o assunto?** Na prova, o grande cuidado é não confundir a opinião do autor com a de pessoas que ele cita." },
+      { "tipo": "atencao", "titulo": "Relembre o Capítulo 1", "texto": "No Capítulo 1, você viu que adjetivos avaliativos, advérbios como “infelizmente” e verbos como “deveria” mostram a opinião de quem escreve, e que opiniões entre aspas costumam ser de pessoas citadas. Agora vamos aprofundar esses sinais." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Ponto de vista", "texto": "A posição de quem escreve sobre o assunto: a favor, contra, crítico, irônico, com ressalvas, preocupado." },
+      { "tipo": "definicao", "termo": "Autor", "texto": "Quem escreveu o texto. Em textos opinativos (editorial, artigo, crônica), é a voz principal." },
+      { "tipo": "definicao", "termo": "Narrador", "texto": "Voz que conta a história num texto narrativo. Pode ou não coincidir com o autor." },
+      { "tipo": "definicao", "termo": "Vozes citadas", "texto": "Opiniões de outras pessoas reproduzidas no texto, em discurso direto (entre aspas) ou indireto (“ele disse que…”)." },
+      { "tipo": "definicao", "termo": "Marcas de subjetividade", "texto": "Palavras e recursos que mostram a avaliação de quem escreve: adjetivos, advérbios, verbos de opinião, ironia, comparações, escolhas de vocabulário." },
+      { "tipo": "definicao", "termo": "Verbos de dizer (dicendi)", "texto": "Verbos que introduzem falas: afirmar, dizer, declarar (neutros) e alegar, admitir, garantir, reconhecer, insinuar (que podem indicar uma avaliação de quem relata)." },
+      { "tipo": "definicao", "termo": "Ironia", "texto": "Dizer o contrário do que se pensa, esperando que o leitor perceba pelo contexto. Ex.: “Que atraso” para elogiar algo antigo." },
+      { "tipo": "definicao", "termo": "Concessão", "texto": "Reconhecer parcialmente um argumento contrário antes de apresentar a própria posição. Ex.: “É compreensível que… O equívoco está em…”." },
+      { "tipo": "definicao", "termo": "Editorial", "texto": "Texto opinativo que expressa a posição do próprio veículo de comunicação (jornal, revista), em geral sem assinatura individual." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Quem está falando?",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-POR-C03-02" },
+          { "tipo": "tabela", "cabecalho": ["Voz", "O que diz", "É opinião do redator?"], "linhas": [["Síndico (discurso direto)", "Câmeras “vão aumentar a segurança de todos”", "Não"], ["Moradora (discurso indireto)", "Câmeras invadem a privacidade", "Não"], ["Redator", "A reunião aprovou; o custo será dividido; devem funcionar em março", "Informa, sem opinar"]] },
+          { "tipo": "atencao", "texto": "Numa notícia, o redator procura relatar as diferentes posições. A alternativa que diz “o autor defende as câmeras” ou “o autor critica as câmeras” troca a voz de uma pessoa citada pela do redator." }
+        ]
+      },
+      {
+        "titulo": "2. Verbos de dizer: neutros e avaliativos",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Verbo", "Efeito de sentido"], "linhas": [["afirmou, disse, declarou", "Relato neutro"], ["alegou", "Apresenta a fala como justificativa ou argumento da pessoa, sem endossá-la"], ["admitiu, reconheceu", "Sugere que a pessoa aceitou algo que talvez preferisse não dizer"], ["garantiu, assegurou", "Indica que a pessoa falou com certeza ou firmeza"], ["insinuou", "Sugere algo dito de forma indireta"]] },
+          { "tipo": "p", "texto": "Na notícia do condomínio, o síndico “**afirmou**” e a moradora “**alegou**”. A escolha de verbos diferentes pode ser apenas variação de estilo, mas questões costumam perguntar o efeito de verbos como “admitiu” ou “alegou”. Responda com base no sentido do verbo, sem atribuir ao redator uma opinião que o texto não manifesta claramente." }
+        ]
+      },
+      {
+        "titulo": "3. Marcas de subjetividade no texto opinativo",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-POR-C03-01" },
+          { "tipo": "tabela", "cabecalho": ["Marca", "Trecho do editorial", "O que revela"], "linhas": [["Contraste avaliativo", "“A economia prevista é pequena […], mas o prejuízo é grande”", "O autor considera a medida desproporcional"], ["Substantivo avaliativo", "“O equívoco está em…”", "O autor julga a decisão errada"], ["Comparação", "“tratar a leitura como luxo, e não como direito”", "Defende a leitura como direito"], ["Apelo final", "“Ainda há tempo de rever a decisão.”", "Defende a revisão da medida"]] },
+          { "tipo": "p", "texto": "**Ponto de vista do editorial:** a decisão de fechar a biblioteca aos domingos é um erro, porque a economia é pequena e o prejuízo social é grande; a prefeitura deveria revê-la." }
+        ]
+      },
+      {
+        "titulo": "4. Concessão: reconhecer para depois discordar",
+        "blocos": [
+          { "tipo": "frase", "rotulo": "Concessão", "partes": [{ "t": "“" }, { "t": "É compreensível que a administração procure cortar despesas", "marca": "reconhece" }, { "t": " em tempos de arrecadação menor. " }, { "t": "O equívoco está em escolher justamente um serviço barato", "marca": "posição" }, { "t": "…”" }] },
+          { "tipo": "p", "texto": "O autor admite um ponto do lado contrário (cortar gastos é compreensível) e, em seguida, apresenta a sua posição (o corte escolhido é errado). A posição do autor está **depois** da concessão." },
+          { "tipo": "atencao", "texto": "Uma alternativa que diga “o autor defende o corte de gastos na biblioteca” confunde a concessão com a tese. Expressões como “É compreensível que”, “Embora”, “Ainda que”, “Há quem diga que” costumam introduzir a ideia que o autor vai relativizar ou rebater." },
+          { "tipo": "texto", "ref": "TXT-POR-C03-04" },
+          { "tipo": "p", "texto": "No artigo “Calçadas para todos”, “**Há quem diga que** padronizar calçadas seria caro demais” apresenta uma objeção, que o autor rebate logo em seguida: “**Caro, na verdade, é** manter pessoas presas em casa…”." }
+        ]
+      },
+      {
+        "titulo": "5. Ironia",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-POR-C03-03" },
+          { "tipo": "p", "texto": "Na crônica, o autor chama o totem de “uma maravilha da tecnologia”, mas descreve uma série de etapas cansativas. Diz “Que atraso” sobre a atenção da dona Cida e “felizmente, o progresso nos livrou dessa conversa inútil”. O contexto mostra que ele pensa o **contrário**: lamenta a perda do atendimento humano." },
+          { "tipo": "passos", "itens": ["Leia a frase isolada: elogio (“maravilha”, “felizmente”).", "Compare com o que o texto descreve: dificuldades, perda de convivência.", "Se há contradição entre o que é dito e o que é mostrado, é provável que seja ironia.", "O ponto de vista real é o oposto do sentido literal."] },
+          { "tipo": "atencao", "texto": "Questões sobre ironia costumam ter uma alternativa que lê o trecho ao pé da letra (“o autor elogia o totem”). Essa é a pegadinha." }
+        ]
+      },
+      {
+        "titulo": "6. Encontrando a tese em textos opinativos",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Onde procurar", "Pistas"], "linhas": [["Início", "Às vezes a tese aparece logo no primeiro parágrafo"], ["Depois de concessões", "“O equívoco está…”, “Caro, na verdade, é…”"], ["Conclusão", "“Por isso”, “Portanto”, frases de efeito no último parágrafo"], ["Título", "Pode antecipar a posição (“Calçadas para todos”)"]] },
+          { "tipo": "p", "texto": "**Tese de “Calçadas para todos”:** a calçada deve ser tratada como parte da cidade e garantir acesso a todos, porque a falta de condições exclui pessoas e gera custos maiores do que a padronização." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Notícia", "texto": "“O prefeito **admitiu** que a obra atrasou.” O verbo sugere que ele reconheceu um fato desfavorável." },
+      { "tipo": "exemplo", "titulo": "Aspas de distanciamento", "texto": "“A empresa chamou a demissão em massa de “reestruturação”.” As aspas indicam que a palavra é da empresa e que o autor talvez não concorde com ela." },
+      { "tipo": "exemplo", "titulo": "Ironia no dia a dia", "texto": "Depois de esperar duas horas na fila: “Que atendimento rápido!” Ninguém entende isso como elogio." },
+      { "tipo": "exemplo", "titulo": "Concessão", "texto": "“Embora a tecnologia facilite o trabalho, ela não substitui a atenção ao público.” A posição do autor está na segunda parte." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Separando vozes",
+        "texto": "Notícia “Reunião de condomínio”.",
+        "pergunta": "É correto afirmar que o autor da notícia considera que as câmeras invadem a privacidade?",
+        "passos": ["Quem diz que as câmeras invadem a privacidade? A moradora Teresa Lima (“alegou que…”).", "O redator apenas relata a posição dela.", "Não há marca de opinião do redator sobre as câmeras."],
+        "resposta": "Não. Essa opinião é da moradora, não do autor da notícia."
+      },
+      {
+        "titulo": "Exemplo 2 — Concessão × tese",
+        "texto": "Editorial “Domingo sem livros”.",
+        "pergunta": "O editorial defende o corte de gastos da prefeitura?",
+        "passos": ["Localize: “É compreensível que a administração procure cortar despesas”.", "Isso é concessão: reconhece um ponto, mas não é a posição final.", "A posição vem depois: “O equívoco está em escolher justamente um serviço barato…”."],
+        "resposta": "Não. Admite que cortar gastos é compreensível, mas critica o corte escolhido."
+      },
+      {
+        "titulo": "Exemplo 3 — Ironia",
+        "texto": "Crônica “A modernidade chegou”.",
+        "pergunta": "O autor está satisfeito com o totem de autoatendimento?",
+        "passos": ["Sentido literal: “maravilha da tecnologia”, “felizmente”.", "O que o texto mostra: seis telas, CPF, ofertas recusadas, impressora incerta; perda da conversa com dona Cida.", "Há contradição entre o dito e o mostrado → ironia."],
+        "resposta": "Não. Por meio da ironia, o autor critica a troca do atendimento humano pela máquina."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de interpretação. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Comandos frequentes: “O autor defende que…”, “Na opinião do autor…”, “O ponto de vista do autor é…”, “O autor do texto concorda com…”.",
+        "Alternativas erradas atribuem ao autor a opinião de uma pessoa citada, ou tomam a concessão como tese.",
+        "Em crônicas, a ironia é cobrada com alternativas que leem o trecho ao pé da letra.",
+        "Também aparecem questões sobre o efeito de palavras isoladas: um adjetivo, um advérbio, um verbo de dizer, as aspas."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Atribuir ao autor a opinião de uma pessoa citada.", "correcao": "Verifique quem fala: aspas, “segundo”, “para ele”, “alegou” indicam outra voz." },
+      { "erro": "Confundir a concessão com a tese.", "correcao": "A posição do autor costuma vir depois de “É compreensível que…”, “Embora…”, “Há quem diga…”." },
+      { "erro": "Ler a ironia ao pé da letra.", "correcao": "Compare o que é dito com o que o texto mostra." },
+      { "erro": "Achar que toda notícia não tem nenhuma escolha do autor.", "correcao": "A notícia busca relatar, mas escolhas de palavras podem ter efeitos; só atribua opinião quando houver marca clara." },
+      { "erro": "Procurar a tese só no primeiro parágrafo.", "correcao": "Ela pode estar no meio (depois de concessões) ou na conclusão." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Recurso", "Exemplo", "O que indica"],
+      "linhas": [
+        ["Aspas com fala", "O síndico afirmou que a medida “vai aumentar a segurança”", "Voz de outra pessoa"],
+        ["Aspas de distanciamento", "chamou de “reestruturação”", "O autor não assume a palavra"],
+        ["Verbo de dizer", "alegou, admitiu, garantiu", "Modo como a fala é apresentada"],
+        ["Concessão", "É compreensível que… / Embora…", "Ideia que o autor vai relativizar"],
+        ["Ironia", "“Que atraso.”", "Sentido contrário ao literal"],
+        ["Adjetivo/substantivo avaliativo", "equívoco, pequena, grande", "Avaliação do autor"],
+        ["Apelo", "Ainda há tempo de rever", "Posição e proposta do autor"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Ponto de vista do autor",
+      "filhos": [
+        { "rotulo": "Vozes", "filhos": [{ "rotulo": "Autor" }, { "rotulo": "Pessoas citadas" }, { "rotulo": "Narrador" }] },
+        { "rotulo": "Marcas", "filhos": [{ "rotulo": "Adjetivos e advérbios" }, { "rotulo": "Verbos de dizer" }, { "rotulo": "Aspas" }] },
+        { "rotulo": "Estratégias", "filhos": [{ "rotulo": "Concessão" }, { "rotulo": "Ironia" }, { "rotulo": "Apelo final" }] },
+        { "rotulo": "Onde está a tese", "filhos": [{ "rotulo": "Depois da concessão" }, { "rotulo": "Na conclusão" }, { "rotulo": "No título" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-POR-C03-01", "tipo": "certo-errado", "enunciado": "Na notícia “Reunião de condomínio”, o redator defende a instalação das câmeras.", "correta": false, "explicacao": "Errado. Quem defende é o síndico; o redator apenas relata as posições." },
+      { "id": "EX-POR-C03-02", "tipo": "associacao", "enunciado": "Associe cada verbo de dizer ao efeito mais provável.", "opcoes": ["Relato neutro", "Reconhecimento de algo desfavorável", "Firmeza, certeza"], "itens": [
+        { "texto": "afirmou", "resposta": "Relato neutro" },
+        { "texto": "admitiu", "resposta": "Reconhecimento de algo desfavorável" },
+        { "texto": "garantiu", "resposta": "Firmeza, certeza" },
+        { "texto": "declarou", "resposta": "Relato neutro" }
+      ], "explicacao": "Afirmar e declarar são neutros; admitir sugere reconhecimento; garantir sugere certeza." },
+      { "id": "EX-POR-C03-03", "tipo": "multipla", "enunciado": "Em “É compreensível que a administração procure cortar despesas. O equívoco está em escolher justamente um serviço barato…”, a posição do autor está:", "alternativas": ["na primeira frase", "na segunda frase", "nas duas, igualmente", "em nenhuma", "apenas no título"], "correta": 1, "explicacao": "A primeira frase é concessão; a posição do autor aparece na segunda." },
+      { "id": "EX-POR-C03-04", "tipo": "certo-errado", "enunciado": "Na crônica “A modernidade chegou”, a expressão “Que atraso” deve ser entendida como crítica sincera ao atendimento da dona Cida.", "correta": false, "explicacao": "Errado. É ironia: o autor valoriza o atendimento humano que foi perdido." },
+      { "id": "EX-POR-C03-05", "tipo": "lacuna", "enunciado": "Quando o autor reconhece parcialmente um argumento contrário antes de apresentar sua posição, usa a [1]. Quando diz o contrário do que pensa, usa a [2].", "lacunas": [
+        { "opcoes": ["concessão", "ironia"], "resposta": "concessão" },
+        { "opcoes": ["concessão", "ironia"], "resposta": "ironia" }
+      ], "explicacao": "Concessão = admitir para depois discordar; ironia = dizer o contrário do que se pensa." },
+      { "id": "EX-POR-C03-06", "tipo": "multipla", "enunciado": "No artigo “Calçadas para todos”, a frase “Há quem diga que padronizar calçadas seria caro demais” apresenta:", "alternativas": ["a tese do autor", "uma objeção que o autor vai rebater", "um dado estatístico", "a opinião de um especialista identificado", "a conclusão do texto"], "correta": 1, "explicacao": "“Há quem diga” introduz uma ideia contrária, rebatida em seguida (“Caro, na verdade, é…”)." },
+      { "id": "EX-POR-C03-07", "tipo": "multipla", "enunciado": "Em “A empresa chamou a demissão em massa de “reestruturação””, as aspas indicam que:", "alternativas": ["a palavra está errada gramaticalmente", "o autor distancia-se da palavra usada pela empresa", "a palavra é estrangeira", "o autor concorda com a empresa", "trata-se de um título"], "correta": 1, "explicacao": "São aspas de distanciamento: a palavra é da empresa, e o autor não a assume como sua." },
+      { "id": "EX-POR-C03-08", "tipo": "resposta-curta", "enunciado": "Releia o editorial “Domingo sem livros” e escreva, em uma frase, o ponto de vista do autor e dois trechos que o comprovam.", "textoBase": "TXT-POR-C03-01", "modelo": "O autor considera um erro fechar a biblioteca aos domingos e defende que a decisão seja revista. Trechos: “O equívoco está em escolher justamente um serviço barato e de enorme alcance social” e “Ainda há tempo de rever a decisão.”", "criterios": ["Indiquei que o autor é contra o fechamento aos domingos.", "Não confundi a concessão (cortar gastos é compreensível) com a tese.", "Citei trechos que contêm marcas de opinião.", "Escrevi o ponto de vista com minhas palavras."] }
+    ],
+    "questoesEstiloVunesp": ["Q-POR-0041", "Q-POR-0042", "Q-POR-0043", "Q-POR-0044", "Q-POR-0045", "Q-POR-0046", "Q-POR-0047", "Q-POR-0048", "Q-POR-0049", "Q-POR-0050"],
+    "resumo": [
+      "O **ponto de vista** é a posição de quem escreve sobre o assunto.",
+      "Separe a **voz do autor** das **vozes citadas** (aspas, “segundo”, “alegou”).",
+      "**Marcas de subjetividade:** adjetivos, substantivos e advérbios avaliativos, verbos de opinião, comparações, apelos.",
+      "**Verbos de dizer** podem ser neutros (afirmar) ou carregar avaliação (admitir, alegar, garantir).",
+      "**Aspas** podem citar ou indicar distanciamento.",
+      "Na **concessão**, o autor reconhece um ponto contrário e depois apresenta sua posição.",
+      "Na **ironia**, o sentido real é o oposto do literal.",
+      "A **tese** pode estar no início, depois de uma concessão ou na conclusão."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Opinião entre aspas é do autor?", "resposta": "Normalmente, não: é da pessoa citada." },
+      { "pergunta": "Onde fica a posição do autor numa concessão?", "resposta": "Depois da parte concessiva." },
+      { "pergunta": "Como reconhecer ironia?", "resposta": "Pela contradição entre o que é dito e o que o texto mostra." },
+      { "pergunta": "“Admitiu” sugere o quê?", "resposta": "Que a pessoa reconheceu algo, possivelmente desfavorável." },
+      { "pergunta": "O que é editorial?", "resposta": "Texto opinativo que expressa a posição do próprio veículo." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Caçando o ponto de vista",
+      "instrucoes": [
+        "Escolha um editorial e uma notícia de um jornal sobre o mesmo assunto.",
+        "Na notícia, marque com uma cor as falas de pessoas citadas e com outra o que é dito pelo redator.",
+        "No editorial, sublinhe todas as marcas de subjetividade e escreva, em uma frase, a tese.",
+        "Procure uma concessão (“embora”, “é verdade que”, “há quem diga”) e explique a posição que vem depois dela.",
+        "Escreva uma frase irônica sobre algo do seu dia e explique o sentido real."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue, em qualquer texto opinativo, apontar a tese e separar a voz do autor das vozes citadas.",
+      "checklist": [
+        "Separo a voz do autor das vozes citadas.",
+        "Reconheço marcas de subjetividade.",
+        "Explico o efeito de verbos de dizer e de aspas.",
+        "Reconheço concessão e localizo a posição do autor depois dela.",
+        "Reconheço ironia pelo contexto.",
+        "Localizo a tese em textos opinativos."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Leia o artigo “Voluntários de ocasião”, que você ainda não viu nesta aula, e responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "textoBase": "TXT-POR-C03-05",
+      "questoes": ["Q-POR-0051", "Q-POR-0052", "Q-POR-0053", "Q-POR-0054", "Q-POR-0055", "Q-POR-0056"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

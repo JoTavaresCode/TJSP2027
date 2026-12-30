@@ -1,0 +1,325 @@
+{
+  "disciplina": "penal",
+  "questoes": [
+    {
+      "id": "Q-PEN-0001", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Falsificação de papéis públicos (art. 293)", "dificuldade": 1,
+      "enunciado": "De acordo com o Código Penal, falsificar, fabricando-o ou alterando-o, vale postal é crime punido com",
+      "alternativas": {
+        "A": "reclusão, de dois a seis anos, e multa.",
+        "B": "reclusão, de dois a oito anos, e multa.",
+        "C": "reclusão, de um a três anos, e multa.",
+        "D": "detenção, de seis meses a dois anos, ou multa.",
+        "E": "reclusão, de um a quatro anos, e multa."
+      },
+      "correta": "B",
+      "justificativa": "Art. 293, III: vale postal está entre os papéis públicos cuja falsificação é punida com reclusão, de dois a oito anos, e multa.",
+      "porQueErradas": {
+        "A": "É a pena dos arts. 296 e 297.",
+        "C": "É a pena do art. 294 (petrechos de falsificação).",
+        "D": "É a pena do § 4º do art. 293 (uso após conhecer a falsidade, por quem recebeu de boa-fé).",
+        "E": "É a pena do § 2º do art. 293 (supressão de carimbo de inutilização)."
+      }
+    },
+    {
+      "id": "Q-PEN-0002", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Documento público por equiparação (art. 297, § 2º)", "dificuldade": 1,
+      "enunciado": "Nos termos do Código Penal, para os efeitos penais, equipara-se a documento público",
+      "alternativas": {
+        "A": "o contrato particular de compra e venda.",
+        "B": "o recibo emitido por pessoa física.",
+        "C": "a declaração particular de residência.",
+        "D": "a carta pessoal.",
+        "E": "o testamento particular."
+      },
+      "correta": "E",
+      "justificativa": "Art. 297, § 2º: equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.",
+      "porQueErradas": {
+        "A": "Não consta da lista do § 2º; é documento particular.",
+        "B": "Não consta da lista do § 2º.",
+        "C": "Não consta da lista do § 2º.",
+        "D": "Não consta da lista do § 2º."
+      }
+    },
+    {
+      "id": "Q-PEN-0003", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Funcionário público (arts. 295, 296 e 297)", "dificuldade": 2,
+      "enunciado": "Em relação aos crimes de falsificação de papéis públicos, o Código Penal estabelece que, se o agente é funcionário público,",
+      "alternativas": {
+        "A": "e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.",
+        "B": "aumenta-se a pena de um terço, independentemente de se prevalecer do cargo.",
+        "C": "a pena é aplicada em dobro.",
+        "D": "e comete o crime prevalecendo-se do cargo, aumenta-se a pena da metade.",
+        "E": "aumenta-se a pena de sexta parte, ainda que não se prevaleça do cargo."
+      },
+      "correta": "A",
+      "justificativa": "Art. 295: “Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.”",
+      "porQueErradas": {
+        "B": "A fração é de sexta parte, e é necessário prevalecer-se do cargo.",
+        "C": "Não há previsão de pena em dobro.",
+        "D": "A fração é de sexta parte, não da metade.",
+        "E": "É indispensável que o crime seja cometido prevalecendo-se do cargo."
+      }
+    },
+    {
+      "id": "Q-PEN-0004", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Petrechos de falsificação (art. 294)", "dificuldade": 2,
+      "enunciado": "Sobre o crime de petrechos de falsificação (art. 294 do Código Penal), é correto afirmar que",
+      "alternativas": {
+        "A": "só se consuma se o agente efetivamente falsificar algum papel público.",
+        "B": "é punido com detenção, de seis meses a dois anos, ou multa.",
+        "C": "abrange qualquer objeto que possa, em tese, ser usado para falsificar, como uma impressora comum.",
+        "D": "consiste em fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de qualquer dos papéis referidos no art. 293, com pena de reclusão, de um a três anos, e multa.",
+        "E": "consiste apenas em fabricar o objeto, não abrangendo quem o guarda."
+      },
+      "correta": "D",
+      "justificativa": "Literalidade do art. 294, com a pena de reclusão, de um a três anos, e multa.",
+      "porQueErradas": {
+        "A": "Basta fabricar, adquirir, fornecer, possuir ou guardar o objeto; não é preciso falsificar o papel.",
+        "B": "A pena é de reclusão, de um a três anos, e multa.",
+        "C": "O objeto deve ser especialmente destinado à falsificação.",
+        "E": "“Possuir” e “guardar” também estão entre os verbos do tipo."
+      }
+    },
+    {
+      "id": "Q-PEN-0005", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Uso após conhecer a falsidade (art. 293, § 4º)", "dificuldade": 2,
+      "enunciado": "De acordo com o Código Penal, quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis públicos falsificados ou alterados, depois de conhecer a falsidade ou alteração,",
+      "alternativas": {
+        "A": "não comete crime, porque os recebeu de boa-fé.",
+        "B": "incorre na mesma pena de quem falsificou o papel.",
+        "C": "incorre na pena de detenção, de seis meses a dois anos, ou multa.",
+        "D": "incorre na pena de reclusão, de um a três anos, e multa.",
+        "E": "responde apenas administrativamente."
+      },
+      "correta": "C",
+      "justificativa": "Art. 293, § 4º: pena de detenção, de seis meses a dois anos, ou multa.",
+      "porQueErradas": {
+        "A": "A boa-fé no recebimento não afasta o crime se, depois de conhecer a falsidade, a pessoa usa ou restitui o papel.",
+        "B": "A pena do § 4º é mais branda que a do caput.",
+        "D": "É a pena do art. 294.",
+        "E": "Há previsão de pena criminal no § 4º."
+      }
+    },
+    {
+      "id": "Q-PEN-0006", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Falsificação do selo ou sinal público (art. 296)", "dificuldade": 2,
+      "enunciado": "Nos termos do art. 296 do Código Penal, incorre nas mesmas penas da falsificação do selo ou sinal público quem",
+      "alternativas": {
+        "A": "utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio.",
+        "B": "apenas visualiza o selo ou sinal falsificado, sem utilizá-lo.",
+        "C": "comunica à autoridade a existência de selo falsificado.",
+        "D": "recebe de boa-fé documento com selo falso e não o utiliza.",
+        "E": "fabrica moeda metálica de curso legal."
+      },
+      "correta": "A",
+      "justificativa": "Art. 296, § 1º, II: incorre nas mesmas penas quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio.",
+      "porQueErradas": {
+        "B": "Não há conduta típica em apenas visualizar.",
+        "C": "Comunicar a falsidade à autoridade não é crime.",
+        "D": "Receber de boa-fé, sem utilizar, não está entre as condutas do art. 296.",
+        "E": "Fabricar moeda falsa é crime do art. 289, fora deste artigo."
+      }
+    },
+    {
+      "id": "Q-PEN-0007", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Enquadramento (art. 297, § 1º)", "dificuldade": 3,
+      "enunciado": "Um servidor de cartório judicial, valendo-se do acesso ao sistema que o cargo lhe proporciona, cria uma certidão com conteúdo e assinatura forjados, que nunca foi emitida pelo juízo. Considerando apenas os arts. 293 a 297 do Código Penal, a conduta corresponde a",
+      "alternativas": {
+        "A": "falsificação de papéis públicos (art. 293), com pena de reclusão de dois a oito anos.",
+        "B": "petrechos de falsificação (art. 294).",
+        "C": "falsificação do selo ou sinal público (art. 296), sem aumento de pena.",
+        "D": "falsificação de documento público (art. 297), com aumento de pena de sexta parte.",
+        "E": "falsificação de documento público (art. 297), sem aumento de pena, porque o aumento só se aplica ao art. 293."
+      },
+      "correta": "D",
+      "justificativa": "Certidão é documento público; criá-la falsamente é “falsificar, no todo ou em parte, documento público” (art. 297). Como o servidor se prevaleceu do cargo, aplica-se o § 1º: aumento de sexta parte.",
+      "porQueErradas": {
+        "A": "Certidão judicial não está na lista de papéis do art. 293.",
+        "B": "Não se trata de fabricar ou guardar instrumento de falsificação, mas de falsificar o próprio documento.",
+        "C": "O objeto falsificado é o documento, não o selo ou sinal público.",
+        "E": "O art. 297, § 1º, prevê expressamente o aumento de sexta parte."
+      }
+    },
+    {
+      "id": "Q-PEN-0008", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Supressão de carimbo de inutilização (art. 293, § 2º)", "dificuldade": 2,
+      "enunciado": "Suprimir, em qualquer dos papéis públicos referidos no art. 293 do Código Penal, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização é conduta punida com",
+      "alternativas": {
+        "A": "reclusão, de dois a oito anos, e multa.",
+        "B": "reclusão, de um a quatro anos, e multa.",
+        "C": "detenção, de um a seis meses, ou multa.",
+        "D": "reclusão, de dois a seis anos, e multa.",
+        "E": "apenas multa."
+      },
+      "correta": "B",
+      "justificativa": "Art. 293, § 2º: pena de reclusão, de um a quatro anos, e multa.",
+      "porQueErradas": {
+        "A": "É a pena do caput do art. 293.",
+        "C": "Não corresponde a nenhuma pena dos arts. 293 a 297.",
+        "D": "É a pena dos arts. 296 e 297.",
+        "E": "A multa é cumulada com reclusão."
+      }
+    },
+    {
+      "id": "Q-PEN-0009", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Objeto do art. 296", "dificuldade": 2,
+      "enunciado": "Constitui objeto material do crime de falsificação do selo ou sinal público (art. 296 do Código Penal)",
+      "alternativas": {
+        "A": "a moeda de curso legal no país.",
+        "B": "o documento particular.",
+        "C": "o bilhete de empresa de transporte administrada pelo Município.",
+        "D": "o vale postal.",
+        "E": "o selo público destinado a autenticar atos oficiais da União, de Estado ou de Município."
+      },
+      "correta": "E",
+      "justificativa": "Art. 296, I: selo público destinado a autenticar atos oficiais da União, de Estado ou de Município.",
+      "porQueErradas": {
+        "A": "Moeda é objeto do art. 289 (moeda falsa).",
+        "B": "Documento particular é objeto do art. 298.",
+        "C": "Bilhete de transporte público é objeto do art. 293, VI.",
+        "D": "Vale postal é objeto do art. 293, III."
+      }
+    },
+    {
+      "id": "Q-PEN-0010", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"],
+      "assunto": "Crimes contra a fé pública", "subassunto": "Falsificação de documento público (art. 297)", "dificuldade": 1,
+      "enunciado": "O crime de falsificação de documento público, previsto no art. 297 do Código Penal, consiste em",
+      "alternativas": {
+        "A": "inserir declaração falsa em documento particular.",
+        "B": "fabricar moeda metálica.",
+        "C": "falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro.",
+        "D": "possuir objeto destinado à falsificação de selos tributários.",
+        "E": "usar indevidamente sinal público de tabelião verdadeiro."
+      },
+      "correta": "C",
+      "justificativa": "Literalidade do caput do art. 297.",
+      "porQueErradas": {
+        "A": "Inserir declaração falsa é falsidade ideológica (art. 299); documento particular é tratado no art. 298.",
+        "B": "É moeda falsa (art. 289).",
+        "D": "É petrechos de falsificação (art. 294).",
+        "E": "É o art. 296, § 1º, II."
+      }
+    },
+    {
+      "id": "Q-PEN-0011", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"], "avaliacaoFinal": true,
+      "assunto": "Crimes contra a fé pública", "subassunto": "Objetos do art. 293", "dificuldade": 2,
+      "enunciado": "Entre os papéis cuja falsificação é tipificada no art. 293 do Código Penal, inclui-se",
+      "alternativas": {
+        "A": "a moeda de curso legal.",
+        "B": "o documento particular.",
+        "C": "o vale postal.",
+        "D": "o testamento particular.",
+        "E": "a certidão de nascimento."
+      },
+      "correta": "C",
+      "justificativa": "Art. 293, III: vale postal.",
+      "porQueErradas": {
+        "A": "O inciso II exclui expressamente a “moeda de curso legal”, tratada no art. 289.",
+        "B": "Documento particular é objeto do art. 298.",
+        "D": "Testamento particular é equiparado a documento público (art. 297, § 2º).",
+        "E": "Certidão de nascimento é documento público (art. 297)."
+      }
+    },
+    {
+      "id": "Q-PEN-0012", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"], "avaliacaoFinal": true,
+      "assunto": "Crimes contra a fé pública", "subassunto": "Condutas equiparadas (art. 293, § 1º)", "dificuldade": 2,
+      "enunciado": "Segundo o art. 293, § 1º, I, do Código Penal, incorre na mesma pena prevista para a falsificação de papéis públicos quem",
+      "alternativas": {
+        "A": "usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere o artigo.",
+        "B": "apenas recebe de boa-fé o papel falsificado.",
+        "C": "denuncia à polícia a existência de papéis falsificados.",
+        "D": "fabrica objeto especialmente destinado à falsificação desses papéis.",
+        "E": "falsifica documento particular."
+      },
+      "correta": "A",
+      "justificativa": "Literalidade do art. 293, § 1º, I.",
+      "porQueErradas": {
+        "B": "Receber de boa-fé, por si só, não é crime; o § 4º pune quem usa ou restitui depois de conhecer a falsidade, com pena menor.",
+        "C": "Denunciar não é conduta criminosa.",
+        "D": "É o crime do art. 294, com pena própria.",
+        "E": "É o crime do art. 298."
+      }
+    },
+    {
+      "id": "Q-PEN-0013", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"], "avaliacaoFinal": true,
+      "assunto": "Crimes contra a fé pública", "subassunto": "Falsidades previdenciárias (art. 297, § 3º)", "dificuldade": 3,
+      "enunciado": "De acordo com o art. 297, § 3º, do Código Penal, incorre nas mesmas penas da falsificação de documento público quem",
+      "alternativas": {
+        "A": "deixa de pagar contribuição previdenciária no prazo.",
+        "B": "perde a Carteira de Trabalho do empregado.",
+        "C": "recusa-se a assinar a Carteira de Trabalho do empregado.",
+        "D": "consulta dados do segurado sem autorização.",
+        "E": "insere ou faz inserir na Carteira de Trabalho e Previdência Social do empregado declaração falsa ou diversa da que deveria ter sido escrita."
+      },
+      "correta": "E",
+      "justificativa": "Art. 297, § 3º, II, literal.",
+      "porQueErradas": {
+        "A": "Não está entre as condutas do § 3º do art. 297.",
+        "B": "Perder o documento não é conduta prevista no artigo.",
+        "C": "Não está entre as condutas do § 3º.",
+        "D": "Não está entre as condutas do § 3º."
+      }
+    },
+    {
+      "id": "Q-PEN-0014", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"], "avaliacaoFinal": true,
+      "assunto": "Crimes contra a fé pública", "subassunto": "Símbolos da Administração (art. 296, § 1º, III)", "dificuldade": 2,
+      "enunciado": "Uma empresa utiliza, sem autorização, o logotipo de um tribunal em panfletos, para dar aparência oficial ao serviço que oferece. À luz do art. 296 do Código Penal, a conduta",
+      "alternativas": {
+        "A": "é atípica, pois logotipos não são selos.",
+        "B": "corresponde ao uso indevido de logotipo identificador de órgão da Administração Pública, punido com as mesmas penas da falsificação do selo ou sinal público.",
+        "C": "é crime de moeda falsa.",
+        "D": "corresponde ao crime de petrechos de falsificação.",
+        "E": "só é crime se o logotipo for falsificado, e não se for o verdadeiro."
+      },
+      "correta": "B",
+      "justificativa": "Art. 296, § 1º, III: incorre nas mesmas penas quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública.",
+      "porQueErradas": {
+        "A": "O § 1º, III, alcança expressamente logotipos.",
+        "C": "Não há moeda envolvida.",
+        "D": "Não se trata de objeto destinado à falsificação de papéis do art. 293.",
+        "E": "O “uso indevido” também é punido."
+      }
+    },
+    {
+      "id": "Q-PEN-0015", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"], "avaliacaoFinal": true,
+      "assunto": "Crimes contra a fé pública", "subassunto": "Pena do art. 297", "dificuldade": 1,
+      "enunciado": "A pena prevista para o crime de falsificação de documento público (art. 297, caput, do Código Penal) é de",
+      "alternativas": {
+        "A": "detenção, de um a três anos, e multa.",
+        "B": "reclusão, de dois a oito anos, e multa.",
+        "C": "reclusão, de um a cinco anos, e multa.",
+        "D": "reclusão, de dois a seis anos, e multa.",
+        "E": "detenção, de seis meses a dois anos, ou multa."
+      },
+      "correta": "D",
+      "justificativa": "Art. 297, caput: reclusão, de dois a seis anos, e multa.",
+      "porQueErradas": {
+        "A": "A pena é de reclusão, não detenção.",
+        "B": "É a pena do art. 293, caput.",
+        "C": "É a pena do art. 298 (documento particular), estudado no Capítulo 2.",
+        "E": "É a pena do art. 293, § 4º."
+      }
+    },
+    {
+      "id": "Q-PEN-0016", "categoria": "autoral", "capitulo": "PEN-C01", "topicosEdital": ["PEN-T01"], "avaliacaoFinal": true,
+      "assunto": "Crimes contra a fé pública", "subassunto": "Boa-fé e uso posterior (art. 293, § 4º)", "dificuldade": 2,
+      "enunciado": "Marcos recebeu de boa-fé um passe de ônibus de empresa de transporte administrada pelo Município, que era falsificado. Dias depois, descobriu a falsidade, mas mesmo assim usou o passe. Pelo art. 293 do Código Penal, Marcos",
+      "alternativas": {
+        "A": "não cometeu crime, pois recebeu o passe de boa-fé.",
+        "B": "incorre na pena de detenção, de seis meses a dois anos, ou multa.",
+        "C": "incorre na pena de reclusão, de dois a oito anos, e multa.",
+        "D": "incorre na pena de reclusão, de um a três anos, e multa.",
+        "E": "comete o crime de petrechos de falsificação."
+      },
+      "correta": "B",
+      "justificativa": "Art. 293, § 4º: quem usa ou restitui à circulação, embora recebido de boa-fé, papel falsificado, depois de conhecer a falsidade, incorre na pena de detenção, de seis meses a dois anos, ou multa.",
+      "porQueErradas": {
+        "A": "Depois de conhecer a falsidade, ele usou o passe: a conduta é típica.",
+        "C": "É a pena do caput, aplicada a quem falsifica ou a quem usa sabendo da falsidade sem a situação de boa-fé inicial.",
+        "D": "É a pena do art. 294.",
+        "E": "Marcos não fabricou, adquiriu, forneceu, possuiu ou guardou instrumento de falsificação."
+      }
+    }
+  ]
+}

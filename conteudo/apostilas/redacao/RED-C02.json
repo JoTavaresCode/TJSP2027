@@ -1,0 +1,265 @@
+{
+  "id": "RED-C02",
+  "disciplina": "redacao",
+  "numero": 2,
+  "titulo": "Como compreender o tema",
+  "topicosEdital": ["RED-T02"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. As propostas de redação, os textos de apoio, os exemplos e as questões foram criados para fins didáticos e não reproduzem propostas de provas reais.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Cap. XI, item 7.1, “a” (critério Tema: a fuga completa ao tema proposto leva à nota zero total) e item 10, “c” e “h” (título e coletânea).",
+    "Este capítulo é a primeira parte de uma sequência: tema (RED-C02) → problema (RED-C03) → tese (RED-C04)."
+  ],
+  "textos": [
+    {
+      "id": "TXT-RED-P1-FRASE",
+      "titulo": "Proposta de treino 1 — Frase temática",
+      "genero": "Proposta de redação (autoral)",
+      "autoria": "Proposta autoral criada para treino. Não reproduz proposta de prova real.",
+      "paragrafos": [
+        "Com base nos textos a seguir e em seus conhecimentos, escreva um texto dissertativo-argumentativo, em norma-padrão da língua portuguesa, sobre o tema:",
+        "**Os desafios para reduzir o desperdício de alimentos no Brasil**"
+      ]
+    },
+    {
+      "id": "TXT-RED-P1-T1",
+      "titulo": "Proposta 1 — Texto I",
+      "genero": "Texto de apoio (expositivo)",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "O desperdício de alimentos acontece em todas as etapas do caminho entre o campo e a mesa: na colheita, no transporte em estradas ruins, nas prateleiras dos mercados, que descartam produtos com pequenas imperfeições, e nas próprias casas, onde sobras e alimentos esquecidos na geladeira acabam no lixo. Ao mesmo tempo, muitas famílias não têm acesso regular a uma alimentação adequada."
+      ]
+    },
+    {
+      "id": "TXT-RED-P1-T2",
+      "titulo": "Proposta 1 — Texto II",
+      "genero": "Texto de apoio (depoimento fictício)",
+      "autoria": "Depoimento fictício, criado para fins didáticos.",
+      "paragrafos": [
+        "“No fim da feira, sobra muita coisa boa: tomate meio amassado, banana com a casca escura, folha que murchou um pouco. Ninguém compra. Antes eu jogava fora. Hoje separo para uma cozinha comunitária do bairro, mas nem todo feirante faz isso, porque dá trabalho e ninguém passa para buscar.” — Joana, feirante (personagem fictícia)."
+      ]
+    },
+    {
+      "id": "TXT-RED-P1-T3",
+      "titulo": "Proposta 1 — Texto III",
+      "genero": "Texto de apoio (opinião)",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "Combater o desperdício não depende apenas de boa vontade. Exige informação para o consumidor, que muitas vezes confunde a data de validade com o momento ideal de consumo, e regras que facilitem a doação de alimentos ainda próprios para o consumo, hoje cercada de receios por parte dos comerciantes."
+      ]
+    }
+  ],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai ler uma frase temática com método, identificar suas palavras-chave e o seu recorte, diferenciar tema de assunto, usar a coletânea para entender o que a proposta pede e evitar a fuga ao tema — que, segundo o edital, leva à nota zero.",
+    "oQueVaiAprender": [
+      "A diferença entre **assunto** (amplo) e **tema** (recortado).",
+      "Como identificar as **palavras-chave** e os **delimitadores** da frase temática.",
+      "O que é **fuga ao tema** e o que é **tangenciar** o tema.",
+      "Como ler a **coletânea** a favor da compreensão do tema.",
+      "Por que o **título** não resolve o tema.",
+      "Um método em cinco passos para entender qualquer proposta."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "Imagine que alguém pede: “Me conte como foi o seu primeiro dia no trabalho novo”. Se você falar sobre como escolheu a profissão, estará falando de algo relacionado, mas não respondeu ao pedido. Na redação acontece o mesmo: o texto pode ser bem escrito e, ainda assim, não atender ao que a proposta pediu." },
+      { "tipo": "p", "texto": "O primeiro critério de correção do edital é justamente o **tema**: “avalia-se, neste critério, se o texto do(a) candidato(a) atende ao tema proposto. A fuga completa ao tema proposto é motivo suficiente para que a prova discursiva não seja corrigida em qualquer outro de seus aspectos, recebendo nota 0 (zero) total” (Cap. XI, 7.1, “a”). Ou seja: compreender bem o tema é a primeira proteção da sua nota." },
+      { "tipo": "atencao", "titulo": "Dedique tempo a esta etapa", "texto": "Na prova, use alguns minutos só para ler a proposta e marcar as palavras-chave, antes de escrever qualquer linha. Esse tempo evita o erro mais caro da redação." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Assunto", "texto": "Área ampla de que se fala. Ex.: alimentação, violência, tecnologia, meio ambiente." },
+      { "tipo": "definicao", "termo": "Tema", "texto": "Recorte específico do assunto, definido pela frase temática. Ex.: “Os desafios para reduzir o desperdício de alimentos no Brasil”." },
+      { "tipo": "definicao", "termo": "Frase temática", "texto": "Frase da proposta que indica exatamente o tema a ser discutido." },
+      { "tipo": "definicao", "termo": "Palavras-chave", "texto": "Palavras da frase temática que não podem ser ignoradas, porque definem o recorte (ex.: “desafios”, “reduzir”, “desperdício de alimentos”, “Brasil”)." },
+      { "tipo": "definicao", "termo": "Delimitadores", "texto": "Expressões que restringem o tema: lugar (“no Brasil”), tempo (“no século XXI”), grupo (“entre os jovens”), enfoque (“desafios”, “impactos”, “caminhos”, “importância”)." },
+      { "tipo": "definicao", "termo": "Fuga ao tema", "texto": "Escrever sobre outro assunto, sem relação com a frase temática. Pelo edital, a fuga completa leva à nota zero total." },
+      { "tipo": "definicao", "termo": "Tangenciamento", "texto": "Tratar só do assunto geral ou de parte do tema, ignorando palavras-chave (ex.: falar de fome em geral, sem tratar do desperdício). Não é nomenclatura do edital, mas, na prática, o texto deixa de atender plenamente ao tema e tende a perder pontos nesse critério." },
+      { "tipo": "definicao", "termo": "Coletânea", "texto": "Conjunto de textos de apoio que acompanha a proposta. Ajuda a compreender o tema e oferece informações, mas não pode ser copiado." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Assunto × tema",
+        "blocos": [
+          { "tipo": "p", "texto": "O erro mais comum é escrever sobre o **assunto** em vez do **tema**. O assunto é uma “gaveta grande”; o tema é uma pasta específica dentro dela." },
+          { "tipo": "tabela", "cabecalho": ["Assunto (amplo)", "Tema (recortado)"], "linhas": [["Alimentação", "Os desafios para reduzir o desperdício de alimentos no Brasil"], ["Tecnologia", "Os impactos do uso excessivo de celulares na convivência familiar"], ["Envelhecimento", "Caminhos para garantir a inclusão digital dos idosos brasileiros"], ["Trabalho", "A importância de limitar a jornada no trabalho remoto"]] },
+          { "tipo": "atencao", "texto": "Um texto sobre “alimentação saudável” não atende ao tema “desafios para reduzir o desperdício de alimentos”. Os dois falam de comida, mas o recorte é outro." }
+        ]
+      },
+      {
+        "titulo": "2. Lendo a frase temática palavra por palavra",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-RED-P1-FRASE" },
+          { "tipo": "frase", "rotulo": "Marcando o tema", "partes": [{ "t": "Os " }, { "t": "desafios", "marca": "enfoque" }, { "t": " para " }, { "t": "reduzir", "marca": "ação" }, { "t": " o " }, { "t": "desperdício de alimentos", "marca": "núcleo" }, { "t": " " }, { "t": "no Brasil", "marca": "lugar" }] },
+          { "tipo": "tabela", "cabecalho": ["Palavra-chave", "O que exige do texto"], "linhas": [["desafios", "Discutir **obstáculos**, dificuldades que impedem a redução (não basta dizer que desperdiçar é ruim)."], ["reduzir", "O foco é **diminuir** o desperdício, não explicar o que é desperdício."], ["desperdício de alimentos", "O núcleo do tema. Fome, obesidade ou agricultura só entram se ligados ao desperdício."], ["no Brasil", "O contexto é brasileiro. Exemplos de outros países podem aparecer, mas a discussão precisa voltar ao Brasil."]] }
+        ]
+      },
+      {
+        "titulo": "3. Os enfoques mais comuns",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Enfoque na frase", "O que o texto deve discutir"], "linhas": [["“Os desafios para…”", "Obstáculos e dificuldades"], ["“Os impactos de…” / “Os efeitos de…”", "Consequências (positivas e/ou negativas)"], ["“Caminhos para…”", "Formas de enfrentar o problema"], ["“A importância de…”", "Por que algo é relevante"], ["“A persistência de…”", "Por que um problema continua existindo (causas)"], ["“O papel de… em…”", "A contribuição de um agente (família, escola, Estado) para algo"]] },
+          { "tipo": "atencao", "texto": "Se o tema pede **desafios**, um texto que só lista **benefícios** da redução do desperdício está tratando o tema de forma parcial. Respeite o enfoque." }
+        ]
+      },
+      {
+        "titulo": "4. Como a coletânea ajuda a compreender o tema",
+        "blocos": [
+          { "tipo": "texto", "ref": "TXT-RED-P1-T1" },
+          { "tipo": "texto", "ref": "TXT-RED-P1-T2" },
+          { "tipo": "texto", "ref": "TXT-RED-P1-T3" },
+          { "tipo": "tabela", "cabecalho": ["Texto", "Contribuição para entender o tema"], "linhas": [["I", "Mostra que o desperdício ocorre em várias etapas (colheita, transporte, mercado, casa) e o contraste com a falta de acesso à alimentação."], ["II", "Exemplo concreto: sobras de feira, a dificuldade logística da doação."], ["III", "Aponta desafios: falta de informação do consumidor (validade) e insegurança dos comerciantes em doar."]] },
+          { "tipo": "atencao", "titulo": "Use, não copie", "texto": "A coletânea serve para refletir e ampliar argumentos. O edital diz que redações predominantemente copiadas da coletânea recebem nota zero e que a cópia de trechos ou a predominância de paráfrase reduzem drasticamente a nota (Cap. XI, 10, “h”)." }
+        ]
+      },
+      {
+        "titulo": "5. Fuga ao tema × tangenciamento",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Situação", "Exemplo para o tema da Proposta 1", "Consequência"], "linhas": [["Atende ao tema", "Discute obstáculos à redução do desperdício no Brasil (logística, informação do consumidor, insegurança para doar).", "Critério tema atendido"], ["Tangencia", "Fala da fome no Brasil, citando o desperdício só de passagem.", "Atendimento parcial: tende a perder pontos no critério tema"], ["Foge", "Fala da importância da prática de esportes.", "Fuga completa: nota zero total (edital)"]] },
+          { "tipo": "p", "texto": "Para evitar o tangenciamento, faça um teste simples ao terminar cada parágrafo: **as palavras-chave do tema aparecem (ou são retomadas) aqui?** Se o parágrafo poderia estar numa redação sobre outro tema, ele está se afastando." }
+        ]
+      },
+      {
+        "titulo": "6. Título não salva o tema",
+        "blocos": [
+          { "tipo": "p", "texto": "O edital é claro: “Em hipótese alguma o título da redação será considerado na avaliação do texto. Ainda que o título contenha elementos relacionados à abordagem temática, a nota do critério que avalia o tema só será atribuída a partir do que estiver escrito no corpo do texto” (Cap. XI, 10, “c”)." },
+          { "tipo": "atencao", "texto": "Copiar a frase temática como título não demonstra que você atendeu ao tema. O que conta é o desenvolvimento no corpo do texto. Copiar a frase temática fora do corpo do texto é considerado título." }
+        ]
+      },
+      {
+        "titulo": "7. Método em cinco passos",
+        "blocos": [
+          { "tipo": "passos", "itens": ["**Leia a frase temática duas vezes**, devagar.", "**Sublinhe as palavras-chave** e circule os delimitadores (lugar, tempo, grupo, enfoque).", "**Reescreva o tema com suas palavras** numa linha do rascunho (ex.: “o que dificulta diminuir o desperdício de comida no Brasil?”).", "**Leia a coletânea** anotando, ao lado de cada texto, uma ideia que ajuda a discutir o tema.", "**Confira o recorte**: tudo o que você planejou escrever trata do tema, e não só do assunto?"] }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Recorte por grupo", "texto": "Tema: “Os impactos das redes sociais na saúde mental de adolescentes”. Um texto sobre os impactos das redes sociais na política tangencia o tema: muda o enfoque (política) e o grupo (adolescentes)." },
+      { "tipo": "exemplo", "titulo": "Recorte por lugar", "texto": "Tema: “Caminhos para ampliar o acesso à leitura no Brasil”. Um texto que só descreve programas de leitura de outro país, sem voltar ao Brasil, afasta-se do recorte." },
+      { "tipo": "exemplo", "titulo": "Recorte por enfoque", "texto": "Tema: “A importância do voluntariado na sociedade brasileira”. Um texto que só critica a falta de voluntários, sem discutir por que o voluntariado é importante, atende parcialmente ao enfoque." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Identificando as palavras-chave",
+        "pergunta": "Quais são as palavras-chave de “Os impactos do uso excessivo de celulares na convivência familiar”?",
+        "passos": ["Enfoque: “impactos” → consequências.", "Núcleo: “uso excessivo de celulares” → não é qualquer uso, é o excessivo.", "Recorte: “convivência familiar” → não é escola, trabalho ou saúde em geral.", "Reescrita: “quais as consequências de usar demais o celular para a convivência em família?”."],
+        "resposta": "Impactos; uso excessivo de celulares; convivência familiar."
+      },
+      {
+        "titulo": "Exemplo 2 — Atende, tangencia ou foge?",
+        "pergunta": "Para o tema da Proposta 1, um candidato planeja falar sobre “a importância de uma alimentação equilibrada para a saúde”. Atende ao tema?",
+        "passos": ["Assunto em comum: alimentação.", "Palavras-chave do tema: desafios, reduzir, desperdício, Brasil.", "O plano não trata de desperdício nem de desafios para reduzi-lo.", "Trata de outro recorte do mesmo assunto."],
+        "resposta": "Não atende. Afasta-se do tema (trata do assunto, não do recorte proposto); dependendo de como for desenvolvido, pode configurar fuga."
+      },
+      {
+        "titulo": "Exemplo 3 — Lendo a coletânea",
+        "pergunta": "Que desafio para reduzir o desperdício pode ser extraído do Texto II da Proposta 1?",
+        "passos": ["Leia o depoimento: sobras boas são descartadas; doar “dá trabalho e ninguém passa para buscar”.", "Transforme em ideia própria: falta uma estrutura que conecte quem tem sobras a quem precisa.", "Reescreva com suas palavras (sem copiar)."],
+        "resposta": "A falta de estrutura logística para recolher e redistribuir alimentos que sobram."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "As regras desta seção vêm do Edital 02/2026 (Cap. XI). Os temas reais das provas são inéditos; as propostas desta apostila são apenas treino." },
+      { "tipo": "lista", "itens": [
+        "A proposta traz uma frase temática e uma coletânea de textos motivadores, que servem de ponto de partida para a reflexão (Cap. XI, 10, “h”).",
+        "O critério “a) Tema” avalia se o texto atende ao tema proposto; a fuga completa ao tema leva à nota zero total.",
+        "O título não é avaliado; o tema é avaliado no corpo do texto.",
+        "O texto precisa de autonomia: não se refira à proposta (“como pede o tema”, “como diz o texto I”)."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Escrever sobre o assunto amplo, e não sobre o recorte.", "correcao": "Sublinhe as palavras-chave e confira se cada parágrafo as retoma." },
+      { "erro": "Ignorar o enfoque (escrever sobre benefícios quando o tema pede desafios).", "correcao": "Identifique o enfoque da frase (desafios, impactos, caminhos, importância) e respeite-o." },
+      { "erro": "Ignorar o delimitador de lugar ou de grupo.", "correcao": "Se o tema diz “no Brasil” ou “entre os idosos”, a discussão precisa se manter nesse recorte." },
+      { "erro": "Confiar que o título demonstra o tema.", "correcao": "O título não é avaliado; o tema precisa estar no corpo do texto." },
+      { "erro": "Copiar trechos da coletânea para “garantir” o tema.", "correcao": "Use as ideias da coletânea com suas palavras." },
+      { "erro": "Começar a escrever sem planejar.", "correcao": "Use o método de cinco passos no rascunho." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Elemento", "Pergunta para fazer", "Exemplo (Proposta 1)"],
+      "linhas": [
+        ["Assunto", "De que área geral se fala?", "Alimentação"],
+        ["Núcleo do tema", "Qual é o objeto exato?", "Desperdício de alimentos"],
+        ["Enfoque", "O que devo discutir sobre ele?", "Desafios para reduzir"],
+        ["Delimitador", "Onde? Quando? Para quem?", "No Brasil"],
+        ["Coletânea", "Que ideia cada texto oferece?", "Etapas do desperdício; logística da doação; informação e regras"],
+        ["Título", "Ajuda na nota?", "Não é avaliado"],
+        ["Fuga completa", "Consequência?", "Nota zero total"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Compreender o tema",
+      "filhos": [
+        { "rotulo": "Assunto × tema", "filhos": [{ "rotulo": "Assunto: amplo" }, { "rotulo": "Tema: recortado" }] },
+        { "rotulo": "Frase temática", "filhos": [{ "rotulo": "Núcleo" }, { "rotulo": "Enfoque" }, { "rotulo": "Delimitadores" }] },
+        { "rotulo": "Enfoques", "filhos": [{ "rotulo": "Desafios" }, { "rotulo": "Impactos" }, { "rotulo": "Caminhos" }, { "rotulo": "Importância" }] },
+        { "rotulo": "Coletânea", "filhos": [{ "rotulo": "Ponto de partida" }, { "rotulo": "Nunca copiar" }] },
+        { "rotulo": "Riscos", "filhos": [{ "rotulo": "Tangenciar: perde pontos" }, { "rotulo": "Fugir: nota zero" }, { "rotulo": "Título não conta" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-RED-C02-01", "tipo": "associacao", "enunciado": "Classifique cada item como assunto ou tema.", "opcoes": ["Assunto", "Tema"], "itens": [
+        { "texto": "Meio ambiente", "resposta": "Assunto" },
+        { "texto": "Os desafios para ampliar a reciclagem nas cidades brasileiras", "resposta": "Tema" },
+        { "texto": "Tecnologia", "resposta": "Assunto" },
+        { "texto": "Os impactos do uso excessivo de celulares na convivência familiar", "resposta": "Tema" }
+      ], "explicacao": "Assunto é a área ampla; tema é o recorte definido pela frase temática." },
+      { "id": "EX-RED-C02-02", "tipo": "multipla", "enunciado": "No tema “Caminhos para garantir a inclusão digital dos idosos brasileiros”, qual é o enfoque?", "alternativas": ["Idosos", "Brasileiros", "Caminhos (formas de garantir a inclusão)", "Tecnologia em geral", "Saúde dos idosos"], "correta": 2, "explicacao": "“Caminhos para…” indica que o texto deve discutir formas de alcançar a inclusão digital." },
+      { "id": "EX-RED-C02-03", "tipo": "certo-errado", "enunciado": "Se o título da redação repetir a frase temática, o critério tema estará garantido.", "correta": false, "explicacao": "Errado. O título não é avaliado; a nota de tema considera apenas o corpo do texto (Cap. XI, 10, “c”)." },
+      { "id": "EX-RED-C02-04", "tipo": "certo-errado", "enunciado": "Segundo o edital, a fuga completa ao tema leva à nota zero total.", "correta": true, "explicacao": "Certo. Cap. XI, 7.1, “a”." },
+      { "id": "EX-RED-C02-05", "tipo": "associacao", "enunciado": "Para o tema da Proposta 1 (“Os desafios para reduzir o desperdício de alimentos no Brasil”), classifique cada plano de redação.", "opcoes": ["Atende ao tema", "Tangencia o tema", "Foge ao tema"], "itens": [
+        { "texto": "Discutir a falta de estrutura para doar sobras e a confusão dos consumidores com datas de validade.", "resposta": "Atende ao tema" },
+        { "texto": "Discutir a fome no Brasil, citando o desperdício apenas em uma frase.", "resposta": "Tangencia o tema" },
+        { "texto": "Discutir a importância da leitura na infância.", "resposta": "Foge ao tema" }
+      ], "explicacao": "Atender = tratar do núcleo e do enfoque; tangenciar = tratar só do assunto próximo; fugir = tratar de outro assunto." },
+      { "id": "EX-RED-C02-06", "tipo": "lacuna", "enunciado": "No tema “Os impactos das redes sociais na saúde mental de adolescentes”, a palavra [1] indica o enfoque e a expressão [2] delimita o grupo.", "lacunas": [
+        { "opcoes": ["impactos", "redes sociais", "saúde"], "resposta": "impactos" },
+        { "opcoes": ["de adolescentes", "na saúde mental", "redes sociais"], "resposta": "de adolescentes" }
+      ], "explicacao": "“Impactos” = consequências (enfoque); “de adolescentes” = grupo." },
+      { "id": "EX-RED-C02-07", "tipo": "multipla", "enunciado": "Qual é a forma correta de usar a coletânea?", "alternativas": ["Copiar o texto mais completo", "Citar “como diz o texto I”", "Extrair ideias e reescrevê-las com suas palavras, acrescentando argumentos próprios", "Ignorá-la totalmente", "Resumir os três textos em sequência"], "correta": 2, "explicacao": "A coletânea é ponto de partida para a reflexão; cópia e referência direta à prova são prejudiciais." },
+      { "id": "EX-RED-C02-08", "tipo": "resposta-curta", "enunciado": "Leia a frase temática: “A persistência do trabalho infantil no Brasil”. Identifique o núcleo, o enfoque e o delimitador, e reescreva o tema em forma de pergunta.", "modelo": "Núcleo: trabalho infantil. Enfoque: persistência (por que o problema continua existindo). Delimitador: no Brasil. Pergunta: por que o trabalho infantil continua existindo no Brasil?", "criterios": ["Identifiquei o núcleo (trabalho infantil).", "Entendi que “persistência” pede causas da continuidade do problema.", "Mantive o delimitador “no Brasil”.", "A pergunta respeita núcleo, enfoque e delimitador."] }
+    ],
+    "questoesEstiloVunesp": ["Q-RED-0017", "Q-RED-0018", "Q-RED-0019", "Q-RED-0020", "Q-RED-0021", "Q-RED-0022", "Q-RED-0023", "Q-RED-0024", "Q-RED-0025", "Q-RED-0026"],
+    "resumo": [
+      "**Assunto** é a área ampla; **tema** é o recorte dado pela frase temática.",
+      "Identifique na frase: **núcleo**, **enfoque** (desafios, impactos, caminhos, importância, persistência) e **delimitadores** (lugar, tempo, grupo).",
+      "A **coletânea** ajuda a entender o tema, mas nunca deve ser copiada.",
+      "**Fuga completa** ao tema = nota zero total (edital). **Tangenciar** (tratar só do assunto ou de parte do tema) prejudica o critério tema.",
+      "O **título não é avaliado**: o tema precisa estar no corpo do texto.",
+      "Método: ler duas vezes, sublinhar, reescrever o tema com suas palavras, ler a coletânea com anotações, conferir o recorte."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Qual a diferença entre assunto e tema?", "resposta": "Assunto é amplo; tema é o recorte específico da frase temática." },
+      { "pergunta": "O que pede o enfoque “desafios para…”?", "resposta": "Discutir obstáculos e dificuldades." },
+      { "pergunta": "O que pede o enfoque “impactos de…”?", "resposta": "Discutir consequências." },
+      { "pergunta": "Qual a consequência da fuga completa ao tema?", "resposta": "Nota zero total." },
+      { "pergunta": "O título conta para o critério tema?", "resposta": "Não. Só o corpo do texto." },
+      { "pergunta": "Posso copiar frases da coletânea?", "resposta": "Não: cópia reduz drasticamente a nota ou zera a redação." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Desmontando frases temáticas",
+      "instrucoes": [
+        "Escreva cinco frases temáticas inventadas por você, sobre assuntos diferentes, usando os enfoques: desafios, impactos, caminhos, importância e persistência.",
+        "Para cada uma, sublinhe o núcleo, circule o enfoque e marque o delimitador.",
+        "Reescreva cada tema em forma de pergunta.",
+        "Para a Proposta 1, anote ao lado de cada texto da coletânea uma ideia que você usaria, escrita com suas palavras. Guarde: vamos usá-la nos Capítulos 3 e 4."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue, diante de qualquer frase temática, apontar núcleo, enfoque e delimitadores em menos de dois minutos.",
+      "checklist": [
+        "Diferencio assunto de tema.",
+        "Identifico núcleo, enfoque e delimitadores.",
+        "Sei o que cada enfoque pede (desafios, impactos, caminhos, importância, persistência).",
+        "Uso a coletânea sem copiar.",
+        "Diferencio atender, tangenciar e fugir ao tema.",
+        "Sei que o título não é avaliado."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "questoes": ["Q-RED-0027", "Q-RED-0028", "Q-RED-0029", "Q-RED-0030", "Q-RED-0031", "Q-RED-0032"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

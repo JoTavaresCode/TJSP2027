@@ -1,0 +1,325 @@
+{
+  "disciplina": "constitucional",
+  "questoes": [
+    {
+      "id": "Q-CON-0001", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Caput do art. 5º", "dificuldade": 1,
+      "enunciado": "De acordo com o caput do art. 5º da Constituição Federal, garante-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito",
+      "alternativas": {
+        "A": "à vida, à liberdade, à igualdade, à segurança e à propriedade.",
+        "B": "à vida, à saúde, à educação, à segurança e à propriedade.",
+        "C": "à vida, à liberdade, à dignidade, ao trabalho e à moradia.",
+        "D": "à liberdade, à igualdade, à saúde, ao lazer e à propriedade.",
+        "E": "à vida, à liberdade, à igualdade, à cidadania e ao trabalho."
+      },
+      "correta": "A",
+      "justificativa": "Literalidade do caput: “a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade”.",
+      "porQueErradas": {
+        "B": "Saúde e educação são direitos sociais (art. 6º), não fazem parte da lista do caput do art. 5º.",
+        "C": "Dignidade, trabalho e moradia não constam da lista do caput.",
+        "D": "Saúde e lazer são direitos sociais; faltam vida e segurança.",
+        "E": "Cidadania e trabalho não constam da lista; falta segurança e propriedade."
+      }
+    },
+    {
+      "id": "Q-CON-0002", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Inviolabilidade da casa", "dificuldade": 2,
+      "enunciado": "Nos termos da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo",
+      "alternativas": {
+        "A": "em caso de flagrante delito ou desastre, ou para prestar socorro, ou, a qualquer hora, por determinação judicial.",
+        "B": "em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.",
+        "C": "em caso de flagrante delito, somente durante o dia, ou por determinação da autoridade policial.",
+        "D": "por determinação judicial ou administrativa, durante o dia, ou em caso de desastre.",
+        "E": "em caso de flagrante delito ou para prestar socorro, durante a noite, mediante autorização do Ministério Público."
+      },
+      "correta": "B",
+      "justificativa": "Art. 5º, XI: flagrante delito, desastre e prestação de socorro autorizam a entrada a qualquer hora; a determinação judicial, somente durante o dia.",
+      "porQueErradas": {
+        "A": "Troca “durante o dia” por “a qualquer hora” na hipótese de determinação judicial.",
+        "C": "O flagrante autoriza a entrada a qualquer hora; não há previsão de entrada por determinação da autoridade policial.",
+        "D": "Não há previsão de determinação administrativa.",
+        "E": "Não existe a exigência de autorização do Ministério Público; e o texto não restringe essas hipóteses à noite."
+      }
+    },
+    {
+      "id": "Q-CON-0003", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Direito de reunião", "dificuldade": 2,
+      "enunciado": "Um grupo de moradores pretende realizar uma reunião pacífica, sem armas, em uma praça pública. De acordo com a Constituição Federal, essa reunião",
+      "alternativas": {
+        "A": "depende de autorização prévia da autoridade competente.",
+        "B": "depende de autorização judicial, se envolver mais de cem pessoas.",
+        "C": "independe de autorização, sendo apenas exigido prévio aviso à autoridade competente, e não pode frustrar outra reunião anteriormente convocada para o mesmo local.",
+        "D": "independe de autorização e de qualquer aviso, por se tratar de local aberto ao público.",
+        "E": "só pode ocorrer se não houver outra reunião convocada posteriormente para o mesmo local."
+      },
+      "correta": "C",
+      "justificativa": "Art. 5º, XVI: reunião pacífica, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustre outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente.",
+      "porQueErradas": {
+        "A": "A reunião independe de autorização; exige-se apenas aviso.",
+        "B": "Não há exigência de autorização judicial nem limite de participantes no texto.",
+        "D": "O prévio aviso à autoridade competente é exigido.",
+        "E": "O limite é não frustrar reunião anteriormente convocada, e não posteriormente."
+      }
+    },
+    {
+      "id": "Q-CON-0004", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Associações", "dificuldade": 3,
+      "enunciado": "Em relação às associações, a Constituição Federal estabelece que",
+      "alternativas": {
+        "A": "sua criação depende de autorização do Poder Público, que poderá interferir em seu funcionamento.",
+        "B": "podem ser compulsoriamente dissolvidas por decisão administrativa fundamentada.",
+        "C": "a suspensão de suas atividades exige decisão judicial transitada em julgado.",
+        "D": "só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado.",
+        "E": "é plena a liberdade de associação para quaisquer fins, inclusive os de caráter paramilitar."
+      },
+      "correta": "D",
+      "justificativa": "Art. 5º, XIX, literal. O trânsito em julgado é exigido apenas para a dissolução compulsória (“no primeiro caso”).",
+      "porQueErradas": {
+        "A": "A criação de associações independe de autorização, sendo vedada a interferência estatal em seu funcionamento (XVIII).",
+        "B": "A dissolução compulsória exige decisão judicial, e não administrativa.",
+        "C": "O trânsito em julgado é exigido só para a dissolução; para suspender, basta decisão judicial.",
+        "E": "A liberdade de associação é para fins lícitos, vedada a de caráter paramilitar (XVII)."
+      }
+    },
+    {
+      "id": "Q-CON-0005", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Desapropriação e requisição", "dificuldade": 2,
+      "enunciado": "No caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário, segundo a Constituição Federal,",
+      "alternativas": {
+        "A": "indenização justa e prévia, em dinheiro.",
+        "B": "indenização em títulos da dívida pública, resgatáveis em vinte anos.",
+        "C": "indenização ulterior, se houver dano.",
+        "D": "indenização prévia, independentemente da ocorrência de dano.",
+        "E": "a devolução imediata do bem, sem direito a indenização."
+      },
+      "correta": "C",
+      "justificativa": "Art. 5º, XXV: “assegurada ao proprietário indenização ulterior, se houver dano”.",
+      "porQueErradas": {
+        "A": "Indenização justa, prévia e em dinheiro é a regra da desapropriação (XXIV), não da requisição.",
+        "B": "Não há essa previsão no inciso XXV.",
+        "D": "A indenização é posterior e só existe se houver dano.",
+        "E": "Há direito a indenização ulterior se houver dano."
+      }
+    },
+    {
+      "id": "Q-CON-0006", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Sigilo das comunicações", "dificuldade": 3,
+      "enunciado": "Conforme a Constituição Federal, é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso,",
+      "alternativas": {
+        "A": "por requisição da autoridade policial, para fins de investigação criminal.",
+        "B": "por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para fins de investigação criminal ou instrução processual penal.",
+        "C": "por ordem judicial, para instruir qualquer processo judicial, civil ou penal.",
+        "D": "por determinação do Ministério Público, em qualquer investigação.",
+        "E": "por ordem judicial ou administrativa, quando houver interesse público."
+      },
+      "correta": "B",
+      "justificativa": "Art. 5º, XII, literal: a exceção para as comunicações telefônicas exige ordem judicial, nas hipóteses e na forma da lei, para investigação criminal ou instrução processual penal.",
+      "porQueErradas": {
+        "A": "Exige-se ordem judicial; a autoridade policial não pode determinar a quebra.",
+        "C": "A finalidade é penal (investigação criminal ou instrução processual penal), não qualquer processo.",
+        "D": "O Ministério Público não pode determinar a quebra; exige-se ordem judicial.",
+        "E": "Não há previsão de ordem administrativa nem de “interesse público” genérico."
+      }
+    },
+    {
+      "id": "Q-CON-0007", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Manifestação do pensamento e direito de resposta", "dificuldade": 1,
+      "enunciado": "Assinale a alternativa que está de acordo com o art. 5º da Constituição Federal.",
+      "alternativas": {
+        "A": "É livre a manifestação do pensamento, sendo permitido o anonimato.",
+        "B": "É assegurado o direito de resposta, que substitui a indenização por dano moral.",
+        "C": "A expressão da atividade intelectual, artística, científica e de comunicação depende de licença prévia.",
+        "D": "É assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem.",
+        "E": "A liberdade de consciência e de crença pode ser restringida por lei ordinária."
+      },
+      "correta": "D",
+      "justificativa": "Art. 5º, V, literal: direito de resposta proporcional ao agravo, além da indenização por dano material, moral ou à imagem.",
+      "porQueErradas": {
+        "A": "O anonimato é vedado (IV).",
+        "B": "A indenização é assegurada além do direito de resposta; um não substitui o outro.",
+        "C": "A expressão é livre, independentemente de censura ou licença (IX).",
+        "E": "A liberdade de consciência e de crença é inviolável (VI)."
+      }
+    },
+    {
+      "id": "Q-CON-0008", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Escusa de consciência", "dificuldade": 2,
+      "enunciado": "Segundo a Constituição Federal, ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, salvo se",
+      "alternativas": {
+        "A": "a crença não for reconhecida oficialmente pelo Estado.",
+        "B": "a convicção política for contrária ao governo.",
+        "C": "a pessoa manifestar a crença em local público.",
+        "D": "a pessoa invocar a crença para deixar de cumprir qualquer obrigação, ainda que cumpra a prestação alternativa.",
+        "E": "as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei."
+      },
+      "correta": "E",
+      "justificativa": "Art. 5º, VIII, literal. Só há perda de direitos se a pessoa recusar a obrigação legal geral e também a prestação alternativa fixada em lei.",
+      "porQueErradas": {
+        "A": "Não há exigência de reconhecimento oficial de crença; a liberdade de crença é inviolável.",
+        "B": "Ninguém é privado de direitos por convicção política.",
+        "C": "É assegurado o livre exercício dos cultos religiosos.",
+        "D": "Quem cumpre a prestação alternativa não perde direitos."
+      }
+    },
+    {
+      "id": "Q-CON-0009", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Direito de petição e certidões", "dificuldade": 1,
+      "enunciado": "Uma pessoa precisa de uma certidão de uma repartição pública para a defesa de um direito. De acordo com a Constituição Federal, a obtenção dessa certidão",
+      "alternativas": {
+        "A": "é assegurada independentemente do pagamento de taxas.",
+        "B": "depende do pagamento da taxa fixada pelo órgão.",
+        "C": "só é garantida a quem comprovar baixa renda.",
+        "D": "depende de autorização judicial.",
+        "E": "é assegurada apenas aos brasileiros natos."
+      },
+      "correta": "A",
+      "justificativa": "Art. 5º, XXXIV, “b”: são a todos assegurados, independentemente do pagamento de taxas, a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal.",
+      "porQueErradas": {
+        "B": "O texto afasta expressamente o pagamento de taxas.",
+        "C": "O direito é assegurado “a todos”, sem exigência de comprovar renda.",
+        "D": "Não há exigência de autorização judicial.",
+        "E": "O direito é assegurado “a todos”."
+      }
+    },
+    {
+      "id": "Q-CON-0010", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"],
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Legalidade, igualdade e tortura", "dificuldade": 1,
+      "enunciado": "Considere as afirmações sobre o art. 5º da Constituição Federal:\nI. Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei.\nII. Homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição.\nIII. Ninguém será submetido a tortura, salvo em caso de crime hediondo.\nEstá correto o que se afirma em",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "II, apenas.",
+        "C": "I e II, apenas.",
+        "D": "II e III, apenas.",
+        "E": "I, II e III."
+      },
+      "correta": "C",
+      "justificativa": "I e II reproduzem os incisos II e I do art. 5º. A afirmação III está errada: a proibição da tortura (inciso III) não tem exceção.",
+      "porQueErradas": {
+        "A": "A afirmação II também está correta (inciso I).",
+        "B": "A afirmação I também está correta (inciso II).",
+        "D": "A afirmação III está errada: não há exceção à proibição da tortura.",
+        "E": "A afirmação III está errada."
+      }
+    },
+    {
+      "id": "Q-CON-0011", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"], "avaliacaoFinal": true,
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Desapropriação", "dificuldade": 2,
+      "enunciado": "De acordo com a Constituição Federal, a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante",
+      "alternativas": {
+        "A": "indenização ulterior, se houver dano.",
+        "B": "justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição.",
+        "C": "indenização a ser paga em até cinco anos após a perda do bem.",
+        "D": "simples comunicação ao proprietário, sem indenização.",
+        "E": "indenização fixada livremente pela autoridade, em qualquer forma de pagamento."
+      },
+      "correta": "B",
+      "justificativa": "Art. 5º, XXIV, literal: “mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição”.",
+      "porQueErradas": {
+        "A": "Indenização ulterior, se houver dano, é a regra da requisição em iminente perigo público (XXV).",
+        "C": "A indenização é prévia, não posterior.",
+        "D": "A desapropriação exige indenização.",
+        "E": "A indenização deve ser justa e em dinheiro (salvo os casos previstos na Constituição)."
+      }
+    },
+    {
+      "id": "Q-CON-0012", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"], "avaliacaoFinal": true,
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Inviolabilidade da casa", "dificuldade": 2,
+      "enunciado": "Às 23 horas, um oficial de justiça, munido de mandado judicial, pretende entrar em uma residência, sem o consentimento do morador, para cumprir uma diligência. Não há flagrante delito, desastre ou necessidade de socorro. À luz do art. 5º, XI, da Constituição Federal, a entrada",
+      "alternativas": {
+        "A": "é permitida, pois existe determinação judicial.",
+        "B": "é permitida, desde que acompanhada por policiais.",
+        "C": "é permitida, se o morador não for encontrado em horário comercial.",
+        "D": "não é permitida nesse horário, pois a determinação judicial só autoriza a entrada durante o dia.",
+        "E": "não é permitida em nenhuma hipótese, ainda que durante o dia."
+      },
+      "correta": "D",
+      "justificativa": "Pelo inciso XI, sem consentimento do morador, a determinação judicial só autoriza a entrada durante o dia. Como não há flagrante, desastre ou socorro, a entrada às 23h não está autorizada pelo texto.",
+      "porQueErradas": {
+        "A": "A ordem judicial, isoladamente, só autoriza a entrada durante o dia.",
+        "B": "A presença de policiais não altera a regra do horário.",
+        "C": "O texto não traz essa condição.",
+        "E": "Durante o dia, com determinação judicial, a entrada é permitida."
+      }
+    },
+    {
+      "id": "Q-CON-0013", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"], "avaliacaoFinal": true,
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Direito à informação", "dificuldade": 2,
+      "enunciado": "Segundo a Constituição Federal, todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade,",
+      "alternativas": {
+        "A": "sem qualquer exceção.",
+        "B": "ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
+        "C": "ressalvadas as informações que causem constrangimento aos servidores públicos.",
+        "D": "desde que o interessado pague a taxa correspondente.",
+        "E": "apenas quando o pedido for feito por advogado."
+      },
+      "correta": "B",
+      "justificativa": "Art. 5º, XXXIII, literal: ressalvadas as informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
+      "porQueErradas": {
+        "A": "Há exceção expressa: as informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado.",
+        "C": "Essa exceção não existe no texto.",
+        "D": "O inciso XXXIII não condiciona o direito ao pagamento de taxa.",
+        "E": "O direito é de “todos”; não exige advogado."
+      }
+    },
+    {
+      "id": "Q-CON-0014", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"], "avaliacaoFinal": true,
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Associações", "dificuldade": 2,
+      "enunciado": "Sobre a liberdade de associação, assinale a alternativa correta, de acordo com a Constituição Federal.",
+      "alternativas": {
+        "A": "Ninguém poderá ser compelido a associar-se ou a permanecer associado.",
+        "B": "As entidades associativas podem representar seus filiados judicialmente, independentemente de autorização.",
+        "C": "A criação de cooperativas depende de autorização do Poder Executivo.",
+        "D": "É admitida a associação de caráter paramilitar, se registrada em cartório.",
+        "E": "O Estado pode interferir no funcionamento das associações, quando houver interesse público."
+      },
+      "correta": "A",
+      "justificativa": "Art. 5º, XX, literal.",
+      "porQueErradas": {
+        "B": "A representação exige que as entidades estejam expressamente autorizadas (XXI).",
+        "C": "A criação de associações e, na forma da lei, de cooperativas independe de autorização (XVIII).",
+        "D": "É vedada a associação de caráter paramilitar (XVII).",
+        "E": "É vedada a interferência estatal no funcionamento das associações (XVIII)."
+      }
+    },
+    {
+      "id": "Q-CON-0015", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"], "avaliacaoFinal": true,
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Propriedade e herança", "dificuldade": 2,
+      "enunciado": "De acordo com o art. 5º da Constituição Federal,",
+      "alternativas": {
+        "A": "o direito de propriedade é absoluto e não está sujeito a nenhuma limitação.",
+        "B": "a pequena propriedade rural, assim definida em lei, pode ser penhorada para pagamento de quaisquer débitos.",
+        "C": "o direito exclusivo de utilização das obras pertence aos autores e é transmissível aos herdeiros por prazo indeterminado.",
+        "D": "o direito de herança depende de autorização judicial prévia para ser reconhecido.",
+        "E": "a propriedade atenderá a sua função social."
+      },
+      "correta": "E",
+      "justificativa": "Art. 5º, XXIII, literal: “a propriedade atenderá a sua função social”.",
+      "porQueErradas": {
+        "A": "A propriedade deve atender à função social e pode ser desapropriada ou requisitada nos termos da Constituição.",
+        "B": "A pequena propriedade rural trabalhada pela família não será penhorada para pagamento de débitos decorrentes de sua atividade produtiva (XXVI).",
+        "C": "É transmissível aos herdeiros pelo tempo que a lei fixar (XXVII), e não por prazo indeterminado.",
+        "D": "O inciso XXX simplesmente garante o direito de herança, sem essa condição."
+      }
+    },
+    {
+      "id": "Q-CON-0016", "categoria": "autoral", "capitulo": "CON-C01", "topicosEdital": ["CON-T01"], "avaliacaoFinal": true,
+      "assunto": "Direitos e deveres individuais e coletivos", "subassunto": "Estrutura da norma", "dificuldade": 1,
+      "enunciado": "Na citação “art. 5º, XXXIV, ‘b’, da Constituição Federal”, os elementos “XXXIV” e “b” correspondem, respectivamente, a",
+      "alternativas": {
+        "A": "parágrafo e inciso.",
+        "B": "inciso e parágrafo.",
+        "C": "inciso e alínea.",
+        "D": "caput e alínea.",
+        "E": "alínea e inciso."
+      },
+      "correta": "C",
+      "justificativa": "Algarismos romanos indicam incisos (XXXIV = inciso 34); letras indicam alíneas (“b”).",
+      "porQueErradas": {
+        "A": "Parágrafos são indicados pelo símbolo §, não por algarismos romanos.",
+        "B": "Letras indicam alíneas, não parágrafos.",
+        "D": "O caput é o texto principal do artigo e não é numerado.",
+        "E": "A ordem está invertida: romano = inciso; letra = alínea."
+      }
+    }
+  ]
+}

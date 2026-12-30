@@ -1,0 +1,212 @@
+{
+  "id": "RED-C04",
+  "disciplina": "redacao",
+  "numero": 4,
+  "titulo": "Como construir uma tese",
+  "topicosEdital": ["RED-T03"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Exemplos, exercícios e questões criados para fins didáticos. As teses de exemplo servem para analisar a construção e não devem ser memorizadas.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Cap. XI, item 7.1, “b”: é imprescindível o posicionamento do autor, a partir da defesa (clara) de um ponto de vista; são aspectos negativos a falta de posicionamento, a contradição entre as ideias e conclusões não decorrentes do que foi exposto.",
+    "Usa as Propostas de treino 1 e 2, apresentadas nos Capítulos 2 e 3 de Redação."
+  ],
+  "textos": [],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai escrever uma tese clara, específica e defensável, que responda à pergunta-problema do tema e anuncie os argumentos do texto, evitando os defeitos mais comuns: tese genérica, mera constatação, tese em forma de pergunta, generalizações e contradição com o desenvolvimento.",
+    "oQueVaiAprender": [
+      "O que é **tese** e por que ela é obrigatória no texto dissertativo-argumentativo.",
+      "A relação entre **pergunta-problema** e **tese**.",
+      "As cinco qualidades de uma boa tese: **clara, específica, defensável, ligada ao tema e impessoal**.",
+      "Como **anunciar os argumentos** na própria tese.",
+      "Onde colocar a tese e como retomá-la na conclusão.",
+      "Os defeitos mais comuns e como corrigi-los."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "Você já sabe compreender o tema (Capítulo 2) e transformar o tema numa pergunta-problema (Capítulo 3). A **tese** é a sua **resposta** a essa pergunta: o ponto de vista que você vai defender do começo ao fim do texto." },
+      { "tipo": "p", "texto": "Uma tese é como o destino de uma viagem. Se você sabe aonde quer chegar, cada parágrafo é um trecho do caminho. Sem destino, o texto anda em círculos, repete ideias e chega a conclusões que não se ligam ao que foi dito." },
+      { "tipo": "atencao", "titulo": "O que diz o edital", "texto": "“Sabe-se que é comum, em textos dissertativos, a exposição de fatos e opiniões, mas é imprescindível que haja um posicionamento por parte do(a) autor(a) da redação, a partir da defesa (clara) de um ponto de vista” (Cap. XI, 7.1, “b”). E a falta de posicionamento é listada entre os aspectos negativos do critério de estrutura." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Tese", "texto": "O ponto de vista defendido no texto: a resposta à pergunta-problema do tema." },
+      { "tipo": "definicao", "termo": "Tese clara", "texto": "Pode ser entendida numa única leitura, sem ambiguidade." },
+      { "tipo": "definicao", "termo": "Tese específica", "texto": "Trata do recorte do tema, e não do assunto em geral." },
+      { "tipo": "definicao", "termo": "Tese defensável", "texto": "Pode ser sustentada com argumentos; não é uma obviedade nem uma afirmação absoluta impossível de provar." },
+      { "tipo": "definicao", "termo": "Tese com argumentos anunciados", "texto": "Tese que já indica, de forma breve, as razões que serão desenvolvidas (ex.: “… em razão de A e de B”)." },
+      { "tipo": "definicao", "termo": "Constatação", "texto": "Afirmação de um fato (“o desperdício existe”). Pode contextualizar, mas não é tese." },
+      { "tipo": "definicao", "termo": "Coerência tese–desenvolvimento", "texto": "Os parágrafos de desenvolvimento precisam provar exatamente o que a tese afirma; a conclusão precisa decorrer deles." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Da pergunta-problema à tese",
+        "blocos": [
+          { "tipo": "fluxo", "etapas": ["**Tema** (frase temática)", "**Pergunta-problema** (Capítulo 3)", "**Tese**: resposta + razões", "**Desenvolvimento**: um parágrafo para cada razão", "**Conclusão**: retoma a tese"] },
+          { "tipo": "tabela", "cabecalho": ["Etapa", "Proposta 1", "Proposta 2"], "linhas": [["Tema", "Os desafios para reduzir o desperdício de alimentos no Brasil", "Os desafios para combater o isolamento social de idosos no Brasil"], ["Pergunta-problema", "O que dificulta reduzir o desperdício de alimentos no Brasil?", "O que dificulta combater o isolamento de idosos no Brasil?"], ["Tese", "A redução do desperdício de alimentos no Brasil esbarra, sobretudo, na falta de estrutura para redistribuir sobras e na desinformação dos consumidores.", "O combate ao isolamento de idosos no Brasil é dificultado por cidades pouco acessíveis e por uma inclusão digital que ainda exclui grande parte dessa população."]] },
+          { "tipo": "atencao", "texto": "As teses acima são exemplos para análise. Repare que cada uma responde à pergunta e já anuncia **duas razões**, que serão os dois parágrafos de desenvolvimento." }
+        ]
+      },
+      {
+        "titulo": "2. As cinco qualidades de uma boa tese",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Qualidade", "Pergunta de checagem", "Exemplo de falha"], "linhas": [["Clara", "Dá para entender numa leitura?", "“O desperdício é algo que, de certa forma, envolve várias questões.”"], ["Específica", "Trata do recorte do tema?", "“A alimentação é muito importante.” (fala do assunto, não do tema)"], ["Defensável", "Precisa de argumentos? É possível sustentá-la?", "“O desperdício é ruim.” (óbvio) / “Todos os brasileiros desperdiçam comida.” (absoluta)"], ["Ligada ao tema", "Responde à pergunta-problema?", "“A fome no mundo é causada por guerras.” (outro problema)"], ["Impessoal", "Está sem 1ª pessoa do singular e sem 2ª pessoa?", "“Eu acho que você deveria desperdiçar menos.”"]] }
+        ]
+      },
+      {
+        "titulo": "3. Anunciando os argumentos",
+        "blocos": [
+          { "tipo": "p", "texto": "Uma estratégia segura é escrever a tese já indicando os dois argumentos que serão desenvolvidos. Isso organiza o texto e ajuda o examinador a acompanhar o raciocínio." },
+          { "tipo": "tabela", "cabecalho": ["Estrutura (não é texto pronto)", "Exemplo"], "linhas": [["[Posição sobre o tema], em razão de [argumento 1] e de [argumento 2].", "O isolamento de idosos persiste no Brasil em razão de cidades pouco acessíveis e da exclusão digital."], ["[Posição], uma vez que [argumento 1], além de [argumento 2].", "A redução do desperdício ainda é difícil, uma vez que falta estrutura para redistribuir sobras, além de muitos consumidores desconhecerem as regras de validade."], ["Embora [concessão], [posição], porque [argumento].", "Embora existam iniciativas de doação, o desperdício persiste, porque elas não alcançam a maior parte dos comerciantes."]] },
+          { "tipo": "atencao", "titulo": "Estrutura, não modelo", "texto": "Essas estruturas mostram a lógica da frase. O edital anula redações com predominância de modelos prontos e penaliza trechos reproduzidos de modelos (Cap. XI, 10, “i”). Use a lógica e escreva com suas próprias palavras, adaptando ao tema." }
+        ]
+      },
+      {
+        "titulo": "4. Onde fica a tese",
+        "blocos": [
+          { "tipo": "p", "texto": "A posição mais segura é **no fim do primeiro parágrafo (introdução)**, depois de uma ou duas frases de contextualização. Assim, o leitor entende o assunto e, logo em seguida, sabe o que você defende." },
+          { "tipo": "frase", "rotulo": "Introdução (exemplo para análise)", "partes": [{ "t": "O envelhecimento da população brasileira tem aumentado o número de pessoas que vivem sozinhas na velhice. " }, { "t": "Nesse contexto, o combate ao isolamento de idosos é dificultado por cidades pouco acessíveis e por uma inclusão digital que ainda exclui grande parte desse público.", "marca": "tese" }] },
+          { "tipo": "p", "texto": "Na **conclusão**, a tese é **retomada** com outras palavras (não copiada), mostrando que o desenvolvimento a confirmou." }
+        ]
+      },
+      {
+        "titulo": "5. Defeitos comuns e como corrigir",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Defeito", "Exemplo", "Correção"], "linhas": [["Tese genérica", "“O desperdício de alimentos é um problema complexo que precisa ser discutido.”", "Diga **qual** é o problema central e **por quê**: “… esbarra na falta de estrutura para redistribuir sobras e na desinformação do consumidor.”"], ["Mera constatação", "“Muitos idosos vivem sozinhos no Brasil.”", "Transforme em posição: “O isolamento de idosos persiste porque…”"], ["Tese em forma de pergunta", "“Por que ainda desperdiçamos tanto?”", "Pergunta não é posição. Responda a ela."], ["Generalização", "“Todos os idosos brasileiros vivem isolados.”", "Use quantificadores realistas: “muitos”, “grande parte”."], ["Tese em 1ª pessoa", "“Eu defendo que…”", "“Defende-se que…” ou, melhor, afirme diretamente."], ["Tese que muda no caminho", "Introdução fala de acessibilidade; desenvolvimento fala só de saúde.", "Os parágrafos de desenvolvimento devem provar as razões anunciadas."]] },
+          { "tipo": "atencao", "texto": "O edital considera aspectos negativos a **contradição entre as ideias** e **conclusões não decorrentes do que foi previamente exposto** (Cap. XI, 7.1, “b”). Por isso a tese precisa “conversar” com cada parágrafo." }
+        ]
+      },
+      {
+        "titulo": "6. Checklist da tese",
+        "blocos": [
+          { "tipo": "passos", "itens": ["Responde à pergunta-problema do tema?", "Contém as palavras-chave (núcleo, enfoque, delimitador)?", "É uma afirmação (não uma pergunta)?", "Precisa de argumentos para ser aceita (não é óbvia)?", "Evita “todos”, “sempre”, “nunca” sem necessidade?", "Está sem 1ª pessoa do singular e sem 2ª pessoa?", "Anuncia, de preferência, as duas razões que serão desenvolvidas?"] }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Tema: “Os impactos do uso excessivo de celulares na convivência familiar”", "texto": "Tese possível: “O uso excessivo de celulares tem enfraquecido a convivência familiar, ao reduzir o diálogo cotidiano e ao criar disputas pela atenção entre pais e filhos.”" },
+      { "tipo": "exemplo", "titulo": "Tema: “Caminhos para ampliar o acesso à leitura no Brasil”", "texto": "Tese possível: “Ampliar o acesso à leitura no Brasil depende de bibliotecas públicas mais presentes nos bairros e do estímulo à leitura desde a infância, dentro e fora da escola.”" },
+      { "tipo": "exemplo", "titulo": "Tema: “A persistência do trabalho infantil no Brasil”", "texto": "Tese possível: “O trabalho infantil persiste no Brasil porque a pobreza empurra crianças para a renda familiar e porque a fiscalização não alcança o trabalho informal e doméstico.”" }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Corrigindo uma tese genérica",
+        "pergunta": "Melhore a tese: “O isolamento de idosos é um problema sério que merece atenção.”",
+        "passos": ["Diagnóstico: é verdadeira, mas genérica e óbvia; não responde à pergunta-problema (o que dificulta combatê-lo?).", "Volte à investigação do Capítulo 3: desafios = acessibilidade e exclusão digital.", "Monte: posição + duas razões.", "Revise: clara, específica, defensável, impessoal."],
+        "resposta": "“O combate ao isolamento de idosos no Brasil esbarra em cidades pouco acessíveis e na exclusão digital de grande parte desse público.”"
+      },
+      {
+        "titulo": "Exemplo 2 — Tese × constatação",
+        "pergunta": "Qual destas é tese: (a) “O Brasil desperdiça alimentos.” (b) “O desperdício de alimentos persiste no Brasil principalmente pela falta de estrutura para redistribuir sobras.”",
+        "passos": ["(a) Constata um fato; não há posição a defender nem razões.", "(b) Afirma uma posição (o desperdício persiste por um motivo principal) que precisa de argumentos para ser aceita."],
+        "resposta": "(b) é tese; (a) é constatação."
+      },
+      {
+        "titulo": "Exemplo 3 — Coerência entre tese e desenvolvimento",
+        "pergunta": "A tese anuncia “falta de estrutura para redistribuir sobras” e “desinformação do consumidor”. O 2º parágrafo fala sobre desnutrição infantil. Há problema?",
+        "passos": ["Cada parágrafo de desenvolvimento deve sustentar uma razão anunciada.", "Desnutrição infantil não foi anunciada e não comprova os desafios para reduzir o desperdício.", "Correção: o 2º parágrafo deve tratar da falta de estrutura para redistribuir sobras (ex.: feiras sem coleta, comerciantes inseguros para doar)."],
+        "resposta": "Sim: o parágrafo desvia da tese. Deve desenvolver uma das razões anunciadas."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "As regras desta seção vêm do Edital 02/2026 (Cap. XI, 7.1, “b”, e 10, “i”)." },
+      { "tipo": "lista", "itens": [
+        "Posicionamento claro (defesa de um ponto de vista) é imprescindível.",
+        "Na avaliação do tipo de texto, observa-se como o candidato sustenta sua tese e como organiza a argumentação na macroestrutura (introdução, desenvolvimento e conclusão).",
+        "São aspectos negativos: falta de posicionamento, contradição entre as ideias, falta de desenvolvimento dos argumentos e conclusões não decorrentes do que foi exposto.",
+        "Modelos prontos são identificados e penalizados; a tese deve ser escrita para o tema da prova, com palavras próprias."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Escrever uma tese genérica (“é um problema complexo”).", "correcao": "Diga qual é o problema central e por quê." },
+      { "erro": "Confundir constatação com tese.", "correcao": "Tese precisa de argumentos para ser aceita; constatação apenas informa." },
+      { "erro": "Formular a tese como pergunta.", "correcao": "Pergunta é a pergunta-problema; a tese é a resposta." },
+      { "erro": "Generalizar (“todos”, “sempre”).", "correcao": "Use quantificadores realistas." },
+      { "erro": "Anunciar uma coisa e desenvolver outra.", "correcao": "Cada parágrafo de desenvolvimento sustenta uma razão anunciada." },
+      { "erro": "Decorar uma tese “coringa”.", "correcao": "A tese responde ao tema específico; modelos prontos são penalizados." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Ponto", "Regra", "Lembre-se"],
+      "linhas": [
+        ["Tese", "Resposta à pergunta-problema", "Afirmação, não pergunta"],
+        ["Qualidades", "Clara, específica, defensável, ligada ao tema, impessoal", "Checklist de 7 perguntas"],
+        ["Argumentos", "Anuncie dois na tese", "Um parágrafo para cada"],
+        ["Posição", "Fim da introdução", "Retomada na conclusão com outras palavras"],
+        ["Defeitos", "Genérica, constatação, pergunta, generalização, 1ª pessoa, desvio", "Corrija antes de passar a limpo"],
+        ["Edital", "Posicionamento claro é imprescindível", "Falta de posicionamento é aspecto negativo"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Construir a tese",
+      "filhos": [
+        { "rotulo": "Origem", "filhos": [{ "rotulo": "Pergunta-problema" }, { "rotulo": "Resposta = tese" }] },
+        { "rotulo": "Qualidades", "filhos": [{ "rotulo": "Clara" }, { "rotulo": "Específica" }, { "rotulo": "Defensável" }, { "rotulo": "Impessoal" }] },
+        { "rotulo": "Estrutura", "filhos": [{ "rotulo": "Posição + 2 razões" }, { "rotulo": "Fim da introdução" }] },
+        { "rotulo": "Defeitos", "filhos": [{ "rotulo": "Genérica" }, { "rotulo": "Constatação" }, { "rotulo": "Pergunta" }, { "rotulo": "Generalização" }] },
+        { "rotulo": "Coerência", "filhos": [{ "rotulo": "Desenvolvimento prova a tese" }, { "rotulo": "Conclusão retoma" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-RED-C04-01", "tipo": "associacao", "enunciado": "Classifique cada frase para o tema “Os desafios para reduzir o desperdício de alimentos no Brasil”.", "opcoes": ["Tese adequada", "Constatação", "Tese genérica", "Pergunta"], "itens": [
+        { "texto": "“O Brasil desperdiça alimentos.”", "resposta": "Constatação" },
+        { "texto": "“O desperdício é um problema complexo.”", "resposta": "Tese genérica" },
+        { "texto": "“Por que desperdiçamos tanto?”", "resposta": "Pergunta" },
+        { "texto": "“A redução do desperdício esbarra na falta de estrutura para redistribuir sobras e na desinformação dos consumidores.”", "resposta": "Tese adequada" }
+      ], "explicacao": "A tese adequada assume uma posição específica e anuncia razões; as demais apenas informam, generalizam ou perguntam." },
+      { "id": "EX-RED-C04-02", "tipo": "certo-errado", "enunciado": "Segundo o edital, é imprescindível que haja posicionamento do autor da redação, a partir da defesa clara de um ponto de vista.", "correta": true, "explicacao": "Certo. Cap. XI, 7.1, “b”." },
+      { "id": "EX-RED-C04-03", "tipo": "certo-errado", "enunciado": "Uma tese em forma de pergunta é uma boa estratégia, porque desperta a curiosidade do examinador.", "correta": false, "explicacao": "Errado. Pergunta não é posicionamento; a tese deve afirmar o ponto de vista." },
+      { "id": "EX-RED-C04-04", "tipo": "multipla", "enunciado": "Qual tese tem o defeito da generalização?", "alternativas": ["Grande parte dos idosos enfrenta barreiras de acessibilidade.", "Todos os idosos brasileiros vivem completamente isolados.", "A exclusão digital dificulta o contato de muitos idosos com a família.", "O isolamento de idosos persiste por falta de acessibilidade.", "Cidades pouco acessíveis agravam o isolamento na velhice."], "correta": 1, "explicacao": "“Todos” e “completamente” tornam a afirmação absoluta e impossível de sustentar." },
+      { "id": "EX-RED-C04-05", "tipo": "lacuna", "enunciado": "A tese é a [1] à pergunta-problema e, de preferência, deve ficar no [2].", "lacunas": [
+        { "opcoes": ["resposta", "repetição"], "resposta": "resposta" },
+        { "opcoes": ["fim da introdução", "título"], "resposta": "fim da introdução" }
+      ], "explicacao": "A tese responde à pergunta-problema; o lugar mais seguro é o fim do primeiro parágrafo." },
+      { "id": "EX-RED-C04-06", "tipo": "multipla", "enunciado": "A tese anuncia “cidades pouco acessíveis” e “exclusão digital”. Qual seria um bom tópico para o 2º parágrafo de desenvolvimento?", "alternativas": ["A história da aposentadoria no Brasil", "As dificuldades de idosos com aplicativos e golpes digitais", "A importância da alimentação na velhice", "O aumento do preço dos remédios", "A violência no trânsito"], "correta": 1, "explicacao": "O parágrafo deve desenvolver uma razão anunciada; exclusão digital = dificuldades com aplicativos e golpes." },
+      { "id": "EX-RED-C04-07", "tipo": "resposta-curta", "enunciado": "Escreva uma tese para o tema “Os impactos do uso excessivo de celulares na convivência familiar”, com posição clara e duas razões anunciadas, sem 1ª pessoa do singular.", "modelo": "O uso excessivo de celulares tem enfraquecido a convivência familiar, ao reduzir o diálogo cotidiano e ao criar disputas pela atenção entre pais e filhos.", "criterios": ["A tese responde ao enfoque “impactos” (consequências).", "Mantém o recorte “convivência familiar”.", "Anuncia duas razões diferentes.", "É impessoal e não generaliza (“todos”, “sempre”)."] }
+    ],
+    "questoesEstiloVunesp": ["Q-RED-0049", "Q-RED-0050", "Q-RED-0051", "Q-RED-0052", "Q-RED-0053", "Q-RED-0054", "Q-RED-0055", "Q-RED-0056", "Q-RED-0057", "Q-RED-0058"],
+    "resumo": [
+      "**Tese** é a resposta à pergunta-problema: o ponto de vista defendido no texto inteiro.",
+      "O edital considera **imprescindível** o posicionamento claro; a falta dele é aspecto negativo.",
+      "Boa tese: **clara, específica, defensável, ligada ao tema e impessoal**.",
+      "Estratégia segura: **posição + duas razões anunciadas**, no **fim da introdução**.",
+      "Defeitos: tese genérica, constatação, pergunta, generalização, 1ª pessoa, desvio no desenvolvimento.",
+      "O desenvolvimento **prova** as razões; a conclusão **retoma** a tese com outras palavras.",
+      "Não decore teses: modelos prontos são penalizados."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "O que é tese?", "resposta": "A resposta à pergunta-problema; o ponto de vista defendido." },
+      { "pergunta": "“O Brasil desperdiça alimentos” é tese?", "resposta": "Não, é constatação." },
+      { "pergunta": "Onde colocar a tese?", "resposta": "No fim da introdução." },
+      { "pergunta": "Quantas razões anunciar?", "resposta": "De preferência duas, uma para cada parágrafo de desenvolvimento." },
+      { "pergunta": "Posso usar “Eu defendo que…”?", "resposta": "Deve evitar: 1ª pessoa do singular pode ser penalizada." },
+      { "pergunta": "Posso decorar uma tese “coringa”?", "resposta": "Não: modelos prontos são penalizados ou anulam a redação." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Da pergunta à tese",
+      "instrucoes": [
+        "Retome o material dos Capítulos 2 e 3 (Propostas 1 e 2).",
+        "Para cada proposta, escreva uma tese com posição e duas razões. Passe-a pelo checklist de sete perguntas.",
+        "Escreva uma introdução completa (3 a 5 linhas) para uma das propostas, terminando com a tese.",
+        "Anote, abaixo da introdução, o tópico de cada parágrafo de desenvolvimento e confira se correspondem às razões anunciadas.",
+        "Quando o laboratório de redação estiver disponível (Passo 4), digite essa introdução lá para acompanhar sua evolução."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e escreve, para qualquer tema, uma tese que passa nas sete perguntas do checklist.",
+      "checklist": [
+        "Relaciono pergunta-problema e tese.",
+        "Escrevo teses claras, específicas, defensáveis, ligadas ao tema e impessoais.",
+        "Anuncio duas razões na tese.",
+        "Posiciono a tese no fim da introdução e a retomo na conclusão.",
+        "Reconheço e corrijo teses genéricas, constatações, perguntas e generalizações.",
+        "Mantenho a coerência entre tese, desenvolvimento e conclusão."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "questoes": ["Q-RED-0059", "Q-RED-0060", "Q-RED-0061", "Q-RED-0062", "Q-RED-0063", "Q-RED-0064"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

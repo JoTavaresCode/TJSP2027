@@ -1,0 +1,12 @@
+/* Impressão das telas da plataforma (as apostilas terão layout próprio em imprimir.html no Passo 3). */
+@media print {
+  .menu, .barra-topo, .acoes, .item-acoes, .filtros, #notificacoes, .faixa-teste { display: none !important; }
+  .app { display: block; }
+  body { background: #fff; }
+  #conteudo { max-width: none; padding: 0; }
+  .cartao, .metrica { box-shadow: none; break-inside: avoid; }
+  .heroi { background: #fff; color: #000; border: 2px solid #000; }
+  .heroi h1, .heroi-contagem strong { color: #000; }
+  .heroi p, .heroi-contagem span { color: #333; }
+  a { color: #000; text-decoration: none; }
+}

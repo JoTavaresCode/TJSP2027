@@ -1,0 +1,689 @@
+{
+  "disciplina": "portugues",
+  "questoes": [
+    {
+      "id": "Q-POR-0001",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01",
+        "POR-T02"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Informação explícita",
+      "dificuldade": 1,
+      "textoBase": "TXT-POR-C01-01",
+      "enunciado": "De acordo com o texto, o que levou o narrador a mudar sua relação com a fila da padaria?",
+      "alternativas": {
+        "A": "A melhora na qualidade do pão vendido pela padaria.",
+        "B": "A decisão de apresentar uma reclamação ao dono da padaria.",
+        "C": "A diminuição do número de pessoas na fila.",
+        "D": "Um gesto de gentileza do senhor de chapéu cinza numa manhã de chuva.",
+        "E": "A mudança no horário de funcionamento da padaria."
+      },
+      "correta": "D",
+      "justificativa": "O segundo parágrafo conta que, numa manhã de chuva, o senhor de chapéu ofereceu metade do guarda-chuva e perguntou o nome do narrador, e no dia seguinte o chamou pelo nome. Logo depois vem “Desde então...”, que marca a mudança de atitude.",
+      "porQueErradas": {
+        "A": "Contradiz o texto: “O pão, aliás, continua o mesmo — nem melhor nem pior”.",
+        "B": "O narrador diz que ensaiava reclamações “que nunca fiz”.",
+        "C": "O texto não fala em diminuição da fila; pelo contrário, descreve uma fila longa.",
+        "E": "Não há qualquer menção a mudança de horário da padaria."
+      }
+    },
+    {
+      "id": "Q-POR-0002",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T02"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Pressuposto",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-01",
+      "enunciado": "No trecho “A fila deixou de ser um obstáculo entre mim e o pão”, a expressão “deixou de” permite afirmar corretamente que",
+      "alternativas": {
+        "A": "antes, o narrador via a fila como um obstáculo.",
+        "B": "a fila nunca incomodou o narrador.",
+        "C": "a fila deixou de existir naquela padaria.",
+        "D": "o verdadeiro obstáculo, para o narrador, era o preço do pão.",
+        "E": "os outros clientes também consideravam a fila um obstáculo."
+      },
+      "correta": "A",
+      "justificativa": "“Deixar de” é um marcador de pressuposto: indica que algo acontecia antes e não acontece mais. Se a fila deixou de ser um obstáculo, é porque antes era vista assim — o que o segundo parágrafo confirma (“passei anos irritado com aquela espera”).",
+      "porQueErradas": {
+        "B": "Contradiz o pressuposto e o segundo parágrafo, em que o narrador diz ter passado anos irritado.",
+        "C": "O que mudou foi a maneira de ver a fila, não a existência dela.",
+        "D": "O preço do pão não é mencionado no texto.",
+        "E": "O texto afirma o contrário sobre os outros clientes: “Ninguém parece se importar”."
+      }
+    },
+    {
+      "id": "Q-POR-0003",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T02"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Inferência",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-01",
+      "enunciado": "Infere-se corretamente do texto que",
+      "alternativas": {
+        "A": "o narrador passou a preferir aquela padaria porque o pão se tornou melhor que o das concorrentes.",
+        "B": "o senhor de chapéu cinza é o proprietário da padaria.",
+        "C": "o narrador, hoje, valoriza o contato humano que a espera na fila lhe proporciona.",
+        "D": "o narrador abandonou a pressa em todas as situações da sua vida.",
+        "E": "as pessoas da fila se mostram incomodadas com a demora no atendimento."
+      },
+      "correta": "C",
+      "justificativa": "O narrador afirma que a fila se tornou “o único lugar do dia em que alguém pergunta como estou sem esperar nada em troca” e conclui que a espera pode significar “alguns minutos de convivência”. A inferência é garantida pelo texto.",
+      "porQueErradas": {
+        "A": "Contradição: o texto diz que o pão é “nem melhor nem pior do que o de qualquer outra padaria”.",
+        "B": "Extrapolação: nada no texto indica que ele seja o dono.",
+        "D": "Generalização (extrapolação): o texto trata apenas da relação com a fila.",
+        "E": "Contradição: “Ninguém parece se importar”."
+      }
+    },
+    {
+      "id": "Q-POR-0004",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Ideia central",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-01",
+      "enunciado": "A ideia central do texto está corretamente expressa em:",
+      "alternativas": {
+        "A": "As padarias de bairro costumam ter filas longas no início da manhã.",
+        "B": "Dias de chuva aproximam as pessoas que esperam em filas.",
+        "C": "O pão vendido nas padarias de bairro tem qualidade inferior à anunciada.",
+        "D": "As pessoas mais velhas são sempre mais educadas do que as mais jovens.",
+        "E": "A espera, quando vista com outros olhos, pode se transformar em oportunidade de convivência."
+      },
+      "correta": "E",
+      "justificativa": "A reflexão final resume o texto: a pressa nos faz confundir o caminho com um atraso, e a espera pode ser convivência. A alternativa B é uma paráfrase dessa ideia, que vale para o texto inteiro.",
+      "porQueErradas": {
+        "A": "É apenas o ponto de partida (um detalhe), não a ideia central. Além disso, generaliza para “as padarias de bairro”.",
+        "B": "Redução e generalização: a chuva é apenas a circunstância de um episódio, não a ideia central.",
+        "C": "Contradição: o pão é “nem melhor nem pior” que o de outras padarias, e não há crítica à qualidade.",
+        "D": "Extrapolação e generalização: o texto não compara gerações."
+      }
+    },
+    {
+      "id": "Q-POR-0005",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Intenção comunicativa e gênero",
+      "dificuldade": 1,
+      "textoBase": "TXT-POR-C01-01",
+      "enunciado": "Considerando a linguagem e a finalidade do texto, é correto afirmar que ele tem como objetivo predominante",
+      "alternativas": {
+        "A": "informar dados objetivos sobre o comércio do bairro.",
+        "B": "refletir, de modo pessoal, sobre um episódio do cotidiano.",
+        "C": "instruir o leitor sobre a melhor forma de organizar filas.",
+        "D": "convencer o leitor a comprar pão naquela padaria.",
+        "E": "denunciar o mau atendimento da padaria."
+      },
+      "correta": "B",
+      "justificativa": "O texto é uma crônica: parte de um fato comum (a fila), narrado em primeira pessoa, e chega a uma reflexão pessoal sobre pressa e convivência.",
+      "porQueErradas": {
+        "A": "Os poucos dados (23 pessoas, horário) servem à narrativa, não à informação objetiva.",
+        "C": "Não há instruções nem passos para organizar filas.",
+        "D": "O texto diz que o pão é igual ao de qualquer outra padaria; não há propaganda.",
+        "E": "Não há denúncia de mau atendimento."
+      }
+    },
+    {
+      "id": "Q-POR-0006",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T03"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Fato e opinião",
+      "dificuldade": 1,
+      "textoBase": "TXT-POR-C01-02",
+      "enunciado": "Assinale a alternativa que transcreve, da notícia, um trecho que expressa opinião.",
+      "alternativas": {
+        "A": "“considera a mudança ‘tímida’”",
+        "B": "“o número de empréstimos de livros cresceu 30% no último ano”",
+        "C": "“dois servidores serão remanejados de outros setores”",
+        "D": "“passará a funcionar também aos sábados, das 9h às 13h”",
+        "E": "“continuará fechada aos domingos e feriados”"
+      },
+      "correta": "A",
+      "justificativa": "“Tímida” é um adjetivo avaliativo: expressa o julgamento do vereador sobre a medida. É uma opinião, atribuída a uma pessoa citada.",
+      "porQueErradas": {
+        "B": "É um dado numérico verificável: é fato.",
+        "C": "Informa uma providência administrativa: é fato.",
+        "D": "Informa um horário, que pode ser verificado: é fato.",
+        "E": "Informa os dias em que a biblioteca fecha: é fato."
+      }
+    },
+    {
+      "id": "Q-POR-0007",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01",
+        "POR-T02"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Informação explícita (paráfrase)",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-02",
+      "enunciado": "Segundo a notícia,",
+      "alternativas": {
+        "A": "a prefeitura contratará novos servidores para o atendimento aos sábados.",
+        "B": "a biblioteca passará a funcionar todos os dias da semana.",
+        "C": "o número de empréstimos de livros diminuiu no último ano.",
+        "D": "parte dos frequentadores relatou ter dificuldade de ir à biblioteca em dias úteis, por causa do trabalho.",
+        "E": "o vereador Paulo Antunes é contrário a qualquer ampliação do horário da biblioteca."
+      },
+      "correta": "D",
+      "justificativa": "O texto diz que “cerca de metade dos frequentadores declarou [...] que não consegue visitar a biblioteca durante a semana por causa do horário de trabalho”. A alternativa C diz o mesmo com outras palavras (paráfrase).",
+      "porQueErradas": {
+        "A": "Contradição: “não haverá contratação”.",
+        "B": "Contradição: a biblioteca “continuará fechada aos domingos e feriados”.",
+        "C": "Contradição: os empréstimos cresceram 30%.",
+        "E": "Distorção: o vereador acha a mudança tímida porque gostaria de uma ampliação maior, com abertura também à noite."
+      }
+    },
+    {
+      "id": "Q-POR-0008",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T03"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Vozes do texto e ponto de vista",
+      "dificuldade": 3,
+      "textoBase": "TXT-POR-C01-02",
+      "enunciado": "Sobre as opiniões apresentadas na notícia, é correto afirmar que",
+      "alternativas": {
+        "A": "o redator da notícia defende que a biblioteca abra também no período noturno.",
+        "B": "a secretária de Cultura e o vereador concordam que a ampliação é insuficiente.",
+        "C": "o texto apresenta posições diferentes sobre a medida, atribuídas a pessoas identificadas, sem que o redator manifeste explicitamente a sua.",
+        "D": "o redator critica a decisão de não contratar novos servidores.",
+        "E": "a secretária de Cultura considera a medida desnecessária para quem trabalha."
+      },
+      "correta": "C",
+      "justificativa": "A secretária considera a medida “um passo necessário”; o vereador a considera “tímida”. As duas opiniões aparecem entre aspas e são atribuídas a cada pessoa. O redator apenas relata, sem avaliar.",
+      "porQueErradas": {
+        "A": "A defesa da abertura noturna é do vereador, não do redator (confusão de vozes).",
+        "B": "Só o vereador acha a ampliação insuficiente; a secretária a considera necessária.",
+        "D": "O redator apenas informa que não haverá contratação, sem criticar.",
+        "E": "Contradição: ela afirma que a ampliação é “necessária para aproximar a leitura de quem trabalha”."
+      }
+    },
+    {
+      "id": "Q-POR-0009",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Intenção comunicativa",
+      "dificuldade": 1,
+      "textoBase": "TXT-POR-C01-02",
+      "enunciado": "A finalidade principal da notícia é",
+      "alternativas": {
+        "A": "convencer os leitores a frequentar a biblioteca aos sábados.",
+        "B": "informar sobre a ampliação do horário de funcionamento da biblioteca.",
+        "C": "criticar a Secretaria de Cultura pela falta de servidores.",
+        "D": "ensinar como fazer empréstimos de livros.",
+        "E": "divulgar a opinião pessoal do redator sobre a importância da leitura."
+      },
+      "correta": "B",
+      "justificativa": "A notícia é um texto informativo: apresenta o fato (abertura aos sábados), quando começa, quem anunciou, por que e como será feito.",
+      "porQueErradas": {
+        "A": "Não há apelo ao leitor nem linguagem persuasiva.",
+        "C": "Não há crítica do redator à secretaria.",
+        "D": "Não há instruções sobre empréstimos.",
+        "E": "O redator não expõe opinião pessoal; as opiniões são de pessoas citadas."
+      }
+    },
+    {
+      "id": "Q-POR-0010",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T03"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Ponto de vista do autor",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-03",
+      "enunciado": "No texto, o autor defende que",
+      "alternativas": {
+        "A": "os celulares deveriam ser proibidos dentro das casas.",
+        "B": "a tecnologia é prejudicial às relações humanas em qualquer situação.",
+        "C": "o celular ajuda os familiares a perceberem os sentimentos uns dos outros.",
+        "D": "as famílias deixaram de conversar em todos os momentos do dia.",
+        "E": "afastar o celular durante as refeições favorece a convivência familiar."
+      },
+      "correta": "E",
+      "justificativa": "O último parágrafo apresenta a conclusão (“Por isso...”): deixar o celular longe da mesa é uma escolha que permite conversas que “só acontecem quando alguém está disposto a ouvi-las”.",
+      "porQueErradas": {
+        "A": "Extrapolação: o autor diz que “não é preciso abandonar o aparelho”.",
+        "B": "Contradição: “Não se trata de demonizar a tecnologia, que aproxima quem está longe”.",
+        "C": "Contradição: o texto diz que essas percepções “não aparecem em notificação alguma”.",
+        "D": "Generalização: o texto fala do momento das refeições, em “muitas casas”, não de todos os momentos."
+      }
+    },
+    {
+      "id": "Q-POR-0011",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T02"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Sentido de trecho no contexto",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-03",
+      "enunciado": "No contexto, a frase “Essas pequenas percepções não aparecem em notificação alguma” sugere que",
+      "alternativas": {
+        "A": "certas percepções sobre as pessoas próximas só são possíveis com atenção presencial.",
+        "B": "os aplicativos deveriam enviar avisos sobre o humor dos familiares.",
+        "C": "as notificações do celular são inúteis em qualquer circunstância.",
+        "D": "as pessoas da família escondem os seus sentimentos umas das outras.",
+        "E": "os familiares devem conversar apenas por mensagens."
+      },
+      "correta": "A",
+      "justificativa": "A frase retoma “o cansaço de um filho, a alegria de um avô, a preocupação de quem cozinhou”: são percebidos olhando para as pessoas, não para a tela. O sentido é que essa atenção só acontece presencialmente.",
+      "porQueErradas": {
+        "B": "Interpretação literal e absurda; o autor não propõe isso.",
+        "C": "Generalização: o autor reconhece benefícios da tecnologia.",
+        "D": "Extrapolação: o problema apontado é a falta de atenção, não que as pessoas escondam sentimentos.",
+        "E": "Contradição: o texto valoriza a conversa à mesa, presencial."
+      }
+    },
+    {
+      "id": "Q-POR-0012",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T03"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Estratégia argumentativa do autor",
+      "dificuldade": 3,
+      "textoBase": "TXT-POR-C01-03",
+      "enunciado": "Ao afirmar “Não se trata de demonizar a tecnologia, que aproxima quem está longe e facilita a vida de quem está perto”, o autor",
+      "alternativas": {
+        "A": "demonstra que é contrário a qualquer uso do celular.",
+        "B": "contradiz a tese que defende no restante do texto.",
+        "C": "reconhece aspectos positivos da tecnologia antes de apresentar a crítica que pretende fazer.",
+        "D": "sugere que as famílias devem morar longe umas das outras.",
+        "E": "apresenta a ideia central do texto."
+      },
+      "correta": "C",
+      "justificativa": "O autor faz uma ressalva (concessão): admite que a tecnologia tem vantagens e, logo depois, delimita o problema (“O problema começa quando ela afasta quem está ao lado”). Isso torna o ponto de vista mais equilibrado e convincente.",
+      "porQueErradas": {
+        "A": "Contradição: o trecho mostra justamente que ele não é contra a tecnologia.",
+        "B": "Não há contradição: a tese é sobre o uso à mesa, não contra a tecnologia em geral.",
+        "D": "Leitura literal equivocada de “aproxima quem está longe”.",
+        "E": "A ideia central aparece na conclusão; o trecho é uma ressalva."
+      }
+    },
+    {
+      "id": "Q-POR-0013",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Leitura de infográfico",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-04",
+      "enunciado": "De acordo com o infográfico, é correto afirmar que",
+      "alternativas": {
+        "A": "a maioria absoluta dos entrevistados vai ao trabalho de ônibus.",
+        "B": "mais entrevistados vão de bicicleta do que a pé.",
+        "C": "o carro é o meio de transporte mais utilizado pelos entrevistados.",
+        "D": "os entrevistados que vão a pé ou de bicicleta somam 33%.",
+        "E": "25 entrevistados vão ao trabalho de carro."
+      },
+      "correta": "D",
+      "justificativa": "A pé = 18% e bicicleta = 15%; somados, dão 33%.",
+      "porQueErradas": {
+        "A": "Maioria absoluta significa mais da metade (mais de 50%). Ônibus tem 42%: é o meio mais usado, mas não é maioria absoluta.",
+        "B": "Bicicleta (15%) é menos que a pé (18%).",
+        "C": "O carro (25%) fica atrás do ônibus (42%).",
+        "E": "O gráfico mostra porcentagem: 25% de 200 entrevistados são 50 pessoas, não 25."
+      }
+    },
+    {
+      "id": "Q-POR-0014",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Textos verbais, não verbais e mistos",
+      "dificuldade": 1,
+      "textoBase": "TXT-POR-C01-04",
+      "enunciado": "O infográfico é classificado como texto misto porque",
+      "alternativas": {
+        "A": "apresenta dados verdadeiros e dados fictícios.",
+        "B": "combina linguagem verbal, como título e rótulos, com linguagem não verbal, como as barras.",
+        "C": "mistura opiniões de moradores com fatos.",
+        "D": "é ao mesmo tempo literário e não literário.",
+        "E": "utiliza apenas imagens para transmitir a informação."
+      },
+      "correta": "B",
+      "justificativa": "Texto misto (multimodal) é o que une palavras e imagens. No infográfico, o título e os rótulos são verbais; o tamanho das barras é informação visual.",
+      "porQueErradas": {
+        "A": "A classificação verbal/não verbal/misto se refere à linguagem, não à veracidade dos dados.",
+        "C": "O infográfico não apresenta opiniões.",
+        "D": "É um texto não literário (finalidade informativa).",
+        "E": "Se usasse apenas imagens, seria não verbal; ele também usa palavras."
+      }
+    },
+    {
+      "id": "Q-POR-0015",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01",
+        "POR-T02"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Texto literário e sentido figurado",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-05",
+      "enunciado": "Na segunda estrofe do poema, os versos sugerem que",
+      "alternativas": {
+        "A": "os documentos devem ser lidos o mais rapidamente possível.",
+        "B": "os documentos contêm apenas nomes e datas.",
+        "C": "os carimbos devem ser sempre feitos com tinta azul.",
+        "D": "os papéis tremem quando são carimbados.",
+        "E": "por trás de cada documento existe uma história humana que a leitura apressada não percebe."
+      },
+      "correta": "E",
+      "justificativa": "Em sentido figurado, os papéis “guardam o tremor de uma mão, uma esperança”, e “quem lê com pressa nunca vai saber / que cada folha é uma vida que avança”. O poema sugere que há pessoas e histórias por trás dos documentos.",
+      "porQueErradas": {
+        "A": "Contradição: o poema critica a leitura apressada.",
+        "B": "É o que a primeira estrofe parece dizer, mas a segunda começa com “Mas” justamente para contrariar essa ideia.",
+        "C": "A tinta azul é um detalhe descritivo, não uma recomendação.",
+        "D": "Leitura literal do sentido figurado: o “tremor” é da mão de quem escreveu."
+      }
+    },
+    {
+      "id": "Q-POR-0016",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01"
+      ],
+      "assunto": "Interpretação de textos",
+      "subassunto": "Texto não verbal",
+      "dificuldade": 1,
+      "textoBase": "TXT-POR-C01-06",
+      "enunciado": "A placa, afixada na entrada de uma sala, transmite a mensagem de que",
+      "alternativas": {
+        "A": "o sinal de celular é fraco naquele local.",
+        "B": "naquele local há telefones disponíveis para uso.",
+        "C": "é obrigatório deixar o celular na entrada da sala.",
+        "D": "naquele local é proibido usar o celular.",
+        "E": "naquele local é proibida a entrada de pessoas."
+      },
+      "correta": "D",
+      "justificativa": "O círculo vermelho com a faixa diagonal é um símbolo convencional de proibição. Sobre o desenho de um celular, indica que é proibido usar o aparelho no local. É um texto não verbal.",
+      "porQueErradas": {
+        "A": "Não há elemento que indique qualidade de sinal.",
+        "B": "A faixa vermelha indica proibição, não disponibilidade.",
+        "C": "A placa proíbe o uso, mas não determina onde o aparelho deve ficar.",
+        "E": "O símbolo proíbe o celular, não a entrada de pessoas."
+      }
+    },
+    {
+      "id": "Q-POR-0017",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01"
+      ],
+      "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos",
+      "subassunto": "Assunto",
+      "dificuldade": 1,
+      "textoBase": "TXT-POR-C01-07",
+      "enunciado": "O assunto do texto é",
+      "alternativas": {
+        "A": "a hora de dormir das crianças.",
+        "B": "a leitura em voz alta para crianças pequenas.",
+        "C": "a compra de livros infantis.",
+        "D": "o desempenho escolar das crianças.",
+        "E": "a falta de tempo dos pais nos fins de semana."
+      },
+      "correta": "B",
+      "justificativa": "Todos os parágrafos tratam da leitura em voz alta para crianças: seus benefícios, o tempo necessário e o risco de o hábito se perder.",
+      "porQueErradas": {
+        "A": "A hora de dormir é citada apenas como associação comum, que o texto quer ampliar.",
+        "C": "O texto diz que a quantidade de livros importa menos que a conversa; não trata de compra.",
+        "D": "O desempenho escolar não é mencionado.",
+        "E": "A falta de tempo aparece no último parágrafo como um obstáculo, não como assunto do texto."
+      }
+    },
+    {
+      "id": "Q-POR-0018",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T02"
+      ],
+      "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos",
+      "subassunto": "Informação explícita",
+      "dificuldade": 1,
+      "textoBase": "TXT-POR-C01-07",
+      "enunciado": "Segundo o texto, mais importante do que a quantidade de livros lidos é",
+      "alternativas": {
+        "A": "a qualidade da conversa que surge a partir da leitura.",
+        "B": "a escolha de livros com muitas ilustrações.",
+        "C": "o horário em que a leitura acontece.",
+        "D": "a leitura de livros longos.",
+        "E": "a presença dos dois responsáveis durante a leitura."
+      },
+      "correta": "A",
+      "justificativa": "Está escrito no segundo parágrafo: “Mais importante que a quantidade de livros é a qualidade da conversa que surge a partir deles”.",
+      "porQueErradas": {
+        "B": "Ilustrações não são mencionadas.",
+        "C": "O texto não estabelece horário ideal; apenas diz que a leitura não precisa ficar restrita à hora de dormir.",
+        "D": "O texto valoriza poucos minutos com atenção, não livros longos.",
+        "E": "Não há exigência de que os dois responsáveis estejam presentes."
+      }
+    },
+    {
+      "id": "Q-POR-0019",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T02"
+      ],
+      "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos",
+      "subassunto": "Inferência",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-07",
+      "enunciado": "Infere-se do texto que, para o autor, a leitura em voz alta",
+      "alternativas": {
+        "A": "exige que os pais dediquem várias horas por dia à atividade.",
+        "B": "só traz benefícios quando feita antes de a criança dormir.",
+        "C": "não exige grande investimento de tempo nem de dinheiro.",
+        "D": "substitui a necessidade de a criança frequentar a escola.",
+        "E": "deve ser feita apenas nos fins de semana."
+      },
+      "correta": "C",
+      "justificativa": "O texto diz que “dez ou quinze minutos diários” já fazem diferença e que recuperar o hábito é uma das formas “mais simples e baratas” de investir no futuro da criança. Daí se conclui que a atividade exige pouco tempo e pouco dinheiro.",
+      "porQueErradas": {
+        "A": "Contradição: “Isso não significa que pais e responsáveis precisem dedicar horas à leitura”.",
+        "B": "Contradição: o texto afirma que os benefícios vão “além do sono”.",
+        "D": "Extrapolação: a escola não é mencionada.",
+        "E": "Contradição: o autor lamenta que o hábito tenha ficado restrito aos fins de semana."
+      }
+    },
+    {
+      "id": "Q-POR-0020",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T03"
+      ],
+      "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos",
+      "subassunto": "Marcas de opinião",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-07",
+      "enunciado": "No trecho “Infelizmente, a rotina corrida tem feito com que esse hábito seja deixado para os fins de semana”, a palavra “Infelizmente”",
+      "alternativas": {
+        "A": "indica o momento em que o fato acontece.",
+        "B": "apresenta a causa do fato relatado.",
+        "C": "introduz uma informação atribuída a especialistas.",
+        "D": "indica que o fato é hipotético.",
+        "E": "revela uma avaliação do autor sobre o fato relatado."
+      },
+      "correta": "E",
+      "justificativa": "“Infelizmente” é um advérbio avaliativo (modalizador): mostra que o autor lamenta o fato. É uma marca do seu ponto de vista.",
+      "porQueErradas": {
+        "A": "Não indica tempo.",
+        "B": "A causa é “a rotina corrida”; “infelizmente” expressa avaliação.",
+        "C": "Não há atribuição a outra voz; a avaliação é do próprio autor.",
+        "D": "O fato é apresentado como real, não hipotético."
+      }
+    },
+    {
+      "id": "Q-POR-0021",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T02"
+      ],
+      "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos",
+      "subassunto": "Subentendido",
+      "dificuldade": 3,
+      "textoBase": "TXT-POR-C01-07",
+      "enunciado": "Na expressão “— quando é lembrado”, no último parágrafo, o autor sugere que",
+      "alternativas": {
+        "A": "o hábito de ler para as crianças é praticado diariamente.",
+        "B": "os pais têm boa memória para os livros lidos.",
+        "C": "as crianças costumam lembrar os pais de ler para elas.",
+        "D": "muitas vezes o hábito é esquecido até mesmo nos fins de semana.",
+        "E": "os fins de semana são o melhor momento para ler."
+      },
+      "correta": "D",
+      "justificativa": "Ao acrescentar “quando é lembrado” depois de dizer que o hábito foi deixado para os fins de semana, o autor insinua que nem nos fins de semana ele acontece sempre. É um subentendido.",
+      "porQueErradas": {
+        "A": "Contradição: o hábito foi deixado para os fins de semana.",
+        "B": "Leitura literal equivocada de “lembrado”.",
+        "C": "Extrapolação: o texto não diz quem lembra.",
+        "E": "O autor lamenta a restrição aos fins de semana; não os recomenda."
+      }
+    },
+    {
+      "id": "Q-POR-0022",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01"
+      ],
+      "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos",
+      "subassunto": "Ideia central",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-07",
+      "enunciado": "A ideia central do texto está corretamente resumida em:",
+      "alternativas": {
+        "A": "A leitura em voz alta, mesmo por poucos minutos e acompanhada de conversa, traz benefícios e merece voltar à rotina.",
+        "B": "Ler para crianças ajuda apenas a melhorar o sono.",
+        "C": "Os pais devem comprar mais livros para os filhos.",
+        "D": "As crianças preferem ouvir histórias a ler sozinhas.",
+        "E": "A rotina corrida impede qualquer atividade em família."
+      },
+      "correta": "A",
+      "justificativa": "A alternativa reúne a afirmação principal do texto: a leitura em voz alta traz benefícios (1º parágrafo), não exige muito tempo e vale pela conversa (2º parágrafo) e deveria ser recuperada (3º parágrafo).",
+      "porQueErradas": {
+        "B": "Contradição: os benefícios vão “além do sono”; além disso, “apenas” restringe indevidamente.",
+        "C": "Contradição: a quantidade de livros importa menos que a conversa.",
+        "D": "Extrapolação: o texto não compara preferências das crianças.",
+        "E": "Generalização: o texto fala do hábito de leitura, não de qualquer atividade."
+      }
+    },
+    {
+      "id": "Q-POR-0023",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T01",
+        "POR-T03"
+      ],
+      "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos",
+      "subassunto": "Intenção comunicativa",
+      "dificuldade": 2,
+      "textoBase": "TXT-POR-C01-07",
+      "enunciado": "Considerando o texto como um todo, sua intenção comunicativa predominante é",
+      "alternativas": {
+        "A": "narrar uma história vivida pelo autor com seus filhos.",
+        "B": "defender a importância da leitura em voz alta e incentivar sua prática.",
+        "C": "informar estatísticas oficiais sobre leitura no país.",
+        "D": "ensinar, passo a passo, técnicas de leitura dramatizada.",
+        "E": "divertir o leitor com situações engraçadas do cotidiano."
+      },
+      "correta": "B",
+      "justificativa": "O texto apresenta argumentos (benefícios, pouco tempo necessário, baixo custo) e conclui com uma recomendação (“Recuperá-lo talvez seja...”). É um texto argumentativo que busca convencer e incentivar.",
+      "porQueErradas": {
+        "A": "Não há narração de experiência pessoal.",
+        "C": "O texto não traz estatísticas.",
+        "D": "Não há passos nem técnicas de dramatização.",
+        "E": "Não há humor."
+      }
+    },
+    {
+      "id": "Q-POR-0024",
+      "categoria": "autoral",
+      "capitulo": "POR-C01",
+      "topicosEdital": [
+        "POR-T02"
+      ],
+      "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos",
+      "subassunto": "Extrapolação",
+      "dificuldade": 3,
+      "textoBase": "TXT-POR-C01-07",
+      "enunciado": "É correto concluir do texto que",
+      "alternativas": {
+        "A": "toda criança que ouve histórias em voz alta terá sucesso na vida adulta.",
+        "B": "a leitura em voz alta deve durar exatamente quinze minutos.",
+        "C": "conversar com a criança sobre um personagem pode estimulá-la a formar e expressar opiniões.",
+        "D": "nenhuma família consegue ler para os filhos durante a semana.",
+        "E": "a leitura em voz alta é a única forma de ampliar o vocabulário infantil."
+      },
+      "correta": "C",
+      "justificativa": "O texto afirma que “perguntar o que a criança achou de um personagem [...] estimula a imaginação e a capacidade de opinar”. A alternativa B é uma paráfrase fiel.",
+      "porQueErradas": {
+        "A": "Extrapolação com palavra absoluta (“toda”) e promessa que o texto não faz.",
+        "B": "O texto fala em “dez ou quinze minutos”, sem exigir duração exata.",
+        "D": "Generalização (“nenhuma”): o texto fala da rotina corrida em geral.",
+        "E": "Palavra absoluta (“única”): o texto cita benefícios, não exclusividade."
+      }
+    }
+  ]
+}

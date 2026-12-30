@@ -1,0 +1,259 @@
+{
+  "id": "PEN-C01",
+  "disciplina": "penal",
+  "numero": 1,
+  "titulo": "Noções de Direito Penal e arts. 293 a 297",
+  "topicosEdital": ["PEN-T01"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Os artigos do Código Penal são reproduzidos do texto oficial, com indicação da fonte e da data de consulta. Explicações, exemplos e questões são autorais.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco II, item 1: Código Penal, artigos 293 a 305 (este capítulo cobre os arts. 293 a 297; os arts. 298 a 305 estão no Capítulo 2).",
+    "Código Penal (Decreto-Lei nº 2.848/1940), arts. 293 a 297 — texto compilado consultado em 09/11/2026 no Portal da Legislação do Planalto (www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm).",
+    "Arts. 18 e 33 do Código Penal citados apenas como apoio da introdução complementar (não constam do conteúdo programático)."
+  ],
+  "textos": [],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai entender as noções básicas para ler um artigo do Código Penal (tipo penal, verbo núcleo, pena, reclusão e detenção, causa de aumento) e conhecer, com o texto literal, os crimes dos arts. 293 a 297: falsificação de papéis públicos, petrechos de falsificação, aumento de pena para funcionário público, falsificação de selo ou sinal público e falsificação de documento público.",
+    "oQueVaiAprender": [
+      "O que é crime, tipo penal e “verbo núcleo” (introdução complementar).",
+      "A diferença entre **reclusão** e **detenção** e o que significa “aumenta-se a pena de sexta parte”.",
+      "Por que esses crimes protegem a **fé pública**.",
+      "Art. 293: falsificação de papéis públicos e as condutas equiparadas.",
+      "Art. 294: petrechos de falsificação.",
+      "Art. 295: aumento de pena para o funcionário público que se prevalece do cargo.",
+      "Art. 296: falsificação do selo ou sinal público.",
+      "Art. 297: falsificação de documento público e o que se equipara a documento público."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "complementar", "texto": "As noções gerais desta introdução (crime, tipo penal, verbo núcleo, dolo, reclusão e detenção) não estão no conteúdo programático do edital, que cobra artigos específicos da Parte Especial. Elas foram incluídas porque são indispensáveis para entender esses artigos." },
+      { "tipo": "p", "texto": "O **Código Penal** é a lei que define quais condutas são crimes e quais penas se aplicam. Ele tem uma **Parte Geral** (regras que valem para todos os crimes) e uma **Parte Especial** (cada crime, um por um). O edital cobra artigos da Parte Especial, a começar pelos **crimes contra a fé pública**." },
+      { "tipo": "p", "texto": "**Fé pública** é a confiança que a sociedade deposita em documentos, selos, sinais e papéis oficiais. Quando você apresenta uma certidão, um alvará ou um documento de identidade, todos presumem que ele é verdadeiro. Os crimes deste capítulo punem quem quebra essa confiança, falsificando esses itens." },
+      { "tipo": "p", "texto": "Para o escrevente, o assunto é muito concreto: o cartório judicial expede certidões, mandados, alvarás e guias. Saber o que é falsificação de documento público ajuda a entender a responsabilidade de quem lida com esses papéis todos os dias." },
+      { "tipo": "atencao", "titulo": "Como ler um tipo penal", "texto": "Cada artigo começa com o **verbo** que descreve a conduta proibida (falsificar, fabricar, alterar, usar, guardar...) seguido do **objeto** (o que é falsificado) e da **pena**. Nas questões, as trocas mais comuns são exatamente nesses três pontos: verbo, objeto e pena." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Crime", "texto": "Conduta que a lei descreve como proibida e à qual atribui uma pena." },
+      { "tipo": "definicao", "termo": "Tipo penal", "texto": "A descrição legal do crime, normalmente no caput do artigo. Ex.: “Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro” (art. 297)." },
+      { "tipo": "definicao", "termo": "Verbo núcleo", "texto": "O verbo que indica a conduta punida: falsificar, fabricar, alterar, adquirir, fornecer, possuir, guardar, usar. Quando há vários verbos, praticar qualquer um deles basta." },
+      { "tipo": "definicao", "termo": "Nomen iuris", "texto": "Nome dado ao crime, que aparece como título acima do artigo (ex.: “Falsificação de documento público”)." },
+      { "tipo": "definicao", "termo": "Sujeito ativo", "texto": "Quem pratica o crime. Nos arts. 293 a 297, qualquer pessoa pode praticá-los; se for funcionário público que se prevalece do cargo, a pena aumenta." },
+      { "tipo": "definicao", "termo": "Dolo", "texto": "Vontade de praticar a conduta. Pelo art. 18, parágrafo único, do CP, ninguém é punido por crime culposo (por descuido) salvo nos casos expressos em lei. Os crimes deste capítulo não preveem forma culposa." },
+      { "tipo": "definicao", "termo": "Reclusão", "texto": "Pena privativa de liberdade mais grave; pode ser cumprida em regime fechado, semiaberto ou aberto (art. 33 do CP)." },
+      { "tipo": "definicao", "termo": "Detenção", "texto": "Pena privativa de liberdade menos grave; cumprida em regime semiaberto ou aberto, salvo necessidade de transferência a regime fechado (art. 33 do CP)." },
+      { "tipo": "definicao", "termo": "Multa", "texto": "Pena em dinheiro. Pode vir junto (“reclusão ... **e** multa”) ou como alternativa (“detenção ... **ou** multa”)." },
+      { "tipo": "definicao", "termo": "Causa de aumento de pena", "texto": "Circunstância prevista em lei que aumenta a pena numa fração. “Aumenta-se a pena de sexta parte” = a pena é acrescida de 1/6." },
+      { "tipo": "definicao", "termo": "Falsificar / alterar", "texto": "Falsificar é criar algo falso (no todo ou em parte); alterar é modificar algo verdadeiro. Ex.: criar uma certidão inexistente (falsificar) × mudar a data de uma certidão verdadeira (alterar)." },
+      { "tipo": "definicao", "termo": "Petrechos", "texto": "Instrumentos, máquinas ou objetos usados para falsificar (carimbos, chapas, programas, moldes)." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Onde estão estes artigos",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Título X — Dos crimes contra a fé pública", "Artigos", "Neste estudo"], "linhas": [["Capítulo I — Da moeda falsa", "289 a 292", "Fora do edital"], ["Capítulo II — Da falsidade de títulos e outros papéis públicos", "293 a 295", "**PEN-C01**"], ["Capítulo III — Da falsidade documental", "296 a 305", "296 e 297 aqui; 298 a 305 no PEN-C02"], ["Capítulo IV — De outras falsidades", "306 a 311", "307, 308 e 311-A no PEN-C03"], ["Capítulo V — Das fraudes em certames de interesse público", "311-A", "PEN-C03"]] },
+          { "tipo": "atencao", "texto": "Moeda falsa (arts. 289 a 292) **não** está no edital. Não confunda: papel-moeda é cobrado no art. 289; o art. 293 trata de outros papéis públicos (selos, guias, alvarás, bilhetes de transporte...)." }
+        ]
+      },
+      {
+        "titulo": "2. Art. 293 — Falsificação de papéis públicos",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "Art. 293 - Falsificar, fabricando-os ou alterando-os:\nI – selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo;\nII - papel de crédito público que não seja moeda de curso legal;\nIII - vale postal;\nIV - cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público;\nV - talão, recibo, guia, alvará ou qualquer outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável;\nVI - bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município:\nPena - reclusão, de dois a oito anos, e multa.", "fonte": "Código Penal, art. 293, caput — Planalto", "consultadoEm": "2026-11-09" },
+          { "tipo": "p", "texto": "O crime consiste em **falsificar**, seja **fabricando** (criando do zero) ou **alterando** (modificando um verdadeiro), algum dos papéis públicos listados nos seis incisos. A pena é de **reclusão, de 2 a 8 anos, e multa**." },
+          { "tipo": "artigo-de-lei", "texto": "§ 1º Incorre na mesma pena quem:\nI – usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere este artigo;\nII – importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário;\nIII – importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria:\na) em que tenha sido aplicado selo que se destine a controle tributário, falsificado;\nb) sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação.", "fonte": "Código Penal, art. 293, § 1º — Planalto", "consultadoEm": "2026-11-09" },
+          { "tipo": "artigo-de-lei", "texto": "§ 2º - Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização:\nPena - reclusão, de um a quatro anos, e multa.\n§ 3º - Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior.\n§ 4º - Quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.\n§ 5º Equipara-se a atividade comercial, para os fins do inciso III do § 1º, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças ou outros logradouros públicos e em residências.", "fonte": "Código Penal, art. 293, §§ 2º a 5º — Planalto", "consultadoEm": "2026-11-09" },
+          { "tipo": "tabela", "cabecalho": ["Conduta", "Dispositivo", "Pena"], "linhas": [["Falsificar (fabricar ou alterar) papel público", "Caput", "Reclusão de 2 a 8 anos **e** multa"], ["Usar, guardar, possuir ou deter papel falsificado; condutas com selo tributário falsificado", "§ 1º", "A mesma do caput"], ["Suprimir carimbo de inutilização de papel **legítimo** para reutilizá-lo", "§ 2º", "Reclusão de 1 a 4 anos **e** multa"], ["Usar o papel depois de alterado na forma do § 2º", "§ 3º", "A mesma do § 2º"], ["Recebeu de **boa-fé** e, **depois de conhecer** a falsidade, usa ou restitui à circulação", "§ 4º", "Detenção de 6 meses a 2 anos **ou** multa"]] },
+          { "tipo": "atencao", "titulo": "Pegadinhas do art. 293", "texto": "§ 2º: o papel é **legítimo** (verdadeiro); o crime é apagar o carimbo de inutilização para usá-lo de novo. § 4º: quem recebeu **de boa-fé** só responde se usar ou repassar **depois de saber** da falsidade, e a pena é a mais branda do artigo (detenção **ou** multa)." }
+        ]
+      },
+      {
+        "titulo": "3. Art. 294 — Petrechos de falsificação",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "Art. 294 - Fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de qualquer dos papéis referidos no artigo anterior:\nPena - reclusão, de um a três anos, e multa.", "fonte": "Código Penal, art. 294 — Planalto", "consultadoEm": "2026-11-09" },
+          { "tipo": "p", "texto": "Aqui a lei pune uma etapa **anterior** à falsificação: ter ou fornecer o instrumento feito **especialmente** para falsificar os papéis do art. 293. Cinco verbos: **fabricar, adquirir, fornecer, possuir ou guardar**. Pena: reclusão de 1 a 3 anos e multa." },
+          { "tipo": "atencao", "texto": "O objeto precisa ser **especialmente destinado** à falsificação. Uma impressora comum não é petrecho por si só; uma chapa feita para reproduzir guias de arrecadação é." }
+        ]
+      },
+      {
+        "titulo": "4. Art. 295 — Funcionário público",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "Art. 295 - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.", "fonte": "Código Penal, art. 295 — Planalto", "consultadoEm": "2026-11-09" },
+          { "tipo": "p", "texto": "O aumento de **um sexto** exige **duas condições ao mesmo tempo**: (1) o agente é funcionário público; (2) ele comete o crime **prevalecendo-se do cargo** (usa as facilidades que o cargo lhe dá). Se o funcionário falsifica algo sem relação com o cargo, o aumento não se aplica." },
+          { "tipo": "complementar", "texto": "O conceito de funcionário público para fins penais está no art. 327 do Código Penal, estudado no Capítulo 4 de Penal." },
+          { "tipo": "atencao", "texto": "A mesma regra (aumento de sexta parte para o funcionário público que se prevalece do cargo) aparece também no art. 296, § 2º, e no art. 297, § 1º." }
+        ]
+      },
+      {
+        "titulo": "5. Art. 296 — Falsificação do selo ou sinal público",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "Art. 296 - Falsificar, fabricando-os ou alterando-os:\nI - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município;\nII - selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião:\nPena - reclusão, de dois a seis anos, e multa.\n§ 1º - Incorre nas mesmas penas:\nI - quem faz uso do selo ou sinal falsificado;\nII - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio.\nIII - quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública.\n§ 2º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.", "fonte": "Código Penal, art. 296 — Planalto", "consultadoEm": "2026-11-09" },
+          { "tipo": "p", "texto": "**Selo ou sinal público** é a marca oficial que autentica atos: o selo da União, do Estado ou do Município, o selo ou sinal de entidade de direito público ou de autoridade, e o **sinal público de tabelião** (a marca que identifica o tabelião)." },
+          { "tipo": "tabela", "cabecalho": ["Conduta", "Dispositivo"], "linhas": [["Falsificar (fabricar ou alterar) o selo ou sinal", "Caput"], ["Usar o selo ou sinal **falsificado**", "§ 1º, I"], ["Usar indevidamente o selo ou sinal **verdadeiro**, em prejuízo de outrem ou em proveito próprio ou alheio", "§ 1º, II"], ["Alterar, falsificar ou usar indevidamente marcas, logotipos, siglas ou símbolos de órgãos ou entidades da Administração Pública", "§ 1º, III"]] },
+          { "tipo": "atencao", "titulo": "Selo verdadeiro também pode gerar crime", "texto": "O § 1º, II, pune quem usa **indevidamente** um selo ou sinal **verdadeiro**, em prejuízo de alguém ou em proveito próprio ou alheio. A pena é a mesma do caput: reclusão de 2 a 6 anos e multa." }
+        ]
+      },
+      {
+        "titulo": "6. Art. 297 — Falsificação de documento público",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "Art. 297 - Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro:\nPena - reclusão, de dois a seis anos, e multa.\n§ 1º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.\n§ 2º - Para os efeitos penais, equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.", "fonte": "Código Penal, art. 297, caput e §§ 1º e 2º — Planalto", "consultadoEm": "2026-11-09" },
+          { "tipo": "p", "texto": "**Documento público** é o produzido por funcionário público no exercício das funções, na forma da lei: certidões, mandados, alvarás judiciais, carteira de identidade, escrituras. O crime pode ser praticado de duas formas: **falsificar** (no todo ou em parte) um documento público ou **alterar** um documento público verdadeiro." },
+          { "tipo": "exemplo", "titulo": "Equiparados a documento público (§ 2º) — memorize os cinco", "itens": ["Documento emanado de **entidade paraestatal**", "**Título ao portador** ou transmissível por **endosso** (ex.: cheque)", "**Ações** de sociedade comercial", "**Livros mercantis**", "**Testamento particular**"] },
+          { "tipo": "atencao", "titulo": "Pegadinha clássica", "texto": "O **testamento particular** é feito por um particular, mas, **para efeitos penais**, é equiparado a documento público. Falsificá-lo é crime do art. 297 (pena de 2 a 6 anos), e não do art. 298 (documento particular, pena de 1 a 5 anos)." },
+          { "tipo": "artigo-de-lei", "texto": "§ 3º Nas mesmas penas incorre quem insere ou faz inserir:\nI – na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório;\nII – na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita;\nIII – em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado.\n§ 4º Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3º, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços.", "fonte": "Código Penal, art. 297, §§ 3º e 4º — Planalto", "consultadoEm": "2026-11-09" },
+          { "tipo": "p", "texto": "Os §§ 3º e 4º tratam de falsidades em documentos ligados à **previdência social**: inserir pessoa que não é segurado obrigatório, colocar declaração falsa na Carteira de Trabalho ou em documento contábil, ou **omitir** dados do segurado, remuneração ou vigência do contrato." },
+          { "tipo": "complementar", "texto": "Falsificar ou alterar o documento (falsidade **material**, art. 297) é diferente de inserir informação falsa num documento verdadeiro na forma (falsidade **ideológica**, art. 299, estudada no Capítulo 2). Guarde a ideia: no art. 297, o defeito está na **forma** do documento." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Art. 293, V", "texto": "Uma pessoa altera uma guia de recolhimento de custas já paga, mudando o valor, para usá-la em outro processo. Trata-se de documento relativo à arrecadação de rendas públicas." },
+      { "tipo": "exemplo", "titulo": "Art. 293, § 4º", "texto": "Alguém recebe, de boa-fé, um passe de transporte municipal falsificado. Ao descobrir a falsidade, continua usando o passe. Responde pelo § 4º (detenção de 6 meses a 2 anos, ou multa)." },
+      { "tipo": "exemplo", "titulo": "Art. 294", "texto": "É encontrada na casa de alguém uma matriz feita especialmente para imprimir selos de controle tributário falsos. Possuir ou guardar esse objeto já é crime, mesmo que nenhum selo tenha sido impresso." },
+      { "tipo": "exemplo", "titulo": "Art. 296, § 1º, III", "texto": "Uma empresa usa, sem autorização, o logotipo do Tribunal em panfletos para parecer um serviço oficial. Faz uso indevido de símbolo identificador de órgão da Administração Pública." },
+      { "tipo": "exemplo", "titulo": "Art. 297, § 1º", "texto": "Um servidor do cartório, aproveitando o acesso ao sistema que o cargo lhe dá, emite uma certidão com conteúdo forjado e assinatura falsa. Pena do art. 297 aumentada de um sexto." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Identificando o artigo",
+        "pergunta": "Uma pessoa altera a data de validade de um alvará judicial verdadeiro. Qual o enquadramento: art. 293, 296 ou 297?",
+        "passos": ["Pergunte: o objeto é um papel público da lista do art. 293, um selo/sinal (art. 296) ou um documento público em geral (art. 297)?", "Alvará judicial é documento público (produzido por funcionário público no exercício da função).", "O verbo é “alterar documento público verdadeiro” — está no caput do art. 297.", "Observação: o art. 293, V, menciona “alvará” relativo a arrecadação de rendas públicas ou a depósito/caução de responsabilidade do poder público. Um alvará judicial comum (por exemplo, de soltura) não tem essa natureza."],
+        "resposta": "Art. 297 (alterar documento público verdadeiro)."
+      },
+      {
+        "titulo": "Exemplo 2 — Calculando o aumento de pena",
+        "pergunta": "Se um funcionário público, prevalecendo-se do cargo, comete o crime do art. 297 e o juiz fixa a pena-base em 3 anos, de quanto será o aumento do § 1º?",
+        "passos": ["Aumento de sexta parte = 1/6.", "3 anos = 36 meses.", "36 ÷ 6 = 6 meses.", "Pena: 36 + 6 = 42 meses = 3 anos e 6 meses."],
+        "resposta": "Aumento de 6 meses (pena de 3 anos e 6 meses)."
+      },
+      {
+        "titulo": "Exemplo 3 — Boa-fé no art. 293",
+        "pergunta": "Quem recebe de boa-fé um selo tributário falsificado comete crime?",
+        "passos": ["Receber de boa-fé não é crime: a pessoa não sabia da falsidade.", "O § 4º só pune quem, **depois de conhecer** a falsidade, **usa ou restitui à circulação** o papel.", "Nesse caso, a pena é detenção de 6 meses a 2 anos, ou multa."],
+        "resposta": "Não apenas por receber; só se usar ou repassar depois de saber da falsidade (§ 4º)."
+      },
+      {
+        "titulo": "Exemplo 4 — Testamento particular",
+        "pergunta": "Falsificar a assinatura do testador num testamento particular é crime de falsificação de documento particular?",
+        "passos": ["Testamento particular é documento feito por particular.", "Mas o art. 297, § 2º, o **equipara a documento público** para os efeitos penais.", "Logo, aplica-se o art. 297 (reclusão de 2 a 6 anos e multa)."],
+        "resposta": "Não: é falsificação de documento público (art. 297, por equiparação)."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de Direito Penal para cargos de nível médio. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Predominam questões de **literalidade**: “De acordo com o Código Penal...”, com a troca de um verbo, de um objeto ou da pena.",
+        "Penas são frequentemente trocadas entre artigos parecidos (293: 2 a 8 anos; 296 e 297: 2 a 6 anos; 294: 1 a 3 anos; 293, § 2º: 1 a 4 anos).",
+        "A lista de equiparados a documento público (art. 297, § 2º) e a causa de aumento para funcionário público (arts. 295, 296, § 2º, e 297, § 1º) são muito cobradas.",
+        "Podem aparecer casos práticos curtos pedindo o enquadramento correto da conduta.",
+        "Atenção às conjunções: “reclusão **e** multa” (cumulativas) × “detenção **ou** multa” (alternativas)."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Confundir moeda falsa (art. 289, fora do edital) com falsificação de papéis públicos (art. 293).", "correcao": "O art. 293, II, fala de papel de crédito público “que não seja moeda de curso legal”." },
+      { "erro": "Achar que o aumento para funcionário público vale sempre.", "correcao": "Exige que ele cometa o crime prevalecendo-se do cargo." },
+      { "erro": "Trocar as penas dos arts. 293, 294, 296 e 297.", "correcao": "293: 2 a 8; 294: 1 a 3; 296: 2 a 6; 297: 2 a 6 (todas reclusão e multa)." },
+      { "erro": "Achar que testamento particular é documento particular para fins penais.", "correcao": "Está equiparado a documento público (art. 297, § 2º)." },
+      { "erro": "Achar que quem recebe de boa-fé papel falsificado sempre comete crime.", "correcao": "Só se usar ou restituir à circulação depois de conhecer a falsidade (art. 293, § 4º)." },
+      { "erro": "Achar que só selo falso gera crime no art. 296.", "correcao": "Usar indevidamente selo ou sinal verdadeiro, em prejuízo de outrem ou proveito próprio ou alheio, também é crime (§ 1º, II)." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Artigo", "Crime", "Pena"],
+      "linhas": [
+        ["293, caput e § 1º", "Falsificação de papéis públicos (selo tributário, guias, alvarás de arrecadação, vale postal, bilhetes de transporte público...) e uso/guarda/posse", "Reclusão 2 a 8 anos e multa"],
+        ["293, §§ 2º e 3º", "Suprimir carimbo de inutilização de papel legítimo; usar depois de alterado", "Reclusão 1 a 4 anos e multa"],
+        ["293, § 4º", "Recebeu de boa-fé e, ciente da falsidade, usa ou restitui", "Detenção 6 meses a 2 anos ou multa"],
+        ["294", "Petrechos: fabricar, adquirir, fornecer, possuir, guardar", "Reclusão 1 a 3 anos e multa"],
+        ["295", "Funcionário que se prevalece do cargo (arts. 293 e 294)", "Aumento de 1/6"],
+        ["296", "Selo ou sinal público; uso do falso; uso indevido do verdadeiro; símbolos da Administração", "Reclusão 2 a 6 anos e multa (+1/6 funcionário)"],
+        ["297", "Falsificar ou alterar documento público; previdência (§§ 3º e 4º)", "Reclusão 2 a 6 anos e multa (+1/6 funcionário)"],
+        ["297, § 2º", "Equiparados: paraestatal, título ao portador/endosso, ações, livros mercantis, testamento particular", "—"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Fé pública: arts. 293 a 297",
+      "filhos": [
+        { "rotulo": "Noções", "filhos": [{ "rotulo": "Verbo núcleo" }, { "rotulo": "Reclusão × detenção" }, { "rotulo": "e multa × ou multa" }] },
+        { "rotulo": "293: papéis públicos", "filhos": [{ "rotulo": "Reclusão 2 a 8 + multa" }, { "rotulo": "§ 2º: apagar carimbo (1 a 4)" }, { "rotulo": "§ 4º: boa-fé (detenção ou multa)" }] },
+        { "rotulo": "294: petrechos", "filhos": [{ "rotulo": "5 verbos" }, { "rotulo": "Reclusão 1 a 3 + multa" }] },
+        { "rotulo": "295: funcionário", "filhos": [{ "rotulo": "Prevalecendo-se do cargo" }, { "rotulo": "+ 1/6" }] },
+        { "rotulo": "296: selo ou sinal", "filhos": [{ "rotulo": "Reclusão 2 a 6 + multa" }, { "rotulo": "Uso indevido do verdadeiro" }, { "rotulo": "Logotipos da Administração" }] },
+        { "rotulo": "297: documento público", "filhos": [{ "rotulo": "Falsificar ou alterar" }, { "rotulo": "Reclusão 2 a 6 + multa" }, { "rotulo": "§ 2º: 5 equiparados" }, { "rotulo": "§§ 3º e 4º: previdência" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-PEN-C01-01", "tipo": "associacao", "enunciado": "Associe cada crime à pena prevista no caput.", "opcoes": ["Reclusão de 2 a 8 anos e multa", "Reclusão de 1 a 3 anos e multa", "Reclusão de 2 a 6 anos e multa"], "itens": [
+        { "texto": "Art. 293 — falsificação de papéis públicos", "resposta": "Reclusão de 2 a 8 anos e multa" },
+        { "texto": "Art. 294 — petrechos de falsificação", "resposta": "Reclusão de 1 a 3 anos e multa" },
+        { "texto": "Art. 296 — falsificação do selo ou sinal público", "resposta": "Reclusão de 2 a 6 anos e multa" },
+        { "texto": "Art. 297 — falsificação de documento público", "resposta": "Reclusão de 2 a 6 anos e multa" }
+      ], "explicacao": "293: 2 a 8; 294: 1 a 3; 296 e 297: 2 a 6 — todas de reclusão, cumuladas com multa." },
+      { "id": "EX-PEN-C01-02", "tipo": "certo-errado", "enunciado": "O aumento de pena de sexta parte para o funcionário público se aplica sempre que o autor do crime for funcionário público, ainda que não se aproveite do cargo.", "correta": false, "explicacao": "Errado. É preciso que ele cometa o crime prevalecendo-se do cargo (arts. 295, 296, § 2º, e 297, § 1º)." },
+      { "id": "EX-PEN-C01-03", "tipo": "multipla", "enunciado": "Qual destes NÃO está equiparado a documento público pelo art. 297, § 2º?", "alternativas": ["Testamento particular", "Livros mercantis", "Ações de sociedade comercial", "Contrato particular de locação", "Título transmissível por endosso"], "correta": 3, "explicacao": "O § 2º equipara: documento de entidade paraestatal, título ao portador ou transmissível por endosso, ações de sociedade comercial, livros mercantis e testamento particular. Contrato de locação não está na lista." },
+      { "id": "EX-PEN-C01-04", "tipo": "certo-errado", "enunciado": "Possuir objeto especialmente destinado à falsificação de selos de controle tributário é crime, ainda que nenhum selo tenha sido falsificado.", "correta": true, "explicacao": "Certo. O art. 294 pune fabricar, adquirir, fornecer, possuir ou guardar o objeto especialmente destinado à falsificação dos papéis do art. 293." },
+      { "id": "EX-PEN-C01-05", "tipo": "lacuna", "enunciado": "Quem recebe de boa-fé papel público falsificado e, [1] de conhecer a falsidade, o usa ou restitui à circulação, incorre na pena de [2].", "lacunas": [
+        { "opcoes": ["depois", "antes"], "resposta": "depois" },
+        { "opcoes": ["detenção, de seis meses a dois anos, ou multa", "reclusão, de dois a oito anos, e multa"], "resposta": "detenção, de seis meses a dois anos, ou multa" }
+      ], "explicacao": "Art. 293, § 4º." },
+      { "id": "EX-PEN-C01-06", "tipo": "multipla", "enunciado": "Usar indevidamente um selo público VERDADEIRO, em proveito próprio, é:", "alternativas": ["fato atípico, pois o selo é verdadeiro", "crime do art. 296, § 1º, II", "crime de moeda falsa", "crime do art. 294", "infração apenas administrativa"], "correta": 1, "explicacao": "Art. 296, § 1º, II: quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio." },
+      { "id": "EX-PEN-C01-07", "tipo": "associacao", "enunciado": "Associe cada termo ao seu significado.", "opcoes": ["Verbo núcleo", "Causa de aumento", "Pena cumulativa", "Pena alternativa"], "itens": [
+        { "texto": "“Falsificar”, “alterar”, “guardar”", "resposta": "Verbo núcleo" },
+        { "texto": "“Aumenta-se a pena de sexta parte”", "resposta": "Causa de aumento" },
+        { "texto": "“Reclusão ... e multa”", "resposta": "Pena cumulativa" },
+        { "texto": "“Detenção ... ou multa”", "resposta": "Pena alternativa" }
+      ], "explicacao": "O verbo descreve a conduta; a causa de aumento eleva a pena em fração; “e multa” soma as penas; “ou multa” permite aplicar uma ou outra." },
+      { "id": "EX-PEN-C01-08", "tipo": "certo-errado", "enunciado": "Suprimir o carimbo de inutilização de um papel público legítimo, para torná-lo novamente utilizável, é punido com reclusão de um a quatro anos e multa.", "correta": true, "explicacao": "Certo. Art. 293, § 2º." },
+      { "id": "EX-PEN-C01-09", "tipo": "resposta-curta", "enunciado": "Explique, com suas palavras, a diferença entre “falsificar” e “alterar” um documento público, dando um exemplo de cada.", "modelo": "Falsificar é criar um documento falso, total ou parcialmente (ex.: produzir uma certidão que nunca foi emitida). Alterar é modificar um documento verdadeiro (ex.: mudar a data ou o valor de um alvará verdadeiro). As duas condutas estão no art. 297.", "criterios": ["Expliquei que falsificar é criar algo falso.", "Expliquei que alterar é modificar algo verdadeiro.", "Dei um exemplo correto de cada.", "Indiquei o art. 297."] }
+    ],
+    "questoesEstiloVunesp": ["Q-PEN-0001", "Q-PEN-0002", "Q-PEN-0003", "Q-PEN-0004", "Q-PEN-0005", "Q-PEN-0006", "Q-PEN-0007", "Q-PEN-0008", "Q-PEN-0009", "Q-PEN-0010"],
+    "resumo": [
+      "Os arts. 293 a 297 protegem a **fé pública**: a confiança em papéis, selos e documentos oficiais.",
+      "**Art. 293:** falsificar (fabricar ou alterar) papéis públicos — reclusão de 2 a 8 anos e multa; mesma pena para quem usa, guarda, possui ou detém (§ 1º).",
+      "**Art. 293, §§ 2º e 3º:** apagar carimbo de inutilização de papel legítimo para reutilizá-lo, ou usá-lo assim alterado — reclusão de 1 a 4 anos e multa.",
+      "**Art. 293, § 4º:** recebeu de boa-fé e, depois de saber, usa ou repassa — detenção de 6 meses a 2 anos ou multa.",
+      "**Art. 294:** petrechos (fabricar, adquirir, fornecer, possuir, guardar) — reclusão de 1 a 3 anos e multa.",
+      "**Art. 295 (e 296, § 2º; 297, § 1º):** funcionário público que se prevalece do cargo — pena aumentada de 1/6.",
+      "**Art. 296:** selo ou sinal público — reclusão de 2 a 6 anos e multa; inclui o uso indevido do selo verdadeiro e de símbolos da Administração.",
+      "**Art. 297:** falsificar ou alterar documento público — reclusão de 2 a 6 anos e multa; equiparados: paraestatal, título ao portador ou por endosso, ações, livros mercantis e testamento particular."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Qual bem jurídico os arts. 293 a 297 protegem?", "resposta": "A fé pública." },
+      { "pergunta": "Pena do art. 293, caput?", "resposta": "Reclusão de 2 a 8 anos e multa." },
+      { "pergunta": "Pena do art. 294 (petrechos)?", "resposta": "Reclusão de 1 a 3 anos e multa." },
+      { "pergunta": "Qual o aumento para o funcionário que se prevalece do cargo?", "resposta": "Sexta parte (1/6)." },
+      { "pergunta": "Testamento particular é documento público para fins penais?", "resposta": "Sim, por equiparação (art. 297, § 2º)." },
+      { "pergunta": "Pena dos arts. 296 e 297?", "resposta": "Reclusão de 2 a 6 anos e multa." },
+      { "pergunta": "Usar indevidamente selo verdadeiro é crime?", "resposta": "Sim, art. 296, § 1º, II." },
+      { "pergunta": "Moeda falsa está no edital?", "resposta": "Não (arts. 289 a 292 ficam fora)." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Tabela das penas",
+      "instrucoes": [
+        "Monte, à mão, uma tabela com três colunas: artigo, verbo(s) núcleo(s) e pena. Preencha para os arts. 293 (caput e §§ 1º a 4º), 294, 296 e 297.",
+        "Destaque com uma cor as penas de reclusão e com outra a pena de detenção (§ 4º do art. 293).",
+        "Escreva de memória os cinco equiparados a documento público (art. 297, § 2º) e confira.",
+        "Crie dois casos práticos curtos (como os da seção 8) e indique o artigo aplicável a cada um.",
+        "Leia em voz alta o caput dos arts. 296 e 297, duas vezes."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue dizer, sem consultar, a pena de cada artigo e os cinco equiparados do art. 297, § 2º.",
+      "checklist": [
+        "Sei o que é tipo penal, verbo núcleo e causa de aumento.",
+        "Diferencio reclusão de detenção e pena cumulativa de alternativa.",
+        "Conheço as condutas e as penas do art. 293 (caput e §§ 1º a 4º).",
+        "Sei os cinco verbos e a pena do art. 294.",
+        "Sei quando se aplica o aumento de 1/6 para funcionário público.",
+        "Conheço as condutas do art. 296, inclusive o uso indevido de selo verdadeiro.",
+        "Sei os cinco equiparados a documento público.",
+        "Sei que moeda falsa não está no edital."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "questoes": ["Q-PEN-0011", "Q-PEN-0012", "Q-PEN-0013", "Q-PEN-0014", "Q-PEN-0015", "Q-PEN-0016"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

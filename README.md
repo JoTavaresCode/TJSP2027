@@ -20,7 +20,7 @@ No Edge ou no Chrome, com a plataforma aberta pelo inicializador, é possível i
 |---|---|
 | 1. Arquitetura | ✅ Concluído e validado ([validação](docs/05-validacao-da-arquitetura.md)) |
 | 2. Plataforma | ✅ Concluído e testado ([relatório](docs/06-relatorio-passo-2.md)) |
-| 3. Conteúdo | ⏳ Em andamento: 12 de 80 apostilas publicadas, 200 questões autorais ([parte 1](docs/07-relatorio-passo-3a.md) · [parte 2](docs/08-relatorio-passo-3b.md) · [parte 3](docs/09-relatorio-passo-3c.md)) |
+| 3. Conteúdo | ⏳ Em andamento: 16 de 80 apostilas publicadas, 264 questões autorais ([parte 1](docs/07-relatorio-passo-3a.md) · [parte 2](docs/08-relatorio-passo-3b.md) · [parte 3](docs/09-relatorio-passo-3c.md)) |
 | 4. Redação e simulados | Pendente |
 | 5. Testes finais | Pendente |
 

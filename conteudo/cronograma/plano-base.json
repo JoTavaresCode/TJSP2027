@@ -1,0 +1,136 @@
+{
+  "versao": "1.0.0",
+  "inicio": "2026-11-02",
+  "fim": "2027-03-12",
+  "minutosPorSessao": 120,
+  "etapas": [
+    { "id": "revisao", "nome": "Revisão do conteúdo anterior", "minutos": 10 },
+    { "id": "novo", "nome": "Conteúdo novo", "minutos": 55 },
+    { "id": "exemplos", "nome": "Exemplos resolvidos e anotações", "minutos": 30 },
+    { "id": "questoes", "nome": "Questões", "minutos": 20 },
+    { "id": "registro", "nome": "Registro de erros e dúvidas", "minutos": 5 }
+  ],
+  "feriados": [
+    { "data": "2026-11-02", "nome": "Finados", "descanso": false },
+    { "data": "2026-11-20", "nome": "Dia Nacional de Zumbi e da Consciência Negra", "descanso": false },
+    { "data": "2026-12-25", "nome": "Natal", "descanso": true },
+    { "data": "2027-01-01", "nome": "Confraternização Universal", "descanso": true },
+    { "data": "2027-02-08", "nome": "Carnaval (ponto facultativo)", "descanso": false },
+    { "data": "2027-02-09", "nome": "Carnaval (ponto facultativo)", "descanso": false }
+  ],
+  "sessoes": [
+    { "id": "S001", "data": "2026-11-02", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Compreensão e interpretação de textos", "capitulos": ["POR-C01"], "opcional": true },
+    { "id": "S002", "data": "2026-11-03", "tipo": "conteudo", "disciplina": "matematica", "titulo": "Operações com números reais, MMC e MDC", "capitulos": ["MAT-C01"] },
+    { "id": "S003", "data": "2026-11-04", "tipo": "conteudo", "disciplina": "constitucional", "titulo": "Introdução e direitos individuais e coletivos (art. 5º, parte 1)", "capitulos": ["CON-C01"] },
+    { "id": "S004", "data": "2026-11-05", "tipo": "conteudo", "disciplina": "informatica", "titulo": "Windows", "capitulos": ["INF-C01"] },
+    { "id": "S005", "data": "2026-11-06", "tipo": "redacao", "disciplina": "redacao", "titulo": "O que é o texto dissertativo-argumentativo; estrutura", "capitulos": ["RED-C01"] },
+
+    { "id": "S006", "data": "2026-11-09", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Informações literais e inferências", "capitulos": ["POR-C02"] },
+    { "id": "S007", "data": "2026-11-10", "tipo": "conteudo", "disciplina": "matematica", "titulo": "Razão, proporção e porcentagem", "capitulos": ["MAT-C02"] },
+    { "id": "S008", "data": "2026-11-11", "tipo": "conteudo", "disciplina": "penal", "titulo": "Noções de Direito Penal e arts. 293 a 297", "capitulos": ["PEN-C01"] },
+    { "id": "S009", "data": "2026-11-12", "tipo": "conteudo", "disciplina": "raciocinio-logico", "titulo": "Estruturas lógicas: proposições e conectivos", "capitulos": ["RL-C01"] },
+    { "id": "S010", "data": "2026-11-13", "tipo": "redacao", "disciplina": "redacao", "titulo": "Tema, problema e tese", "capitulos": ["RED-C02", "RED-C03", "RED-C04"] },
+
+    { "id": "S011", "data": "2026-11-16", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Ponto de vista do autor", "capitulos": ["POR-C03"] },
+    { "id": "S012", "data": "2026-11-17", "tipo": "conteudo", "disciplina": "matematica", "titulo": "Regra de três simples e composta; médias", "capitulos": ["MAT-C03"] },
+    { "id": "S013", "data": "2026-11-18", "tipo": "conteudo", "disciplina": "penal", "titulo": "Arts. 298 a 305", "capitulos": ["PEN-C02"] },
+    { "id": "S014", "data": "2026-11-19", "tipo": "conteudo", "disciplina": "informatica", "titulo": "Word", "capitulos": ["INF-C02"] },
+    { "id": "S015", "data": "2026-11-20", "tipo": "redacao", "disciplina": "redacao", "titulo": "Introdução", "capitulos": ["RED-C05"], "opcional": true },
+
+    { "id": "S016", "data": "2026-11-23", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Estruturação do texto e coesão", "capitulos": ["POR-C04"] },
+    { "id": "S017", "data": "2026-11-24", "tipo": "conteudo", "disciplina": "matematica", "titulo": "Juros simples e equação do 1º grau", "capitulos": ["MAT-C04"] },
+    { "id": "S018", "data": "2026-11-25", "tipo": "conteudo", "disciplina": "processo-penal", "titulo": "Sujeitos do processo (arts. 251 a 258, 261 a 267, 274)", "capitulos": ["CPP-C01"] },
+    { "id": "S019", "data": "2026-11-26", "tipo": "conteudo", "disciplina": "informatica", "titulo": "Excel", "capitulos": ["INF-C03"] },
+    { "id": "S020", "data": "2026-11-27", "tipo": "redacao", "disciplina": "redacao", "titulo": "Desenvolvimento e repertório", "capitulos": ["RED-C06", "RED-C07"] },
+
+    { "id": "S021", "data": "2026-11-30", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Significação contextual, sinônimos, antônimos, sentido próprio e figurado", "capitulos": ["POR-C05"] },
+    { "id": "S022", "data": "2026-12-01", "tipo": "conteudo", "disciplina": "matematica", "titulo": "Tabelas, gráficos e sistemas de medidas", "capitulos": ["MAT-C05"] },
+    { "id": "S023", "data": "2026-12-02", "tipo": "conteudo", "disciplina": "processo-penal", "titulo": "Citações e intimações (arts. 351 a 372)", "capitulos": ["CPP-C02"] },
+    { "id": "S024", "data": "2026-12-03", "tipo": "conteudo", "disciplina": "raciocinio-logico", "titulo": "Argumentação e diagramas lógicos", "capitulos": ["RL-C02"] },
+    { "id": "S025", "data": "2026-12-04", "tipo": "redacao", "disciplina": "redacao", "titulo": "Conclusão e primeiro texto completo", "capitulos": ["RED-C08"] },
+
+    { "id": "S026", "data": "2026-12-07", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Classes de palavras I", "capitulos": ["POR-C06"] },
+    { "id": "S027", "data": "2026-12-08", "tipo": "conteudo", "disciplina": "matematica", "titulo": "Geometria", "capitulos": ["MAT-C06"] },
+    { "id": "S028", "data": "2026-12-09", "tipo": "conteudo", "disciplina": "processo-penal", "titulo": "Procedimento comum (394 a 405) e sumário (531 a 538)", "capitulos": ["CPP-C03"] },
+    { "id": "S029", "data": "2026-12-10", "tipo": "conteudo", "disciplina": "informatica", "titulo": "Internet e correio eletrônico", "capitulos": ["INF-C04"] },
+    { "id": "S030", "data": "2026-12-11", "tipo": "redacao", "disciplina": "redacao", "titulo": "Correção e reescrita; repetições e erros gramaticais", "capitulos": ["RED-C10", "RED-C13"] },
+
+    { "id": "S031", "data": "2026-12-14", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Classes de palavras II", "capitulos": ["POR-C07"] },
+    { "id": "S032", "data": "2026-12-15", "tipo": "conteudo", "disciplina": "penal", "titulo": "Arts. 307, 308, 311-A e 312 a 313-B", "capitulos": ["PEN-C03"] },
+    { "id": "S033", "data": "2026-12-16", "tipo": "conteudo", "disciplina": "processo-penal", "titulo": "Tribunal do Júri (arts. 406 a 497)", "capitulos": ["CPP-C04"] },
+    { "id": "S034", "data": "2026-12-17", "tipo": "conteudo", "disciplina": "raciocinio-logico", "titulo": "Sequências", "capitulos": ["RL-C03"] },
+    { "id": "S035", "data": "2026-12-18", "tipo": "redacao", "disciplina": "redacao", "titulo": "Texto completo cronometrado; controle de linhas", "capitulos": ["RED-C14", "RED-C15"] },
+
+    { "id": "S036", "data": "2026-12-21", "tipo": "conteudo", "disciplina": "processo-penal", "titulo": "Restauração de autos; recursos em geral e RESE", "capitulos": ["CPP-C05"] },
+    { "id": "S037", "data": "2026-12-22", "tipo": "conteudo", "disciplina": "processo-penal", "titulo": "Lei 9.099/95: Juizados Especiais Criminais", "capitulos": ["CPP-C07"] },
+    { "id": "S038", "data": "2026-12-23", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Concordância verbal", "capitulos": ["POR-C08"] },
+    { "id": "S039", "data": "2026-12-24", "tipo": "conteudo", "disciplina": "informatica", "titulo": "Teams, OneDrive, SharePoint e OneNote", "capitulos": ["INF-C05"] },
+    { "id": "S040", "data": "2026-12-25", "tipo": "descanso", "disciplina": null, "titulo": "Natal — descanso", "capitulos": [] },
+
+    { "id": "S041", "data": "2026-12-28", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Introdução; impedimento, suspeição e auxiliares (arts. 144 a 155)", "capitulos": ["CPC-C01"] },
+    { "id": "S042", "data": "2026-12-29", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Atos processuais: forma, tempo e lugar (arts. 188 a 217)", "capitulos": ["CPC-C02"] },
+    { "id": "S043", "data": "2026-12-30", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Concordância nominal", "capitulos": ["POR-C09"] },
+    { "id": "S044", "data": "2026-12-31", "tipo": "conteudo", "disciplina": "matematica", "titulo": "Equação do 2º grau, sistemas e situações-problema", "capitulos": ["MAT-C07"] },
+    { "id": "S045", "data": "2027-01-01", "tipo": "descanso", "disciplina": null, "titulo": "Confraternização Universal — descanso", "capitulos": [] },
+
+    { "id": "S046", "data": "2027-01-04", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Prazos e comunicação dos atos (arts. 218 a 275)", "capitulos": ["CPC-C03"] },
+    { "id": "S047", "data": "2027-01-05", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Procedimento comum I (arts. 318 a 368)", "capitulos": ["CPC-C04"] },
+    { "id": "S048", "data": "2027-01-06", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Lei 9.099/95 (arts. 3º a 19) e Lei 12.153/09", "capitulos": ["CPC-C09"] },
+    { "id": "S049", "data": "2027-01-07", "tipo": "conteudo", "disciplina": "penal", "titulo": "Arts. 314 a 317 e 319 a 327", "capitulos": ["PEN-C04"] },
+    { "id": "S050", "data": "2027-01-08", "tipo": "redacao", "disciplina": "redacao", "titulo": "Argumentação, conectivos, coesão e coerência", "capitulos": ["RED-C09", "RED-C11", "RED-C12"] },
+
+    { "id": "S051", "data": "2027-01-11", "tipo": "conteudo", "disciplina": "constitucional", "titulo": "Art. 5º (parte 2)", "capitulos": ["CON-C02"] },
+    { "id": "S052", "data": "2027-01-12", "tipo": "conteudo", "disciplina": "constitucional", "titulo": "Direitos sociais e nacionalidade", "capitulos": ["CON-C03"] },
+    { "id": "S053", "data": "2027-01-13", "tipo": "conteudo", "disciplina": "constitucional", "titulo": "Administração Pública (arts. 37 e 38)", "capitulos": ["CON-C04"] },
+    { "id": "S054", "data": "2027-01-14", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Regência verbal e nominal", "capitulos": ["POR-C10"] },
+    { "id": "S055", "data": "2027-01-15", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Procedimento comum II: provas, sentença e coisa julgada (arts. 369 a 508)", "capitulos": ["CPC-C05"] },
+
+    { "id": "S056", "data": "2027-01-18", "tipo": "conteudo", "disciplina": "constitucional", "titulo": "Servidores públicos (arts. 39 a 41) e art. 92", "capitulos": ["CON-C05"] },
+    { "id": "S057", "data": "2027-01-19", "tipo": "conteudo", "disciplina": "administrativo", "titulo": "Lei 10.261/68, arts. 1º a 86", "capitulos": ["ADM-C01"] },
+    { "id": "S058", "data": "2027-01-20", "tipo": "conteudo", "disciplina": "administrativo", "titulo": "Lei 8.429/92 — improbidade administrativa", "capitulos": ["ADM-C02"] },
+    { "id": "S059", "data": "2027-01-21", "tipo": "conteudo", "disciplina": "penal", "titulo": "Arts. 328 a 333, 336 e 337", "capitulos": ["PEN-C05"] },
+    { "id": "S060", "data": "2027-01-22", "tipo": "redacao", "disciplina": "redacao", "titulo": "Texto completo", "capitulos": [] },
+
+    { "id": "S061", "data": "2027-01-25", "tipo": "conteudo", "disciplina": "legislacao-tjsp", "titulo": "Regimento Interno do TJSP", "capitulos": ["LEG-C01"] },
+    { "id": "S062", "data": "2027-01-26", "tipo": "conteudo", "disciplina": "administrativo", "titulo": "Lei 10.261/68, arts. 171 a 175 e 239 a 323", "capitulos": ["ADM-C03"] },
+    { "id": "S063", "data": "2027-01-27", "tipo": "conteudo", "disciplina": "legislacao-tjsp", "titulo": "Res. 850/2021 (teletrabalho) e Res. 963/2025 (eproc)", "capitulos": ["LEG-C02"] },
+    { "id": "S064", "data": "2027-01-28", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Colocação pronominal", "capitulos": ["POR-C11"] },
+    { "id": "S065", "data": "2027-01-29", "tipo": "conteudo", "disciplina": "processo-penal", "titulo": "Recursos: da apelação ao habeas corpus (arts. 593 a 667)", "capitulos": ["CPP-C06"] },
+
+    { "id": "S066", "data": "2027-02-01", "tipo": "conteudo", "disciplina": "legislacao-tjsp", "titulo": "Normas da Corregedoria (NSCGJ)", "capitulos": ["LEG-C03"] },
+    { "id": "S067", "data": "2027-02-02", "tipo": "conteudo", "disciplina": "legislacao-tjsp", "titulo": "LC 1.111/2010 — cargos e carreiras", "capitulos": ["LEG-C04"] },
+    { "id": "S068", "data": "2027-02-03", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Crase", "capitulos": ["POR-C12"] },
+    { "id": "S069", "data": "2027-02-04", "tipo": "conteudo", "disciplina": "penal", "titulo": "Arts. 339 a 347, 357 e 359", "capitulos": ["PEN-C06"] },
+    { "id": "S070", "data": "2027-02-05", "tipo": "redacao", "disciplina": "redacao", "titulo": "Correção pelos critérios do edital", "capitulos": ["RED-C13"] },
+
+    { "id": "S071", "data": "2027-02-08", "tipo": "conteudo", "disciplina": "portugues", "titulo": "Pontuação", "capitulos": ["POR-C13"], "opcional": true },
+    { "id": "S072", "data": "2027-02-09", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Tutela provisória (arts. 294 a 311)", "capitulos": ["CPC-C06"], "opcional": true },
+    { "id": "S073", "data": "2027-02-10", "tipo": "conteudo", "disciplina": "raciocinio-logico", "titulo": "Relações arbitrárias (associação lógica) e revisão de RL", "capitulos": ["RL-C04"] },
+    { "id": "S074", "data": "2027-02-11", "tipo": "conteudo", "disciplina": "atualidades", "titulo": "Atualidades (método e caderno) e Estatuto da Pessoa com Deficiência", "capitulos": ["ATU-C01", "ATU-C02"] },
+    { "id": "S075", "data": "2027-02-12", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Liquidação e cumprimento de sentença (arts. 509 a 538)", "capitulos": ["CPC-C07"] },
+
+    { "id": "S076", "data": "2027-02-15", "tipo": "revisao", "disciplina": "penal", "titulo": "Penal: revisão e questões", "capitulos": [] },
+    { "id": "S077", "data": "2027-02-16", "tipo": "revisao", "disciplina": "processo-penal", "titulo": "Processo Penal: revisão e questões", "capitulos": [] },
+    { "id": "S078", "data": "2027-02-17", "tipo": "conteudo", "disciplina": "processo-civil", "titulo": "Recursos (arts. 994 a 1026) e revisão de Processo Civil", "capitulos": ["CPC-C08"] },
+    { "id": "S079", "data": "2027-02-18", "tipo": "revisao", "disciplina": "constitucional", "titulo": "Constitucional e Administrativo: revisão e questões", "capitulos": [] },
+    { "id": "S080", "data": "2027-02-19", "tipo": "redacao", "disciplina": "redacao", "titulo": "Simulado de redação", "capitulos": [] },
+
+    { "id": "S081", "data": "2027-02-22", "tipo": "simulado", "disciplina": null, "titulo": "Simulado objetivo parcial (35 questões)", "capitulos": [] },
+    { "id": "S082", "data": "2027-02-23", "tipo": "revisao", "disciplina": null, "titulo": "Correção e caderno de erros", "capitulos": [] },
+    { "id": "S083", "data": "2027-02-24", "tipo": "revisao", "disciplina": "portugues", "titulo": "Português: pontos fracos", "capitulos": [] },
+    { "id": "S084", "data": "2027-02-25", "tipo": "revisao", "disciplina": null, "titulo": "Direito: pontos fracos", "capitulos": [] },
+    { "id": "S085", "data": "2027-02-26", "tipo": "redacao", "disciplina": "redacao", "titulo": "Redação cronometrada", "capitulos": [] },
+
+    { "id": "S086", "data": "2027-03-01", "tipo": "simulado", "disciplina": null, "titulo": "Simulado completo (70 questões)", "capitulos": [] },
+    { "id": "S087", "data": "2027-03-02", "tipo": "revisao", "disciplina": null, "titulo": "Correção detalhada do simulado", "capitulos": [] },
+    { "id": "S088", "data": "2027-03-03", "tipo": "simulado", "disciplina": null, "titulo": "Simulado completo (70 questões)", "capitulos": [] },
+    { "id": "S089", "data": "2027-03-04", "tipo": "revisao", "disciplina": null, "titulo": "Correção detalhada do simulado", "capitulos": [] },
+    { "id": "S090", "data": "2027-03-05", "tipo": "redacao", "disciplina": "redacao", "titulo": "Redação e revisão de erros", "capitulos": [] },
+
+    { "id": "S091", "data": "2027-03-08", "tipo": "revisao", "disciplina": "portugues", "titulo": "Revisão: Português", "capitulos": [] },
+    { "id": "S092", "data": "2027-03-09", "tipo": "revisao", "disciplina": null, "titulo": "Revisão: Penal e Processos", "capitulos": [] },
+    { "id": "S093", "data": "2027-03-10", "tipo": "revisao", "disciplina": null, "titulo": "Revisão: Constitucional, Administrativo e Legislação TJSP", "capitulos": [] },
+    { "id": "S094", "data": "2027-03-11", "tipo": "revisao", "disciplina": null, "titulo": "Revisão: Informática, Matemática e Raciocínio Lógico", "capitulos": [] },
+    { "id": "S095", "data": "2027-03-12", "tipo": "revisao", "disciplina": null, "titulo": "Revisão leve e preparação para a prova", "capitulos": [] }
+  ]
+}

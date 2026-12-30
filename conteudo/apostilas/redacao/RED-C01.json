@@ -1,0 +1,297 @@
+{
+  "id": "RED-C01",
+  "disciplina": "redacao",
+  "numero": 1,
+  "titulo": "O que é uma redação dissertativo-argumentativa",
+  "topicosEdital": ["RED-T01"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-10-30",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Textos de exemplo, exercícios e questões criados para fins didáticos. As regras citadas foram extraídas do Edital de Abertura nº 02/2026.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Cap. IX, item 1.2, e Cap. XI, itens 4 a 10 (prova discursiva: tipo de texto, critérios de avaliação, nota zero e orientações).",
+    "As regras de nota zero, penalizações e limites de linhas são aprofundadas no Capítulo 14 de Redação (RED-C14)."
+  ],
+  "textos": [
+    {
+      "id": "TXT-RED-C01-01",
+      "titulo": "Ler com atenção em tempos de excesso",
+      "genero": "Texto dissertativo-argumentativo (exemplo para análise)",
+      "autoria": "Texto autoral criado para fins didáticos. Serve para analisar a estrutura e NÃO deve ser memorizado nem reproduzido: o edital anula redações com predominância de modelos prontos.",
+      "paragrafos": [
+        "Nunca se leu tanto quanto hoje: mensagens, notícias e publicações chegam a todo instante às telas dos brasileiros. Paradoxalmente, ler com atenção tornou-se mais difícil. A quantidade de estímulos, somada ao hábito da leitura fragmentada, tem enfraquecido a capacidade de compreender textos mais longos, o que exige da sociedade uma reação consciente.",
+        "Em primeiro lugar, o volume de informações disputa a atenção do leitor de forma permanente. Notificações interrompem a leitura a cada poucos minutos, e cada interrupção obriga o cérebro a recomeçar o esforço de concentração. Desse modo, textos que exigem raciocínio contínuo — um contrato, uma reportagem, uma decisão judicial — passam a ser lidos pela metade, e os erros de interpretação se tornam mais frequentes.",
+        "Além disso, a leitura fragmentada transformou-se em hábito. Muitas pessoas se acostumaram a ler apenas títulos e resumos, como se eles bastassem para conhecer um assunto. Esse comportamento favorece a circulação de informações distorcidas, já que quem não lê o texto inteiro dificilmente percebe contradições ou exageros. A consequência é um leitor mais vulnerável a enganos.",
+        "Portanto, a dificuldade de ler com atenção não é uma falha individual isolada, mas resultado de um ambiente que estimula a pressa. Recuperar a leitura atenta depende de escolhas simples, como reservar momentos sem interrupções, e de um esforço coletivo para valorizar textos completos. Ler bem continua sendo condição para compreender o mundo — e para não ser enganado por ele."
+      ]
+    },
+    {
+      "id": "TXT-RED-C01-02",
+      "titulo": "O primeiro dia",
+      "genero": "Trecho narrativo (para comparação)",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "Marta chegou ao fórum às oito em ponto, com o crachá novo pendurado no pescoço. Na sala do cartório, três pilhas de processos esperavam sobre a mesa. A chefe sorriu, entregou-lhe uma caneca de café e disse que, até o fim da semana, ela já saberia o caminho de cada papel. Marta respirou fundo e abriu o primeiro volume."
+      ]
+    },
+    {
+      "id": "TXT-RED-C01-03",
+      "titulo": "Bibliotecas públicas",
+      "genero": "Trecho expositivo (para comparação)",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "Bibliotecas públicas são equipamentos culturais mantidos pelo Poder Público e abertos a toda a população. Em geral, oferecem empréstimo de livros, acesso a periódicos e espaços de estudo. Muitas também promovem atividades como clubes de leitura, oficinas e contação de histórias."
+      ]
+    }
+  ],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai saber o que a banca espera quando pede um texto dissertativo-argumentativo, distinguir esse tipo de texto da narração e da exposição, reconhecer suas três partes (introdução, desenvolvimento e conclusão) e entender, pelas regras do edital, por que a tese e a objetividade são indispensáveis.",
+    "oQueVaiAprender": [
+      "O que é **dissertar** e o que é **argumentar**.",
+      "A diferença entre texto **narrativo**, **expositivo** e **dissertativo-argumentativo**.",
+      "O que é **tema**, **tese** e **argumento** (visão geral; cada um terá capítulo próprio).",
+      "A estrutura básica: **introdução, desenvolvimento e conclusão**.",
+      "O que o edital diz sobre a prova de redação: pontuação, critérios e o que leva à nota zero.",
+      "Por que a **1ª pessoa do singular** e as referências à prova (“como diz o texto I”) podem ser penalizadas.",
+      "Como usar os textos de apoio sem copiá-los."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "Você já defendeu uma opinião numa conversa? Por exemplo: “acho que a cidade deveria ter mais ciclovias, porque o trânsito melhoraria e as pessoas fariam mais exercício”. Nessa frase há uma **posição** (mais ciclovias) e **razões** para ela (trânsito e saúde). Uma redação dissertativo-argumentativa é exatamente isso, só que por escrito, organizada em parágrafos e com linguagem formal." },
+      { "tipo": "p", "texto": "Na prova, você vai receber uma **frase temática** e uma **coletânea** (alguns textos curtos de apoio). A partir deles, precisa escrever um texto seu, em prosa, defendendo um ponto de vista com argumentos. É uma prova **eliminatória**: quem não atingir a nota mínima é excluído do concurso, mesmo tendo ido bem na prova objetiva." },
+      { "tipo": "atencao", "titulo": "O que diz o edital (Cap. XI, item 7)", "texto": "Espera-se que o candidato produza um texto **dissertativo-argumentativo (em prosa)**, **coerente**, **coeso** (bem articulado) e de acordo com a **norma-padrão** da língua portuguesa, a partir da leitura e compreensão de **textos auxiliares**, que servem como um referencial para ampliar os argumentos produzidos pelo próprio candidato." },
+      { "tipo": "aviso", "texto": "Valores do edital: a redação vale de 0 a 40 pontos; é aprovado quem obtém 24 pontos ou mais (19,2 para candidatos inscritos nas vagas reservadas). Só têm a redação corrigida os candidatos mais bem classificados na prova objetiva de cada Circunscrição Judiciária, além dos cotistas e pessoas com deficiência habilitados (Cap. XI, itens 1 a 4)." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Dissertar", "texto": "Discutir um assunto de forma organizada, analisando suas causas, consequências e aspectos." },
+      { "tipo": "definicao", "termo": "Argumentar", "texto": "Defender uma posição com razões (argumentos) para convencer o leitor de que ela é válida." },
+      { "tipo": "definicao", "termo": "Texto dissertativo-argumentativo", "texto": "Texto em prosa que discute um tema e defende um ponto de vista claro (a tese), apoiado em argumentos desenvolvidos, organizado em introdução, desenvolvimento e conclusão." },
+      { "tipo": "definicao", "termo": "Prosa", "texto": "Texto escrito em linhas corridas, organizado em parágrafos, e não em versos." },
+      { "tipo": "definicao", "termo": "Frase temática (tema)", "texto": "O assunto delimitado que a prova propõe. A redação precisa tratar exatamente dele." },
+      { "tipo": "definicao", "termo": "Coletânea (textos de apoio)", "texto": "Textos curtos que acompanham a proposta. Servem para você refletir e ampliar seus argumentos, nunca para serem copiados." },
+      { "tipo": "definicao", "termo": "Tese", "texto": "O ponto de vista que o texto defende sobre o tema. É a “resposta” que você dá à questão proposta." },
+      { "tipo": "definicao", "termo": "Argumento", "texto": "Razão apresentada para sustentar a tese: uma causa, uma consequência, um exemplo, um dado, uma comparação." },
+      { "tipo": "definicao", "termo": "Repertório", "texto": "Conhecimentos de mundo que você traz para o texto (fatos, exemplos, referências), desde que bem ligados ao tema e à tese." },
+      { "tipo": "definicao", "termo": "Coerência", "texto": "Lógica das ideias: elas não se contradizem e a conclusão decorre do que foi exposto." },
+      { "tipo": "definicao", "termo": "Coesão", "texto": "Ligação entre palavras, frases e parágrafos, feita por conectivos (além disso, portanto, no entanto) e por retomadas (pronomes, sinônimos)." },
+      { "tipo": "definicao", "termo": "Norma-padrão", "texto": "O conjunto de regras da língua portuguesa formal: concordância, regência, ortografia, acentuação, pontuação." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Narrar, expor e argumentar",
+        "blocos": [
+          { "tipo": "p", "texto": "Os três tipos de texto mais comuns têm objetivos diferentes. Compare os textos abaixo." },
+          { "tipo": "texto", "ref": "TXT-RED-C01-02" },
+          { "tipo": "texto", "ref": "TXT-RED-C01-03" },
+          { "tipo": "tabela", "cabecalho": ["Tipo", "Objetivo", "Marcas", "Na prova"], "linhas": [["Narrativo", "Contar uma história", "Personagens, tempo, lugar, sequência de ações", "**Fuga ao tipo** → nota zero"], ["Expositivo", "Explicar ou informar, sem defender posição", "Definições, dados, linguagem neutra", "Insuficiente: falta posicionamento"], ["Dissertativo-argumentativo", "Defender um ponto de vista", "Tese, argumentos, conectivos de causa, oposição e conclusão", "É o que o edital pede"]] },
+          { "tipo": "atencao", "titulo": "Exposição não basta", "texto": "O edital afirma que é comum, em textos dissertativos, a exposição de fatos e opiniões, “mas é imprescindível que haja um posicionamento por parte do(a) autor(a) da redação, a partir da defesa (clara) de um ponto de vista” (Cap. XI, item 7.1, “b”). Só informar sobre o tema, sem defender uma posição, prejudica a nota." }
+        ]
+      },
+      {
+        "titulo": "2. As três partes do texto",
+        "blocos": [
+          { "tipo": "fluxo", "etapas": ["**Introdução:** apresenta o tema e a tese", "**Desenvolvimento:** dois parágrafos, cada um com um argumento desenvolvido", "**Conclusão:** retoma a tese e fecha o raciocínio"] },
+          { "tipo": "p", "texto": "O edital chama essa organização de **macroestrutura do texto dissertativo** e considera aspecto negativo “a falta de partes da macroestrutura dissertativa” (Cap. XI, 7.1, “b”). Uma estrutura segura para começar é a de **quatro parágrafos**: 1 de introdução, 2 de desenvolvimento e 1 de conclusão." },
+          { "tipo": "texto", "ref": "TXT-RED-C01-01" },
+          { "tipo": "tabela", "cabecalho": ["Parágrafo", "Função", "No texto de exemplo"], "linhas": [["1º — Introdução", "Contextualiza e apresenta a tese", "Contexto: “nunca se leu tanto”. Tese: o excesso de estímulos e a leitura fragmentada enfraquecem a compreensão, o que exige reação."], ["2º — Desenvolvimento 1", "Primeiro argumento, explicado e exemplificado", "As notificações interrompem a concentração → textos longos lidos pela metade."], ["3º — Desenvolvimento 2", "Segundo argumento", "O hábito de ler só títulos → vulnerabilidade a informações distorcidas."], ["4º — Conclusão", "Retoma a tese e fecha", "“Portanto...”: a dificuldade é resultado de um ambiente que estimula a pressa; propõe escolhas simples."]] },
+          { "tipo": "atencao", "titulo": "Não decore o exemplo", "texto": "O texto acima serve para você enxergar a estrutura. O edital anula redações com predominância de reprodução de modelos prontos e penaliza trechos copiados ou parafraseados de modelos (Cap. XI, 10, “i”). Seu objetivo é aprender a construir um texto seu sobre qualquer tema." }
+        ]
+      },
+      {
+        "titulo": "3. Tema, tese e argumentos (visão geral)",
+        "blocos": [
+          { "tipo": "p", "texto": "Pense numa cadeia: o **tema** é a pergunta; a **tese** é a sua resposta; os **argumentos** são as razões que provam que a sua resposta faz sentido." },
+          { "tipo": "exemplo", "titulo": "Do tema à tese", "itens": ["**Tema:** “Os desafios da leitura atenta no mundo digital”.", "**Tese (posição clara):** o excesso de estímulos e a leitura fragmentada enfraquecem a compreensão de textos longos, o que exige uma reação consciente.", "**Argumento 1:** as interrupções constantes impedem a concentração.", "**Argumento 2:** o hábito de ler só títulos facilita a circulação de informações distorcidas."] },
+          { "tipo": "complementar", "texto": "Compreender o tema, identificar o problema e construir a tese são assuntos dos Capítulos 2, 3 e 4 de Redação. Aqui, basta entender que sem tese não há texto argumentativo." }
+        ]
+      },
+      {
+        "titulo": "4. Objetividade e autonomia do texto",
+        "blocos": [
+          { "tipo": "p", "texto": "O edital diz que, por se tratar de uma dissertação argumentativa, deve-se prezar pela **objetividade**: “o uso de primeira pessoa do singular e de segunda pessoa (singular e plural) poderá ser penalizado” (Cap. XI, 7.1, “b”)." },
+          { "tipo": "tabela", "cabecalho": ["Evite", "Prefira"], "linhas": [["“Eu acho que a leitura está em crise.”", "“A leitura atenta enfrenta dificuldades.”"], ["“Na minha opinião, isso é grave.”", "“Trata-se de um problema grave.”"], ["“Você já percebeu como lemos pouco?”", "“Percebe-se que a leitura de textos longos diminuiu.”"], ["“Como afirma o texto I da coletânea...”", "“Segundo levantamentos sobre hábitos de leitura...” (sem citar a prova)"]] },
+          { "tipo": "p", "texto": "O edital também diz que pode ser penalizada a **referência direta à situação de produção** (ex.: “como afirma o autor do texto I”, “como solicitado nesta proposta”), porque o texto deve ter **autonomia**: precisa ser compreendido por alguém que não leu a proposta." },
+          { "tipo": "atencao", "texto": "A 1ª pessoa do **plural** (“nós”, “percebemos”) não está entre os usos citados pelo edital, mas, para garantir objetividade, prefira construções impessoais (“percebe-se”, “é necessário”)." }
+        ]
+      },
+      {
+        "titulo": "5. Os quatro critérios de avaliação",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Critério (Cap. XI, 7.1)", "O que avalia", "Risco máximo"], "linhas": [["a) Tema", "Se o texto atende ao tema proposto", "Fuga completa ao tema → nota 0 total"], ["b) Estrutura (gênero/tipo de texto e coerência)", "Tese clara, macroestrutura, objetividade, autonomia, repertório pertinente, encadeamento das ideias", "Fuga completa ao gênero/tipo → nota 0 total"], ["c) Língua (modalidade e registro)", "Concordância, regência, ortografia, acentuação, pontuação, precisão vocabular, formalidade", "Perda de pontos"], ["d) Coesão", "Conectivos, retomadas, divisão em parágrafos", "Perda de pontos; monobloco é aspecto negativo"]] },
+          { "tipo": "aviso", "texto": "O edital não informa quantos pontos vale cada critério. Esta plataforma não atribui nota oficial: o laboratório de redação usa autoavaliação pelos critérios e recomenda revisão humana." }
+        ]
+      },
+      {
+        "titulo": "6. O que leva à nota zero (visão geral)",
+        "blocos": [
+          { "tipo": "lista", "itens": [
+            "Fugir ao **tema** e/ou ao **gênero** (por exemplo, escrever uma narração).",
+            "Ter **7 linhas ou menos** (sem contar o título).",
+            "Ter menos de **8 linhas autorais contínuas**, ou ser predominantemente cópia da coletânea, da prova ou de outras fontes.",
+            "Identificar-se (nome, rubrica, assinatura, iniciais, marcas).",
+            "Estar em branco, em outra língua, ilegível, sem articulação verbal (só desenhos ou palavras soltas).",
+            "Ter o texto definitivo fora do espaço reservado; ser escrita a lápis ou com tinta de cor diferente de preta ou azul-escura em sua totalidade.",
+            "Ser idêntica ou muito semelhante a outra redação; conter formas propositais de anulação."
+          ] },
+          { "tipo": "atencao", "titulo": "Duas orientações que tranquilizam", "texto": "O **título não é avaliado** (Cap. XI, 10, “c”) e **não é necessário elaborar conclusões com proposta de intervenção** (Cap. XI, 10, “f”). A conclusão pode retomar a tese e fechar o raciocínio." },
+          { "tipo": "complementar", "texto": "Limites de linhas (15 e 20 linhas), penalizações detalhadas e o controle do tamanho do texto estão no Capítulo 14 de Redação." }
+        ]
+      },
+      {
+        "titulo": "7. Como usar os textos de apoio",
+        "blocos": [
+          { "tipo": "passos", "itens": ["Leia a **frase temática** e sublinhe as palavras que delimitam o assunto.", "Leia cada texto da coletânea perguntando: que informação ou ideia este texto traz sobre o tema?", "Use essas ideias como **ponto de partida**, reescrevendo tudo com suas palavras e acrescentando seus próprios argumentos.", "Nunca copie frases da coletânea: cópias e paráfrases predominantes reduzem drasticamente a nota ou zeram a redação (Cap. XI, 10, “h”)."] }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Posição clara × apenas informação", "itens": ["Só informa: “Muitas cidades têm poucas ciclovias.”", "Posiciona-se: “A ampliação das ciclovias é necessária para tornar o trânsito mais seguro e saudável.”"] },
+      { "tipo": "exemplo", "titulo": "Impessoalidade", "itens": ["Pessoal: “Eu acho que os jovens leem pouco.”", "Impessoal: “Os jovens têm lido menos textos longos.”"] },
+      { "tipo": "exemplo", "titulo": "Autonomia", "itens": ["Sem autonomia: “Como mostra o gráfico do texto II, a leitura caiu.”", "Com autonomia: “Pesquisas sobre hábitos culturais indicam queda na leitura de livros.”"] }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Identificando o tipo de texto",
+        "pergunta": "O trecho “O primeiro dia” poderia ser usado como redação na prova?",
+        "passos": ["Observe as marcas: personagem (Marta), tempo (às oito), lugar (fórum), sequência de ações.", "São marcas de **narração**: o texto conta uma história.", "O edital pede texto dissertativo-argumentativo; a fuga completa ao gênero/tipo leva à nota zero total."],
+        "resposta": "Não. É um texto narrativo, o que caracteriza fuga ao tipo de texto exigido."
+      },
+      {
+        "titulo": "Exemplo 2 — Encontrando a tese",
+        "pergunta": "No texto “Ler com atenção em tempos de excesso”, onde está a tese?",
+        "passos": ["A tese costuma estar na introdução.", "As duas primeiras frases contextualizam (“nunca se leu tanto”; “ler com atenção tornou-se mais difícil”).", "A terceira frase apresenta a posição e as causas que serão desenvolvidas: o excesso de estímulos e a leitura fragmentada enfraquecem a compreensão, exigindo reação.", "A conclusão retoma a mesma ideia com “Portanto”."],
+        "resposta": "Na última frase do primeiro parágrafo, retomada na conclusão."
+      },
+      {
+        "titulo": "Exemplo 3 — Corrigindo a objetividade",
+        "pergunta": "Reescreva de forma objetiva: “Eu acho que você deveria desligar o celular quando for ler, como diz o texto III.”",
+        "passos": ["Retire a 1ª pessoa do singular (“eu acho”).", "Retire a 2ª pessoa (“você”).", "Retire a referência à prova (“como diz o texto III”).", "Use construção impessoal."],
+        "resposta": "“Desligar as notificações durante a leitura favorece a concentração.”"
+      },
+      {
+        "titulo": "Exemplo 4 — Expor × argumentar",
+        "pergunta": "O trecho “Bibliotecas públicas” atende ao que o edital espera de uma redação?",
+        "passos": ["O trecho define e descreve bibliotecas públicas, com linguagem neutra.", "Não há posição defendida (nada diz se elas devem ser ampliadas, valorizadas etc.).", "O edital exige a defesa clara de um ponto de vista."],
+        "resposta": "Não. É expositivo: informa, mas não defende uma tese."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "As informações desta seção vêm do Edital 02/2026 (Cap. XI). Não há aqui informação sobre temas de prova, que são inéditos." },
+      { "tipo": "lista", "itens": [
+        "A proposta traz uma coletânea de textos motivadores e uma frase temática; espera-se texto dissertativo-argumentativo em prosa.",
+        "Cada redação é avaliada por dois examinadores independentes; havendo discrepância, por um terceiro e, se persistir, pela coordenação da banca.",
+        "Os quatro critérios são: tema; estrutura (gênero/tipo e coerência); língua (modalidade e registro); coesão.",
+        "O repertório é valorizado apenas quando se relaciona de forma consistente com o tema e com a tese; citar autores só por citar é penalizado.",
+        "A prova discursiva é feita no mesmo dia e horário da objetiva, com 5 horas para as duas. Organize o tempo para escrever o rascunho e passar a limpo com caneta preta."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Contar uma história em vez de defender uma ideia.", "correcao": "Narração é fuga ao tipo e leva à nota zero. Defenda uma tese com argumentos." },
+      { "erro": "Apenas informar sobre o tema, sem tomar posição.", "correcao": "Deixe claro, já na introdução, o que você defende." },
+      { "erro": "Escrever em 1ª pessoa do singular (“eu acho”, “na minha opinião”).", "correcao": "Use construções impessoais: “percebe-se”, “é necessário”, “trata-se”." },
+      { "erro": "Citar a coletânea pelo número (“o texto II mostra...”).", "correcao": "O texto precisa ter autonomia. Apresente a ideia com suas palavras, sem se referir à prova." },
+      { "erro": "Copiar frases dos textos de apoio.", "correcao": "Use a coletânea só como ponto de partida e escreva com suas palavras." },
+      { "erro": "Escrever tudo em um único parágrafo.", "correcao": "Divida em introdução, desenvolvimento (dois parágrafos) e conclusão." },
+      { "erro": "Decorar uma redação pronta para “encaixar” no tema.", "correcao": "O edital anula redações com predominância de modelos prontos. Treine a estrutura, não um texto." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Elemento", "O que é", "Regra do edital"],
+      "linhas": [
+        ["Tipo de texto", "Dissertativo-argumentativo, em prosa", "Fuga ao gênero/tipo → nota zero"],
+        ["Tema", "O assunto proposto", "Fuga completa → nota zero"],
+        ["Tese", "Ponto de vista defendido", "Posicionamento claro é imprescindível"],
+        ["Estrutura", "Introdução, desenvolvimento, conclusão", "Falta de partes é aspecto negativo"],
+        ["Pessoa", "Impessoal", "1ª pessoa do singular e 2ª pessoa podem ser penalizadas"],
+        ["Autonomia", "Texto compreensível sem a proposta", "“Como diz o texto I” pode ser penalizado"],
+        ["Coletânea", "Ponto de partida para reflexão", "Cópia predominante → nota zero"],
+        ["Título", "Opcional", "Não é avaliado"],
+        ["Conclusão", "Retoma a tese e fecha", "Proposta de intervenção não é necessária"],
+        ["Nota", "0 a 40 pontos", "Aprovação com 24 ou mais (19,2 nas vagas reservadas)"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Redação dissertativo-argumentativa",
+      "filhos": [
+        { "rotulo": "O que é", "filhos": [{ "rotulo": "Discute um tema" }, { "rotulo": "Defende uma tese" }, { "rotulo": "Em prosa" }] },
+        { "rotulo": "Estrutura", "filhos": [{ "rotulo": "Introdução: tema + tese" }, { "rotulo": "Desenvolvimento: argumentos" }, { "rotulo": "Conclusão: retoma a tese" }] },
+        { "rotulo": "Não é", "filhos": [{ "rotulo": "Narração (fuga ao tipo)" }, { "rotulo": "Só exposição (sem posição)" }] },
+        { "rotulo": "Critérios", "filhos": [{ "rotulo": "a) Tema" }, { "rotulo": "b) Estrutura e coerência" }, { "rotulo": "c) Língua" }, { "rotulo": "d) Coesão" }] },
+        { "rotulo": "Objetividade", "filhos": [{ "rotulo": "Evitar 1ª pessoa do singular" }, { "rotulo": "Evitar 2ª pessoa" }, { "rotulo": "Não citar “texto I”" }] },
+        { "rotulo": "Coletânea", "filhos": [{ "rotulo": "Ponto de partida" }, { "rotulo": "Nunca copiar" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-RED-C01-01", "tipo": "associacao", "enunciado": "Classifique cada trecho quanto ao tipo de texto predominante.", "opcoes": ["Narrativo", "Expositivo", "Dissertativo-argumentativo"], "itens": [
+        { "texto": "“Joana saiu cedo, pegou o ônibus e chegou atrasada à audiência.”", "resposta": "Narrativo" },
+        { "texto": "“O Tribunal do Júri julga crimes dolosos contra a vida.”", "resposta": "Expositivo" },
+        { "texto": "“A ampliação do horário das bibliotecas é necessária, pois aproxima a leitura de quem trabalha.”", "resposta": "Dissertativo-argumentativo" },
+        { "texto": "“O cartório funciona das 9h às 18h e atende por ordem de chegada.”", "resposta": "Expositivo" }
+      ], "explicacao": "Narrar = contar fatos em sequência; expor = informar sem tomar posição; dissertar-argumentar = defender uma posição com razões." },
+      { "id": "EX-RED-C01-02", "tipo": "certo-errado", "enunciado": "Segundo o edital, é necessário elaborar uma proposta de intervenção na conclusão da redação.", "correta": false, "explicacao": "Errado. O edital diz expressamente que não é necessário elaborar conclusões com proposta de intervenção (Cap. XI, 10, “f”)." },
+      { "id": "EX-RED-C01-03", "tipo": "certo-errado", "enunciado": "O título da redação não é considerado na avaliação.", "correta": true, "explicacao": "Certo. Cap. XI, 10, “c”: em hipótese alguma o título será considerado na avaliação." },
+      { "id": "EX-RED-C01-04", "tipo": "multipla", "enunciado": "Qual frase está mais adequada à objetividade exigida?", "alternativas": ["Eu acredito que a leitura é importante.", "Você precisa ler mais.", "A leitura frequente amplia o vocabulário e a capacidade de argumentar.", "Como diz o texto I, ler é bom.", "Na minha humilde opinião, ler é essencial."], "correta": 2, "explicacao": "A frase correta é impessoal e não se refere à prova. As outras usam 1ª pessoa do singular, 2ª pessoa ou citam a coletânea." },
+      { "id": "EX-RED-C01-05", "tipo": "lacuna", "enunciado": "A [1] apresenta o tema e a tese; o [2] traz os argumentos; a conclusão retoma a tese.", "lacunas": [
+        { "opcoes": ["introdução", "conclusão"], "resposta": "introdução" },
+        { "opcoes": ["desenvolvimento", "título"], "resposta": "desenvolvimento" }
+      ], "explicacao": "Macroestrutura: introdução (tema e tese), desenvolvimento (argumentos) e conclusão (retomada)." },
+      { "id": "EX-RED-C01-06", "tipo": "multipla", "enunciado": "De acordo com o edital, a redação recebe nota zero quando tem, sem contar o título:", "alternativas": ["15 linhas ou menos", "20 linhas ou menos", "7 linhas ou menos", "menos de 30 linhas", "mais de 30 linhas"], "correta": 2, "explicacao": "Cap. XI, 8, “h”: nota zero para redação com 7 linhas ou menos. Os limites de 15 e 20 linhas geram penalizações, não nota zero (Cap. XI, 10, “d”)." },
+      { "id": "EX-RED-C01-07", "tipo": "associacao", "enunciado": "Associe cada falha ao critério do edital a que ela mais se relaciona.", "opcoes": ["a) Tema", "b) Estrutura e coerência", "c) Língua", "d) Coesão"], "itens": [
+        { "texto": "Escrever sobre outro assunto", "resposta": "a) Tema" },
+        { "texto": "Não defender nenhum ponto de vista", "resposta": "b) Estrutura e coerência" },
+        { "texto": "Erros de concordância e de acentuação", "resposta": "c) Língua" },
+        { "texto": "Texto em um único parágrafo, sem conectivos", "resposta": "d) Coesão" }
+      ], "explicacao": "Tema = atender à proposta; estrutura e coerência = tese, macroestrutura e lógica; língua = norma-padrão; coesão = ligações e paragrafação." },
+      { "id": "EX-RED-C01-08", "tipo": "resposta-curta", "enunciado": "Escolha um tema simples (por exemplo, “a importância da leitura”) e escreva: (1) uma tese em uma frase e (2) dois argumentos, um em cada frase. Não use 1ª pessoa do singular.", "modelo": "Tese: a leitura frequente é essencial para a formação de cidadãos críticos. Argumento 1: ler amplia o vocabulário e melhora a capacidade de compreender informações. Argumento 2: o contato com diferentes pontos de vista ajuda a avaliar notícias e evitar enganos.", "criterios": ["A tese é uma frase completa que expressa uma posição.", "Os dois argumentos são razões diferentes que sustentam a tese.", "Não usei 1ª pessoa do singular nem 2ª pessoa.", "Não copiei frases de outro texto."] }
+    ],
+    "questoesEstiloVunesp": ["Q-RED-0001", "Q-RED-0002", "Q-RED-0003", "Q-RED-0004", "Q-RED-0005", "Q-RED-0006", "Q-RED-0007", "Q-RED-0008", "Q-RED-0009", "Q-RED-0010"],
+    "resumo": [
+      "O edital pede um texto **dissertativo-argumentativo, em prosa**, coerente, coeso e na norma-padrão, a partir de textos de apoio.",
+      "**Dissertar-argumentar** é discutir um tema e **defender uma tese** com argumentos. Narrar é fuga ao tipo; apenas expor é insuficiente.",
+      "**Estrutura:** introdução (tema e tese), desenvolvimento (argumentos) e conclusão (retomada da tese). Uma base segura: 4 parágrafos.",
+      "**Objetividade:** 1ª pessoa do singular e 2ª pessoa podem ser penalizadas; prefira construções impessoais.",
+      "**Autonomia:** não cite a prova (“como diz o texto I”).",
+      "**Coletânea:** ponto de partida; nunca copie.",
+      "**Critérios:** tema; estrutura (gênero/tipo e coerência); língua; coesão. Fuga completa ao tema ou ao tipo zera a nota.",
+      "**Título** não é avaliado; **proposta de intervenção** não é necessária.",
+      "Nota de **0 a 40**; aprovação com **24** ou mais (19,2 nas vagas reservadas). Redação é eliminatória."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Que tipo de texto o edital exige?", "resposta": "Dissertativo-argumentativo, em prosa." },
+      { "pergunta": "O que é tese?", "resposta": "O ponto de vista que o texto defende sobre o tema." },
+      { "pergunta": "Narrar uma história na redação gera qual consequência?", "resposta": "Fuga ao tipo de texto: nota zero total." },
+      { "pergunta": "Posso escrever “eu acho”?", "resposta": "Deve evitar: a 1ª pessoa do singular pode ser penalizada." },
+      { "pergunta": "Posso escrever “como afirma o texto I”?", "resposta": "Deve evitar: a referência à situação da prova pode ser penalizada." },
+      { "pergunta": "O título é avaliado?", "resposta": "Não." },
+      { "pergunta": "Preciso de proposta de intervenção?", "resposta": "Não é necessária, segundo o edital." },
+      { "pergunta": "Qual a nota mínima de aprovação?", "resposta": "24 de 40 pontos (19,2 para as vagas reservadas)." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Desmontando um texto argumentativo",
+      "instrucoes": [
+        "Releia o texto de exemplo “Ler com atenção em tempos de excesso” e, numa folha, escreva com suas palavras: o tema, a tese, o argumento de cada parágrafo de desenvolvimento e a ideia da conclusão.",
+        "Circule no texto os conectivos que ligam os parágrafos (“Em primeiro lugar”, “Além disso”, “Portanto”).",
+        "Escolha um artigo de opinião de um jornal e repita a análise: ele tem tese clara? quantos argumentos? a conclusão retoma a tese?",
+        "Escreva apenas uma introdução (3 a 5 linhas) sobre o tema “a importância da leitura”, terminando com uma tese clara e sem usar 1ª pessoa do singular. Guarde: você vai melhorá-la nos próximos capítulos."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue explicar, com suas palavras, o que diferencia uma redação dissertativo-argumentativa de uma narração e de uma exposição.",
+      "checklist": [
+        "Sei dizer o que o edital exige na prova de redação.",
+        "Diferencio narração, exposição e dissertação-argumentação.",
+        "Reconheço a tese de um texto argumentativo.",
+        "Conheço a função de cada parte: introdução, desenvolvimento e conclusão.",
+        "Sei por que evitar 1ª pessoa do singular, 2ª pessoa e referências à coletânea.",
+        "Sei os quatro critérios de avaliação do edital.",
+        "Sei que o título não é avaliado e que a proposta de intervenção não é necessária.",
+        "Sei o que leva à nota zero de forma geral."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%). Depois, comece a praticar no laboratório de redação (disponível no Passo 4).",
+      "questoes": ["Q-RED-0011", "Q-RED-0012", "Q-RED-0013", "Q-RED-0014", "Q-RED-0015", "Q-RED-0016"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "disciplina": "portugues",
+  "questoes": [
+    {
+      "id": "Q-POR-0041", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Ponto de vista do autor", "dificuldade": 1,
+      "textoBase": "TXT-POR-C03-01",
+      "enunciado": "No editorial, o autor defende que",
+      "alternativas": {
+        "A": "a decisão de fechar a biblioteca aos domingos é um equívoco e deveria ser revista.",
+        "B": "a prefeitura deve cortar despesas em todos os serviços culturais.",
+        "C": "a biblioteca deveria funcionar apenas aos domingos.",
+        "D": "a leitura é um luxo que a cidade não pode manter.",
+        "E": "a economia obtida com o fechamento será muito grande."
+      },
+      "correta": "A",
+      "justificativa": "O editorial chama a decisão de “equívoco” e afirma: “Ainda há tempo de rever a decisão.”",
+      "porQueErradas": {
+        "B": "O autor critica o corte na biblioteca; não defende cortes em todos os serviços.",
+        "C": "O autor defende que a biblioteca continue abrindo aos domingos, não que abra apenas nesse dia.",
+        "D": "Contradiz o texto: o autor critica tratar a leitura “como luxo, e não como direito”.",
+        "E": "Contradiz o texto: “A economia prevista é pequena”."
+      }
+    },
+    {
+      "id": "Q-POR-0042", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Concessão", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-01",
+      "enunciado": "No trecho “É compreensível que a administração procure cortar despesas em tempos de arrecadação menor”, o autor",
+      "alternativas": {
+        "A": "apresenta a tese central do editorial.",
+        "B": "defende o fechamento da biblioteca.",
+        "C": "reconhece parcialmente uma razão da prefeitura antes de criticar a escolha do corte.",
+        "D": "ironiza a falta de dinheiro da prefeitura.",
+        "E": "reproduz a fala de um servidor da prefeitura."
+      },
+      "correta": "C",
+      "justificativa": "É uma concessão: o autor admite que cortar gastos é compreensível e, logo depois, apresenta sua crítica (“O equívoco está em…”).",
+      "porQueErradas": {
+        "A": "A tese aparece depois: a escolha do corte é um equívoco.",
+        "B": "O autor critica o fechamento.",
+        "D": "O trecho não é irônico; reconhece sinceramente um ponto.",
+        "E": "Não há fala reproduzida; é a voz do próprio editorial."
+      }
+    },
+    {
+      "id": "Q-POR-0043", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Marcas de opinião", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-01",
+      "enunciado": "A expressão “tratar a leitura como luxo, e não como direito” revela que o autor",
+      "alternativas": {
+        "A": "considera a leitura um hábito das classes mais ricas.",
+        "B": "aprova a decisão da prefeitura.",
+        "C": "acredita que bibliotecas são desnecessárias.",
+        "D": "não tem opinião sobre o assunto.",
+        "E": "considera a leitura um direito, que não deveria ser tratado como algo dispensável."
+      },
+      "correta": "E",
+      "justificativa": "A oposição “luxo × direito” mostra que, para o autor, a leitura é um direito; ele critica quem a trata como algo supérfluo.",
+      "porQueErradas": {
+        "A": "O autor critica a visão da leitura como luxo.",
+        "B": "A expressão faz parte da crítica à decisão.",
+        "C": "O autor defende a biblioteca.",
+        "D": "A expressão é uma marca clara de opinião."
+      }
+    },
+    {
+      "id": "Q-POR-0044", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Vozes do texto", "dificuldade": 1,
+      "textoBase": "TXT-POR-C03-02",
+      "enunciado": "Na notícia, a opinião de que as câmeras invadem a privacidade é",
+      "alternativas": {
+        "A": "do redator da notícia.",
+        "B": "da moradora Teresa Lima, e não do redator.",
+        "C": "do síndico Carlos Mendes.",
+        "D": "da administradora do condomínio.",
+        "E": "compartilhada por todos os moradores."
+      },
+      "correta": "B",
+      "justificativa": "“A moradora Teresa Lima alegou que as câmeras invadem a privacidade.” O redator apenas relata essa posição.",
+      "porQueErradas": {
+        "A": "O redator não manifesta opinião sobre as câmeras.",
+        "C": "O síndico defende as câmeras.",
+        "D": "A administradora apenas informa a previsão de funcionamento.",
+        "E": "A medida foi aprovada; não se pode dizer que todos pensam assim."
+      }
+    },
+    {
+      "id": "Q-POR-0045", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Atribuição de informação", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-02",
+      "enunciado": "Em “Segundo a administradora, os equipamentos devem começar a funcionar em março”, a construção indica que",
+      "alternativas": {
+        "A": "o redator garante que as câmeras funcionarão em março.",
+        "B": "as câmeras já estão funcionando.",
+        "C": "o síndico discorda da data.",
+        "D": "a informação é atribuída à administradora e apresentada como previsão, não como certeza.",
+        "E": "a moradora concordou com a instalação."
+      },
+      "correta": "D",
+      "justificativa": "“Segundo a administradora” atribui a informação a uma fonte; “devem começar” indica previsão.",
+      "porQueErradas": {
+        "A": "O redator atribui a informação a outra fonte, sem garanti-la.",
+        "B": "O texto fala em funcionamento futuro.",
+        "C": "Não há menção a discordância do síndico sobre a data.",
+        "E": "A moradora anunciou que pretende recorrer."
+      }
+    },
+    {
+      "id": "Q-POR-0046", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Ironia", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-03",
+      "enunciado": "Na crônica, a frase “Que atraso.”, referindo-se ao atendimento da dona Cida, deve ser entendida como",
+      "alternativas": {
+        "A": "crítica sincera à lentidão da dona Cida.",
+        "B": "elogio ao totem de autoatendimento.",
+        "C": "ironia: o autor, na verdade, valoriza o atendimento atencioso da dona Cida.",
+        "D": "reclamação sobre o horário da padaria.",
+        "E": "informação sobre a idade da dona Cida."
+      },
+      "correta": "C",
+      "justificativa": "O texto descreve a dona Cida com carinho (sabia o nome de todos, guardava o pão quentinho) e o totem como trabalhoso. “Que atraso” diz o contrário do que o autor pensa.",
+      "porQueErradas": {
+        "A": "Lê a ironia ao pé da letra.",
+        "B": "O totem é criticado por meio da ironia.",
+        "D": "Não há menção a horário.",
+        "E": "Não há informação sobre a idade dela."
+      }
+    },
+    {
+      "id": "Q-POR-0047", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Ponto de vista em crônica", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-03",
+      "enunciado": "O ponto de vista do autor da crônica é o de que",
+      "alternativas": {
+        "A": "a substituição do atendimento humano pela máquina representou uma perda.",
+        "B": "o totem tornou a compra do pão mais rápida e agradável.",
+        "C": "a dona Cida atendia mal os clientes.",
+        "D": "a tecnologia deve ser proibida nas padarias.",
+        "E": "o cartão fidelidade é a melhor novidade da padaria."
+      },
+      "correta": "A",
+      "justificativa": "Por meio da ironia, o autor mostra que o atendimento automatizado é complicado e que se perdeu a convivência com a dona Cida.",
+      "porQueErradas": {
+        "B": "Leitura literal da ironia; o texto descreve um processo trabalhoso.",
+        "C": "Contradiz o retrato afetuoso da dona Cida.",
+        "D": "Exagero: o autor critica, mas não propõe proibição.",
+        "E": "O autor ironiza as ofertas de cartão fidelidade."
+      }
+    },
+    {
+      "id": "Q-POR-0048", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Objeção e refutação", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-04",
+      "enunciado": "No artigo “Calçadas para todos”, o trecho “Há quem diga que padronizar calçadas seria caro demais” tem a função de",
+      "alternativas": {
+        "A": "apresentar a tese do autor.",
+        "B": "trazer um dado estatístico oficial.",
+        "C": "concluir o texto.",
+        "D": "apresentar uma objeção, que o autor rebate em seguida.",
+        "E": "reproduzir a opinião de um especialista identificado."
+      },
+      "correta": "D",
+      "justificativa": "A objeção é logo rebatida: “Caro, na verdade, é manter pessoas presas em casa…”.",
+      "porQueErradas": {
+        "A": "A tese do autor é a defesa das calçadas acessíveis; a frase traz a posição contrária.",
+        "B": "Não há dado estatístico.",
+        "C": "A conclusão está no último parágrafo.",
+        "E": "“Há quem diga” não identifica ninguém."
+      }
+    },
+    {
+      "id": "Q-POR-0049", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Tese", "dificuldade": 1,
+      "textoBase": "TXT-POR-C03-04",
+      "enunciado": "A tese defendida no artigo “Calçadas para todos” é a de que",
+      "alternativas": {
+        "A": "cada proprietário deve decidir como fazer sua calçada.",
+        "B": "a calçada deve ser tratada como parte da cidade e garantir acesso a todas as pessoas.",
+        "C": "padronizar calçadas é caro demais para as cidades.",
+        "D": "as árvores devem ser retiradas das calçadas.",
+        "E": "apenas idosos têm dificuldade de andar nas calçadas."
+      },
+      "correta": "B",
+      "justificativa": "O autor critica tratar a calçada como problema do dono do imóvel e conclui que ela “é o primeiro lugar onde a cidade diz quem é bem-vindo nela”.",
+      "porQueErradas": {
+        "A": "É justamente a visão criticada pelo autor.",
+        "C": "É a objeção que o autor rebate.",
+        "D": "O autor menciona “árvores sem espaço”, não defende retirá-las.",
+        "E": "Generalização incorreta: o texto cita cadeirantes, pais com carrinho e idosos."
+      }
+    },
+    {
+      "id": "Q-POR-0050", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Verbos de dizer", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-02",
+      "enunciado": "Na notícia, o emprego do verbo “alegou” em “A moradora Teresa Lima alegou que as câmeras invadem a privacidade”",
+      "alternativas": {
+        "A": "indica que o redator concorda plenamente com a moradora.",
+        "B": "comprova que as câmeras invadem a privacidade.",
+        "C": "mostra que a moradora mentiu.",
+        "D": "indica que a decisão foi anulada.",
+        "E": "apresenta a afirmação como argumento da moradora, sem que o redator a assuma como sua."
+      },
+      "correta": "E",
+      "justificativa": "“Alegar” é apresentar uma razão ou justificativa; o verbo atribui a afirmação à moradora, sem que o redator a confirme.",
+      "porQueErradas": {
+        "A": "Não há indicação de concordância do redator.",
+        "B": "O verbo não comprova o conteúdo da alegação.",
+        "C": "“Alegar” não significa mentir.",
+        "D": "A moradora apenas pretende recorrer."
+      }
+    },
+    {
+      "id": "Q-POR-0051", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Tese", "dificuldade": 1,
+      "textoBase": "TXT-POR-C03-05",
+      "enunciado": "No artigo “Voluntários de ocasião”, o autor defende que",
+      "alternativas": {
+        "A": "os voluntários não merecem os elogios que recebem.",
+        "B": "o voluntariado só faz sentido em grandes tragédias.",
+        "C": "as organizações sociais deveriam contratar funcionários em vez de voluntários.",
+        "D": "o voluntariado deveria ser um hábito contínuo, e não apenas uma reação a emergências.",
+        "E": "as redes sociais são as principais responsáveis pela fome."
+      },
+      "correta": "D",
+      "justificativa": "“O voluntariado não deveria ser apenas uma reação à emergência, mas um hábito.”",
+      "porQueErradas": {
+        "A": "O autor diz que os elogios são “merecidos, sem dúvida”.",
+        "B": "Contradiz a tese: o autor critica que o voluntariado se limite às emergências.",
+        "C": "Não há essa proposta no texto.",
+        "E": "O texto não atribui a fome às redes sociais."
+      }
+    },
+    {
+      "id": "Q-POR-0052", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Concessão", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-05",
+      "enunciado": "Em “Merecidos, sem dúvida. Mas há algo curioso nessa admiração”, o autor",
+      "alternativas": {
+        "A": "critica os voluntários por buscarem elogios.",
+        "B": "reconhece que os elogios são justos antes de apresentar uma crítica à duração dessa admiração.",
+        "C": "elogia as redes sociais.",
+        "D": "afirma que não há voluntários suficientes nas tragédias.",
+        "E": "ironiza os desabrigados."
+      },
+      "correta": "B",
+      "justificativa": "“Merecidos, sem dúvida” é uma concessão; “Mas” introduz a crítica: a admiração dura só o tempo da notícia.",
+      "porQueErradas": {
+        "A": "O autor não critica os voluntários, e sim a admiração passageira do público.",
+        "C": "As redes sociais são citadas como espaço dos elogios, não são elogiadas.",
+        "D": "O texto não afirma isso sobre as tragédias.",
+        "E": "Não há ironia dirigida aos desabrigados."
+      }
+    },
+    {
+      "id": "Q-POR-0053", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Vozes do texto", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-05",
+      "enunciado": "A fala atribuída a Marta Reis, entre aspas, no segundo parágrafo,",
+      "alternativas": {
+        "A": "contradiz a posição do autor.",
+        "B": "é a tese do texto, escrita pelo próprio autor.",
+        "C": "é um dado estatístico oficial.",
+        "D": "é uma ironia do autor sobre as organizações.",
+        "E": "reproduz a voz de uma pessoa citada, usada pelo autor para reforçar seu argumento."
+      },
+      "correta": "E",
+      "justificativa": "A fala de uma coordenadora de organização confirma a dificuldade apontada pelo autor: as pessoas ajudam na emergência e “somem” na rotina.",
+      "porQueErradas": {
+        "A": "A fala confirma a posição do autor.",
+        "B": "A fala é da pessoa citada, e não do autor.",
+        "C": "É um depoimento, não um dado estatístico.",
+        "D": "A fala é apresentada como relato sério."
+      }
+    },
+    {
+      "id": "Q-POR-0054", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Concessão", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-05",
+      "enunciado": "Em “É verdade que nem todos dispõem de tempo livre. Ainda assim, uma hora por mês, distribuída entre muitos, faria mais diferença do que um mutirão isolado”, há",
+      "alternativas": {
+        "A": "uma concessão seguida da posição do autor.",
+        "B": "duas opiniões de pessoas diferentes.",
+        "C": "uma contradição que enfraquece o texto.",
+        "D": "apenas informações objetivas, sem opinião.",
+        "E": "uma crítica às pessoas sem tempo livre."
+      },
+      "correta": "A",
+      "justificativa": "“É verdade que…” reconhece uma limitação (concessão); “Ainda assim…” apresenta a posição do autor.",
+      "porQueErradas": {
+        "B": "As duas frases são do próprio autor.",
+        "C": "Não há contradição: a concessão é superada pelo argumento seguinte.",
+        "D": "A comparação “faria mais diferença” é uma avaliação do autor.",
+        "E": "O autor reconhece a limitação de tempo; não critica essas pessoas."
+      }
+    },
+    {
+      "id": "Q-POR-0055", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Marcas de opinião", "dificuldade": 3,
+      "textoBase": "TXT-POR-C03-05",
+      "enunciado": "Ao afirmar que a admiração pelos voluntários “costuma durar exatamente o tempo da notícia”, o autor",
+      "alternativas": {
+        "A": "elogia a cobertura jornalística das tragédias.",
+        "B": "informa a duração média das notícias na televisão.",
+        "C": "critica, de modo sutil, o caráter passageiro do interesse do público pelo voluntariado.",
+        "D": "defende que as notícias sobre tragédias sejam mais longas.",
+        "E": "afirma que os voluntários desistem logo após a tragédia."
+      },
+      "correta": "C",
+      "justificativa": "A frase, apresentada como algo “curioso”, sugere que o interesse é passageiro, preparando a crítica desenvolvida no texto.",
+      "porQueErradas": {
+        "A": "Não há elogio à cobertura jornalística.",
+        "B": "Não se trata de informação objetiva sobre duração de notícias.",
+        "D": "Não há essa proposta.",
+        "E": "A crítica é à admiração do público; a desistência é mencionada na fala citada, em outro contexto."
+      }
+    },
+    {
+      "id": "Q-POR-0056", "categoria": "autoral", "capitulo": "POR-C03", "topicosEdital": ["POR-T03"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Conclusão argumentativa", "dificuldade": 2,
+      "textoBase": "TXT-POR-C03-05",
+      "enunciado": "A frase final, “a fome, a solidão e o abandono não esperam a próxima tragédia para existir”, contribui para a argumentação ao",
+      "alternativas": {
+        "A": "reforçar que os problemas sociais são permanentes, o que justifica um voluntariado contínuo.",
+        "B": "afirmar que novas tragédias são inevitáveis.",
+        "C": "criticar as vítimas das tragédias.",
+        "D": "sugerir que o voluntariado é inútil.",
+        "E": "contradizer o que foi dito no primeiro parágrafo."
+      },
+      "correta": "A",
+      "justificativa": "A frase mostra que as necessidades existem o tempo todo, sustentando a tese de que o voluntariado deve ser um hábito.",
+      "porQueErradas": {
+        "B": "O foco não é prever tragédias.",
+        "C": "Não há crítica às vítimas.",
+        "D": "O texto valoriza o voluntariado.",
+        "E": "A frase é coerente com todo o texto."
+      }
+    }
+  ]
+}

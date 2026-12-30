@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TJSP Aprovação 2027</title>
+  <meta name="description" content="Plataforma offline de preparação para Escrevente Técnico Judiciário. Material independente.">
+  <meta name="theme-color" content="#1b2a4a">
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/apostila.css">
+  <link rel="stylesheet" href="css/impressao.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="menu" aria-label="Menu principal">
+      <a class="marca" href="#/inicio">
+        <img src="assets/icone.svg" alt="">
+        <span class="marca-nome">TJSP Aprovação 2027<span class="marca-sub">Escrevente Técnico Judiciário</span></span>
+      </a>
+      <nav id="menu-navegacao"></nav>
+    </aside>
+
+    <div class="principal">
+      <div class="barra-topo">
+        <button type="button" id="botao-menu" aria-label="Abrir menu">☰ Menu</button>
+        <strong>TJSP Aprovação 2027</strong>
+      </div>
+      <div id="barra-sessao" role="status" hidden></div>
+      <main id="conteudo" tabindex="-1">
+        <p class="texto-suave">Carregando…</p>
+        <noscript>Esta plataforma precisa de JavaScript habilitado.</noscript>
+      </main>
+      <footer class="rodape">
+        Este é um material independente de preparação para concursos públicos. Não possui vínculo oficial com o
+        Tribunal de Justiça do Estado de São Paulo ou com a Fundação VUNESP.
+      </footer>
+    </div>
+  </div>
+  <div id="notificacoes" aria-live="polite"></div>
+
+  <!-- Núcleo e conteúdo empacotado (scripts clássicos: funcionam também por file://) -->
+  <script src="js/nucleo/registro.js"></script>
+  <script src="dados/edital.js"></script>
+  <script src="dados/biblioteca.js"></script>
+  <script src="dados/cronograma.js"></script>
+  <script src="js/nucleo/util.js"></script>
+  <script src="js/nucleo/datas.js"></script>
+  <script src="js/nucleo/texto.js"></script>
+  <script src="js/nucleo/db.js"></script>
+  <script src="js/nucleo/roteador.js"></script>
+  <!-- Serviços -->
+  <script src="js/servicos/perfil.js"></script>
+  <script src="js/servicos/historico.js"></script>
+  <script src="js/servicos/conteudo.js"></script>
+  <script src="js/servicos/revisoes.js"></script>
+  <script src="js/servicos/cronograma.js"></script>
+  <script src="js/servicos/progresso.js"></script>
+  <script src="js/servicos/questoes.js"></script>
+  <script src="js/servicos/favoritos.js"></script>
+  <script src="js/servicos/desempenho.js"></script>
+  <script src="js/servicos/backup.js"></script>
+  <!-- Interface -->
+  <script src="js/componentes/ui.js"></script>
+  <script src="js/componentes/sessao-acoes.js"></script>
+  <script src="js/componentes/sessao-ativa.js"></script>
+  <script src="js/componentes/apostila.js"></script>
+  <script src="js/componentes/mapa-mental.js"></script>
+  <script src="js/componentes/questao.js"></script>
+  <script src="js/componentes/exercicio.js"></script>
+  <script src="js/telas/inicio.js"></script>
+  <script src="js/telas/revisar-hoje.js"></script>
+  <script src="js/telas/cronograma.js"></script>
+  <script src="js/telas/sessao.js"></script>
+  <script src="js/telas/biblioteca.js"></script>
+  <script src="js/telas/capitulo.js"></script>
+  <script src="js/telas/mapas.js"></script>
+  <script src="js/telas/questoes.js"></script>
+  <script src="js/telas/caderno-erros.js"></script>
+  <script src="js/telas/favoritos.js"></script>
+  <script src="js/telas/edital.js"></script>
+  <script src="js/telas/evolucao.js"></script>
+  <script src="js/telas/historico.js"></script>
+  <script src="js/telas/configuracoes.js"></script>
+  <script src="js/telas/em-construcao.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+{
+  "id": "CON-C01",
+  "disciplina": "constitucional",
+  "numero": 1,
+  "titulo": "Introdução ao Direito e à Constituição; art. 5º (parte 1)",
+  "topicosEdital": ["CON-T01"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-10-30",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Os trechos da Constituição são reproduzidos do texto oficial, com indicação da fonte e da data de consulta. Explicações, exemplos e questões são autorais.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco II, item 4: Constituição Federal, Título II, Capítulo I.",
+    "Constituição da República Federativa do Brasil de 1988, art. 5º, caput e incisos I a XXXIV — texto vigente consultado em 30/10/2026 no Portal da Legislação do Planalto (www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).",
+    "Os incisos XXXV a LXXIX e os parágrafos do art. 5º são estudados no Capítulo 2 (CON-C02)."
+  ],
+  "textos": [],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai entender o que é a Constituição, saber ler a estrutura de um artigo de lei (caput, incisos, alíneas e parágrafos) e conhecer, com o texto literal, os direitos previstos no caput e nos incisos I a XXXIV do art. 5º da Constituição Federal — do jeito que a prova costuma cobrar.",
+    "oQueVaiAprender": [
+      "O que é Direito, o que é lei e por que a Constituição está acima de todas as outras normas (introdução complementar).",
+      "Como ler um artigo: **caput**, **inciso**, **alínea** e **parágrafo**.",
+      "Quem é protegido pelo art. 5º e quais são os cinco direitos do caput.",
+      "Igualdade, legalidade, proibição da tortura e liberdade de pensamento.",
+      "Liberdade religiosa e escusa de consciência.",
+      "Intimidade, inviolabilidade da casa e sigilo das comunicações.",
+      "Liberdade de trabalho, de informação, de locomoção, de reunião e de associação.",
+      "Propriedade, desapropriação, requisição, direitos autorais, herança, consumidor, informação pública, petição e certidões.",
+      "As “pegadinhas” clássicas: dia × noite na casa, dissolver × suspender associação, indenização prévia × posterior."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "complementar", "texto": "Esta introdução (o que é Direito, lei e Constituição, e como se lê um artigo) não consta do edital como tópico próprio. Ela foi incluída porque é a base para entender qualquer artigo de lei que será cobrado." },
+      { "tipo": "p", "texto": "**Direito** é o conjunto de regras que organiza a vida em sociedade e que o Estado pode exigir que sejam cumpridas. Essas regras aparecem em **normas**: a Constituição, as leis, os decretos, as resoluções. Cada uma tem um “peso” diferente." },
+      { "tipo": "p", "texto": "A **Constituição Federal de 1988** (também chamada de CF/88 ou Carta Magna) é a norma mais importante do país. Ela organiza o Estado (quais são os Poderes, como funcionam), garante os direitos fundamentais das pessoas e dá as regras que todas as outras normas precisam respeitar. Se uma lei contraria a Constituição, ela é **inconstitucional** e não pode ser aplicada." },
+      { "tipo": "figura", "legenda": "A Constituição está no topo: todas as outras normas precisam respeitá-la. (Esquema simplificado, conteúdo complementar.)", "larguraMax": 460, "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 230' role='img' aria-label='Pirâmide das normas: Constituição no topo, leis no meio, decretos e normas administrativas na base'><polygon points='230,12 300,82 160,82' fill='#1b2a4a'/><text x='230' y='68' text-anchor='middle' font-family='Segoe UI, Arial' font-size='13' font-weight='700' fill='#ffffff'>Constituição</text><polygon points='158,86 302,86 372,156 88,156' fill='#e8edf6' stroke='#1b2a4a'/><text x='230' y='126' text-anchor='middle' font-family='Segoe UI, Arial' font-size='13' font-weight='700' fill='#1b2a4a'>Leis (ordinárias, complementares...)</text><polygon points='86,160 374,160 444,222 16,222' fill='#ffffff' stroke='#1b2a4a'/><text x='230' y='196' text-anchor='middle' font-family='Segoe UI, Arial' font-size='13' fill='#1f2937'>Decretos, resoluções, portarias</text></svg>" },
+      { "tipo": "p", "texto": "O art. 5º está no **Título II** da Constituição, que trata dos **Direitos e Garantias Fundamentais**. São os direitos mais básicos de qualquer pessoa: vida, liberdade, igualdade, segurança e propriedade. Para o escrevente, esse artigo é ainda mais importante, porque muitos atos do dia a dia do fórum (intimações, audiências, certidões) existem para proteger esses direitos." },
+      { "tipo": "atencao", "titulo": "Como estudar artigos de lei", "texto": "Questões de Direito Constitucional no estilo da banca costumam cobrar a **letra da lei**: trocam uma palavra (“dia” por “noite”, “prévia” por “posterior”, “decisão judicial” por “decisão administrativa”) e perguntam se a frase está correta. Por isso, nesta apostila, cada explicação vem acompanhada do **texto literal** do inciso. Leia sempre os dois." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Constituição", "texto": "A lei fundamental do país. Está no topo da hierarquia das normas. A atual é de 5 de outubro de 1988." },
+      { "tipo": "definicao", "termo": "Artigo (art.)", "texto": "A unidade básica de uma lei. É numerado: art. 1º, art. 2º... Do art. 10 em diante, escreve-se sem o “º”: art. 10, art. 37." },
+      { "tipo": "definicao", "termo": "Caput", "texto": "Palavra latina que significa “cabeça”. É o texto principal do artigo, a frase que vem logo depois do número. Exemplo: o caput do art. 5º começa com “Todos são iguais perante a lei...”." },
+      { "tipo": "definicao", "termo": "Inciso", "texto": "Desdobramento do caput, numerado com algarismos romanos: I, II, III... O art. 5º tem incisos de I a LXXIX." },
+      { "tipo": "definicao", "termo": "Alínea", "texto": "Desdobramento de um inciso, indicado por letras: a), b), c)..." },
+      { "tipo": "definicao", "termo": "Parágrafo (§)", "texto": "Complemento ou exceção ao caput, indicado pelo símbolo §. Quando há só um, chama-se “parágrafo único”." },
+      { "tipo": "definicao", "termo": "Direitos fundamentais", "texto": "Direitos básicos das pessoas, previstos na Constituição, que limitam o poder do Estado e protegem a dignidade humana." },
+      { "tipo": "definicao", "termo": "Garantia", "texto": "Instrumento que protege um direito. Exemplo: o direito à liberdade é protegido pela garantia do habeas corpus (estudado no Capítulo 2)." },
+      { "tipo": "definicao", "termo": "Inviolabilidade", "texto": "Proteção contra qualquer violação, inclusive do próprio Estado. “A casa é asilo inviolável” significa que ninguém pode entrar sem as condições previstas na Constituição." },
+      { "tipo": "definicao", "termo": "“Nos termos da lei” / “na forma da lei”", "texto": "Indica que a Constituição garante o direito, mas uma lei vai detalhar como ele funciona." },
+      { "tipo": "definicao", "termo": "Trânsito em julgado", "texto": "Momento em que uma decisão judicial não pode mais ser contestada por recurso. É a decisão “definitiva”." },
+      { "tipo": "definicao", "termo": "Desapropriação", "texto": "Ato pelo qual o Poder Público toma, de forma definitiva, a propriedade de alguém, por necessidade ou utilidade pública ou interesse social, pagando indenização." },
+      { "tipo": "definicao", "termo": "Requisição administrativa", "texto": "Uso temporário de uma propriedade particular pela autoridade em caso de iminente perigo público (enchente, incêndio). O dono continua sendo dono." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Como ler um artigo: a estrutura da norma",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Parte", "Como aparece", "Exemplo no art. 5º"], "linhas": [["Artigo", "Art. 5º", "Art. 5º Todos são iguais perante a lei..."], ["Caput", "Texto logo após o número do artigo", "“Todos são iguais perante a lei, sem distinção de qualquer natureza...”"], ["Inciso", "Algarismo romano + travessão", "“XI - a casa é asilo inviolável do indivíduo...”"], ["Alínea", "Letra minúscula + parêntese", "XXXIV, “a) o direito de petição...”"], ["Parágrafo", "§ 1º, § 2º... ou parágrafo único", "§ 1º do art. 5º (estudado no Capítulo 2)"]] },
+          { "tipo": "atencao", "texto": "Na prova, a citação costuma vir assim: “art. 5º, XXXIV, ‘b’, da CF” = artigo 5º, inciso 34, alínea b, da Constituição Federal. Saber ler essa “sigla” evita confusão." }
+        ]
+      },
+      {
+        "titulo": "2. O caput: quem é protegido e quais são os cinco direitos",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:", "fonte": "CF/88, art. 5º, caput — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "p", "texto": "O caput traz dois recados. Primeiro: **todos são iguais perante a lei**. Segundo: são garantidos a **brasileiros e estrangeiros residentes no País** cinco direitos básicos." },
+          { "tipo": "exemplo", "titulo": "Os cinco direitos do caput (memorize)", "itens": ["**Vida**", "**Liberdade**", "**Igualdade**", "**Segurança**", "**Propriedade**"] },
+          { "tipo": "complementar", "texto": "O texto fala em “estrangeiros residentes”, mas a interpretação dos tribunais estende a proteção dos direitos fundamentais também ao estrangeiro que está apenas de passagem pelo país (um turista, por exemplo). Em questões que pedem a **literalidade**, porém, a resposta é o texto: “brasileiros e estrangeiros residentes no País”." },
+          { "tipo": "atencao", "titulo": "Pegadinha", "texto": "Uma alternativa que troque “propriedade” por “dignidade”, “saúde” ou “trabalho” na lista do caput está errada. Esses direitos existem na Constituição, mas não estão na lista do caput do art. 5º." }
+        ]
+      },
+      {
+        "titulo": "3. Igualdade, legalidade e proibição da tortura (I a III)",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição;\nII - ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;\nIII - ninguém será submetido a tortura nem a tratamento desumano ou degradante;", "fonte": "CF/88, art. 5º, I a III — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "p", "texto": "**Inciso I — igualdade entre homens e mulheres.** A igualdade é “nos termos desta Constituição”: a própria Constituição pode fazer distinções para proteger quem está em desvantagem (por exemplo, a licença-maternidade). Tratar igualmente os iguais e desigualmente os desiguais é a chamada **igualdade material**." },
+          { "tipo": "p", "texto": "**Inciso II — princípio da legalidade.** Uma pessoa só pode ser obrigada a fazer ou a deixar de fazer algo se houver **lei** determinando. Para o particular, vale a regra: o que a lei não proíbe, é permitido." },
+          { "tipo": "p", "texto": "**Inciso III — proibição da tortura.** Ninguém será submetido a tortura nem a tratamento desumano ou degradante. É uma proibição absoluta: não há exceção." }
+        ]
+      },
+      {
+        "titulo": "4. Pensamento, resposta, crença e expressão (IV a IX)",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "IV - é livre a manifestação do pensamento, sendo vedado o anonimato;\nV - é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem;\nVI - é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;\nVII - é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva;\nVIII - ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei;\nIX - é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença;", "fonte": "CF/88, art. 5º, IV a IX — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "tabela", "cabecalho": ["Inciso", "Ideia principal", "Palavra-chave da prova"], "linhas": [["IV", "Pode-se manifestar o pensamento, mas sem se esconder", "**vedado o anonimato**"], ["V", "Quem é ofendido tem direito de resposta do mesmo tamanho da ofensa, além de indenização", "**proporcional ao agravo** · dano material, moral ou à imagem"], ["VI", "Liberdade de consciência e de crença; cultos livres; proteção aos locais de culto", "**inviolável**"], ["VII", "Assistência religiosa em hospitais, presídios, quartéis", "entidades civis e militares de **internação coletiva**"], ["VIII", "Ninguém perde direitos por sua crença, salvo se recusar obrigação legal **e** a prestação alternativa", "**escusa de consciência**"], ["IX", "Expressão intelectual, artística, científica e de comunicação", "**independentemente de censura ou licença**"]] },
+          { "tipo": "definicao", "termo": "Escusa de consciência (inciso VIII)", "texto": "É a possibilidade de deixar de cumprir uma obrigação legal geral por motivo de crença ou convicção, desde que se cumpra uma **prestação alternativa** prevista em lei. Só perde direitos quem recusa **as duas coisas**: a obrigação e a alternativa." },
+          { "tipo": "atencao", "texto": "“Agravo”, no inciso V, significa ofensa. Direito de resposta “proporcional ao agravo” = resposta compatível com o tamanho da ofensa. E a indenização é **além** da resposta: uma não exclui a outra." }
+        ]
+      },
+      {
+        "titulo": "5. Intimidade, casa e sigilo (X a XII)",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;\nXI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;\nXII - é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;", "fonte": "CF/88, art. 5º, X a XII — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "p", "texto": "**Inciso XI — a casa é asilo inviolável.** A regra é: ninguém entra sem o consentimento do morador. As exceções dividem-se em dois grupos, e é aqui que mora a pegadinha mais famosa:" },
+          { "tipo": "tabela", "cabecalho": ["Situação", "Pode entrar sem consentimento?", "Quando?"], "linhas": [["Flagrante delito (crime acontecendo)", "Sim", "A qualquer hora (dia ou noite)"], ["Desastre", "Sim", "A qualquer hora"], ["Prestar socorro", "Sim", "A qualquer hora"], ["Determinação judicial (ordem de um juiz)", "Sim", "**Somente durante o dia**"]] },
+          { "tipo": "complementar", "texto": "A Constituição não define o que é “dia”. Há critérios na doutrina e na legislação para isso, mas, para questões de literalidade, basta lembrar: ordem judicial só autoriza a entrada **durante o dia**." },
+          { "tipo": "p", "texto": "**Inciso XII — sigilo.** São invioláveis a correspondência, as comunicações telegráficas, os dados e as comunicações telefônicas. O texto só abre exceção expressa para o **último caso** (comunicações telefônicas), e com três exigências ao mesmo tempo:" },
+          { "tipo": "passos", "itens": ["**Ordem judicial** (não basta autorização de delegado ou promotor).", "**Nas hipóteses e na forma que a lei estabelecer.**", "**Para fins de investigação criminal ou instrução processual penal** (não serve para processo civil ou trabalhista)."] }
+        ]
+      },
+      {
+        "titulo": "6. Trabalho, informação e locomoção (XIII a XV)",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "XIII - é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer;\nXIV - é assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional;\nXV - é livre a locomoção no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens;", "fonte": "CF/88, art. 5º, XIII a XV — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "lista", "itens": [
+            "**XIII:** o trabalho é livre, mas a lei pode exigir qualificação (ex.: diploma e registro para médicos e advogados).",
+            "**XIV:** todos têm acesso à informação; o sigilo da fonte é resguardado **quando necessário ao exercício profissional** (ex.: jornalistas).",
+            "**XV:** a locomoção é livre no território nacional **em tempo de paz**; qualquer pessoa pode entrar, permanecer ou sair **com seus bens**, nos termos da lei."
+          ] }
+        ]
+      },
+      {
+        "titulo": "7. Reunião e associação (XVI a XXI)",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "XVI - todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente;\nXVII - é plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar;\nXVIII - a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento;\nXIX - as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado;\nXX - ninguém poderá ser compelido a associar-se ou a permanecer associado;\nXXI - as entidades associativas, quando expressamente autorizadas, têm legitimidade para representar seus filiados judicial ou extrajudicialmente;", "fonte": "CF/88, art. 5º, XVI a XXI — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "tabela", "cabecalho": ["Direito de reunião (XVI)", "Requisito"], "linhas": [["Forma", "Pacificamente, **sem armas**"], ["Local", "Locais **abertos ao público**"], ["Autorização", "**Independe** de autorização"], ["Exigência", "Apenas **prévio aviso** à autoridade competente"], ["Limite", "Não frustrar outra reunião **anteriormente convocada** para o mesmo local"]] },
+          { "tipo": "tabela", "cabecalho": ["Associações (XIX)", "Quem decide", "Exige trânsito em julgado?"], "linhas": [["Dissolução compulsória (fim da associação)", "Somente decisão judicial", "**Sim**"], ["Suspensão das atividades", "Somente decisão judicial", "**Não** (o texto só exige no primeiro caso)"]] },
+          { "tipo": "atencao", "titulo": "Pegadinhas clássicas", "texto": "Reunião **não** depende de autorização, só de **aviso prévio**. Associação **não** depende de autorização para ser criada (cooperativas, “na forma da lei”). Associação paramilitar é **vedada**. Para dissolver uma associação contra a vontade dela, é preciso decisão judicial **transitada em julgado**; para apenas suspender, basta decisão judicial." },
+          { "tipo": "p", "texto": "**XX e XXI:** ninguém é obrigado a se associar nem a continuar associado; e a associação só representa seus filiados, em juízo ou fora dele, **quando expressamente autorizada**." }
+        ]
+      },
+      {
+        "titulo": "8. Propriedade, desapropriação e requisição (XXII a XXVI)",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "XXII - é garantido o direito de propriedade;\nXXIII - a propriedade atenderá a sua função social;\nXXIV - a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição;\nXXV - no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano;\nXXVI - a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família, não será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva, dispondo a lei sobre os meios de financiar o seu desenvolvimento;", "fonte": "CF/88, art. 5º, XXII a XXVI — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "tabela", "cabecalho": ["", "Desapropriação (XXIV)", "Requisição (XXV)"], "linhas": [["O que é", "Perda definitiva da propriedade", "Uso temporário da propriedade"], ["Motivo", "Necessidade ou utilidade pública, ou interesse social", "**Iminente perigo público**"], ["Indenização", "**Justa e prévia, em dinheiro** (ressalvados os casos previstos na Constituição)", "**Ulterior** (posterior), **se houver dano**"]] },
+          { "tipo": "definicao", "termo": "Função social da propriedade (XXIII)", "texto": "A propriedade é garantida, mas deve ser usada de forma útil para a sociedade, e não apenas para o interesse do dono (por exemplo, não manter um terreno urbano abandonado indefinidamente)." },
+          { "tipo": "definicao", "termo": "Penhora (XXVI)", "texto": "Apreensão judicial de um bem para pagar uma dívida. A pequena propriedade rural trabalhada pela família não pode ser penhorada para pagar dívidas **decorrentes da sua atividade produtiva**." }
+        ]
+      },
+      {
+        "titulo": "9. Autores, inventos, herança e consumidor (XXVII a XXXII)",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "XXVII - aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de suas obras, transmissível aos herdeiros pelo tempo que a lei fixar;\nXXVIII - são assegurados, nos termos da lei:\na) a proteção às participações individuais em obras coletivas e à reprodução da imagem e voz humanas, inclusive nas atividades desportivas;\nb) o direito de fiscalização do aproveitamento econômico das obras que criarem ou de que participarem aos criadores, aos intérpretes e às respectivas representações sindicais e associativas;\nXXIX - a lei assegurará aos autores de inventos industriais privilégio temporário para sua utilização, bem como proteção às criações industriais, à propriedade das marcas, aos nomes de empresas e a outros signos distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País;\nXXX - é garantido o direito de herança;\nXXXI - a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do “de cujus”;\nXXXII - o Estado promoverá, na forma da lei, a defesa do consumidor;", "fonte": "CF/88, art. 5º, XXVII a XXXII — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "tabela", "cabecalho": ["Inciso", "Direito", "Detalhe que a prova cobra"], "linhas": [["XXVII", "Direito autoral", "Exclusivo do autor; **transmissível aos herdeiros pelo tempo que a lei fixar** (não é perpétuo)"], ["XXVIII", "Obras coletivas, imagem e voz", "Inclusive nas **atividades desportivas**"], ["XXIX", "Inventos industriais e marcas", "Privilégio **temporário** para inventos"], ["XXX", "Herança", "Garantida"], ["XXXI", "Bens de estrangeiros no Brasil", "Lei brasileira, em benefício de cônjuge ou filhos **brasileiros**, salvo se a lei do falecido for mais favorável"], ["XXXII", "Consumidor", "O Estado promoverá sua defesa, **na forma da lei**"]] },
+          { "tipo": "definicao", "termo": "“De cujus”", "texto": "Expressão latina usada para se referir à pessoa falecida cuja herança está sendo dividida." }
+        ]
+      },
+      {
+        "titulo": "10. Informação pública, petição e certidões (XXXIII e XXXIV)",
+        "blocos": [
+          { "tipo": "artigo-de-lei", "texto": "XXXIII - todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado;\nXXXIV - são a todos assegurados, independentemente do pagamento de taxas:\na) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;\nb) a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal;", "fonte": "CF/88, art. 5º, XXXIII e XXXIV — Planalto", "consultadoEm": "2026-10-30" },
+          { "tipo": "p", "texto": "**XXXIII:** os órgãos públicos devem prestar informações de interesse particular, coletivo ou geral, **no prazo da lei**, sob pena de responsabilidade. A exceção são as informações cujo sigilo seja **imprescindível à segurança da sociedade e do Estado**." },
+          { "tipo": "p", "texto": "**XXXIV:** independentemente do pagamento de **taxas**, todos podem: (a) **peticionar** aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder; (b) **obter certidões** em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal." },
+          { "tipo": "atencao", "titulo": "Ligação com o cargo", "texto": "O escrevente trabalha diretamente com certidões e requerimentos. O inciso XXXIV, “b”, garante a obtenção de certidões **sem pagamento de taxas** quando o objetivo é defender direitos ou esclarecer situações de interesse pessoal." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Legalidade (II)", "texto": "Um condomínio não pode multar um morador com base numa regra inventada na hora, sem previsão na convenção ou na lei. Ninguém é obrigado a fazer algo “senão em virtude de lei”." },
+      { "tipo": "exemplo", "titulo": "Casa (XI)", "texto": "Às 23h, policiais com mandado judicial de busca não podem entrar numa casa sem o consentimento do morador apenas com base nesse mandado, porque a ordem judicial só autoriza a entrada durante o dia. Se, porém, houver um crime em flagrante acontecendo lá dentro, podem entrar a qualquer hora." },
+      { "tipo": "exemplo", "titulo": "Reunião (XVI)", "texto": "Um grupo quer fazer uma manifestação pacífica numa praça. Não precisa pedir autorização, mas deve avisar previamente a autoridade competente e não pode frustrar outra reunião marcada antes para o mesmo local." },
+      { "tipo": "exemplo", "titulo": "Requisição (XXV)", "texto": "Durante uma enchente, a Defesa Civil usa um galpão particular como abrigo. O dono só será indenizado depois, e apenas se houver dano ao galpão." },
+      { "tipo": "exemplo", "titulo": "Certidão (XXXIV, b)", "texto": "Uma pessoa precisa de uma certidão de uma repartição pública para provar um direito num processo. A Constituição assegura a obtenção dessa certidão independentemente do pagamento de taxas." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Lendo a citação de um dispositivo",
+        "pergunta": "O que significa “art. 5º, XXXIV, ‘a’, da CF”? E o que ele garante?",
+        "passos": ["“Art. 5º” = artigo 5º da Constituição Federal.", "“XXXIV” = inciso trinta e quatro (algarismo romano: XXX = 30, IV = 4).", "“a” = alínea a desse inciso.", "Conteúdo: o direito de petição aos Poderes Públicos, em defesa de direitos ou contra ilegalidade ou abuso de poder, independentemente do pagamento de taxas."],
+        "resposta": "É o direito de petição, assegurado a todos sem pagamento de taxas."
+      },
+      {
+        "titulo": "Exemplo 2 — Identificando a palavra trocada",
+        "pergunta": "Certo ou errado: “A casa é asilo inviolável do indivíduo, podendo-se nela penetrar, sem consentimento do morador, a qualquer hora, por determinação judicial.”",
+        "passos": ["Localize o inciso: XI (casa).", "Separe as exceções: flagrante, desastre e socorro (qualquer hora) × determinação judicial (**durante o dia**).", "Compare com a frase: ela diz “a qualquer hora, por determinação judicial”.", "A palavra trocada foi “durante o dia” → “a qualquer hora”."],
+        "resposta": "Errado: por determinação judicial, a entrada só é permitida durante o dia."
+      },
+      {
+        "titulo": "Exemplo 3 — Dissolver × suspender associação",
+        "pergunta": "Uma associação pode ter suas atividades suspensas por decisão judicial ainda sujeita a recurso?",
+        "passos": ["Localize o inciso: XIX.", "Leia com atenção: “só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, **no primeiro caso**, o trânsito em julgado”.", "“Primeiro caso” = dissolução. A exigência de trânsito em julgado vale só para dissolver.", "Para suspender, basta decisão judicial (não precisa ser definitiva)."],
+        "resposta": "Sim. O trânsito em julgado só é exigido para a dissolução compulsória."
+      },
+      {
+        "titulo": "Exemplo 4 — Desapropriação × requisição",
+        "pergunta": "Em que caso a indenização é prévia e em que caso ela é posterior?",
+        "passos": ["Desapropriação (XXIV): o proprietário perde o bem definitivamente → indenização **justa e prévia, em dinheiro** (ressalvados os casos previstos na própria Constituição).", "Requisição (XXV): uso temporário em iminente perigo público → indenização **ulterior** (posterior), **se houver dano**.", "Dica: na desapropriação, o dono perde o bem, então recebe antes; na requisição, o bem é só usado, então o dono só recebe depois e apenas se houver prejuízo."],
+        "resposta": "Prévia na desapropriação; ulterior (e só se houver dano) na requisição."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de Direito Constitucional para cargos de nível médio. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Predominam questões de **literalidade**: “De acordo com a Constituição Federal, é correto afirmar que...”, com alternativas que reproduzem incisos e trocam uma palavra.",
+        "Trocas frequentes: “durante o dia” × “a qualquer hora”; “prévia” × “ulterior”; “independentemente de autorização” × “mediante autorização”; “decisão judicial” × “decisão administrativa”; “trânsito em julgado” exigido para suspender (errado).",
+        "Listas também são alteradas: os cinco direitos do caput, as hipóteses de entrada na casa, os tipos de sigilo do inciso XII.",
+        "Podem aparecer pequenos casos práticos (“Fulano quer fazer uma reunião...”) que pedem a aplicação direta do inciso.",
+        "Como Direito é eliminatório (mínimo de 50% no Bloco II), dominar a letra da lei é uma das formas mais seguras de garantir pontos."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Achar que a ordem judicial permite entrar na casa a qualquer hora.", "correcao": "Ordem judicial: só durante o dia. Flagrante, desastre e socorro: a qualquer hora." },
+      { "erro": "Achar que a reunião pública precisa de autorização.", "correcao": "Independe de autorização; exige apenas prévio aviso à autoridade competente." },
+      { "erro": "Exigir trânsito em julgado para suspender as atividades de uma associação.", "correcao": "O trânsito em julgado é exigido apenas para a dissolução compulsória." },
+      { "erro": "Trocar a indenização da desapropriação pela da requisição.", "correcao": "Desapropriação: justa, prévia e em dinheiro. Requisição: ulterior, se houver dano." },
+      { "erro": "Achar que a manifestação do pensamento pode ser anônima.", "correcao": "É livre a manifestação do pensamento, sendo vedado o anonimato." },
+      { "erro": "Pensar que qualquer sigilo pode ser quebrado por ordem judicial para qualquer processo.", "correcao": "O texto prevê a exceção para as comunicações telefônicas, por ordem judicial, para investigação criminal ou instrução processual penal." },
+      { "erro": "Incluir “saúde” ou “dignidade” na lista do caput.", "correcao": "Caput: vida, liberdade, igualdade, segurança e propriedade." },
+      { "erro": "Achar que o direito autoral é perpétuo para os herdeiros.", "correcao": "É transmissível aos herdeiros pelo tempo que a lei fixar." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Tema", "Inciso", "Guarde assim"],
+      "linhas": [
+        ["Caput", "—", "Vida, liberdade, igualdade, segurança, propriedade · brasileiros e estrangeiros residentes"],
+        ["Legalidade", "II", "Só a lei obriga a fazer ou deixar de fazer"],
+        ["Pensamento", "IV", "Livre, vedado o anonimato"],
+        ["Resposta", "V", "Proporcional ao agravo + indenização (material, moral, imagem)"],
+        ["Escusa de consciência", "VIII", "Perde direitos só quem recusa a obrigação E a prestação alternativa"],
+        ["Casa", "XI", "Flagrante, desastre, socorro: qualquer hora · ordem judicial: só de dia"],
+        ["Sigilo telefônico", "XII", "Ordem judicial + forma da lei + investigação criminal ou instrução processual penal"],
+        ["Reunião", "XVI", "Pacífica, sem armas, local aberto, sem autorização, com prévio aviso"],
+        ["Associação", "XVII a XXI", "Fins lícitos; paramilitar vedada; criação sem autorização; dissolver = decisão judicial transitada em julgado; suspender = decisão judicial"],
+        ["Desapropriação", "XXIV", "Justa, prévia, em dinheiro"],
+        ["Requisição", "XXV", "Iminente perigo público · indenização ulterior, se houver dano"],
+        ["Petição e certidões", "XXXIV", "Independentemente do pagamento de taxas"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Art. 5º — caput a XXXIV",
+      "filhos": [
+        { "rotulo": "Caput", "filhos": [{ "rotulo": "Brasileiros e estrangeiros residentes" }, { "rotulo": "Vida, liberdade, igualdade" }, { "rotulo": "Segurança, propriedade" }] },
+        { "rotulo": "Igualdade e legalidade", "filhos": [{ "rotulo": "I: homens e mulheres" }, { "rotulo": "II: só a lei obriga" }, { "rotulo": "III: sem tortura" }] },
+        { "rotulo": "Liberdades de expressão", "filhos": [{ "rotulo": "IV: sem anonimato" }, { "rotulo": "V: resposta + indenização" }, { "rotulo": "VI a VIII: crença e escusa" }, { "rotulo": "IX: sem censura ou licença" }] },
+        { "rotulo": "Privacidade", "filhos": [{ "rotulo": "X: intimidade e imagem" }, { "rotulo": "XI: casa (juiz só de dia)" }, { "rotulo": "XII: sigilo telefônico" }] },
+        { "rotulo": "Reunião e associação", "filhos": [{ "rotulo": "XVI: só aviso prévio" }, { "rotulo": "XVII: paramilitar vedada" }, { "rotulo": "XIX: dissolver exige trânsito" }] },
+        { "rotulo": "Propriedade", "filhos": [{ "rotulo": "XXIII: função social" }, { "rotulo": "XXIV: indenização prévia" }, { "rotulo": "XXV: indenização ulterior" }, { "rotulo": "XXVI: pequena rural" }] },
+        { "rotulo": "Outros", "filhos": [{ "rotulo": "XXVII a XXIX: autores e marcas" }, { "rotulo": "XXX e XXXI: herança" }, { "rotulo": "XXXII: consumidor" }, { "rotulo": "XXXIII e XXXIV: informação, petição" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-CON-C01-01", "tipo": "associacao", "enunciado": "Associe cada parte da norma ao seu símbolo.", "opcoes": ["Caput", "Inciso", "Alínea", "Parágrafo"], "itens": [
+        { "texto": "Texto principal do artigo", "resposta": "Caput" },
+        { "texto": "Numerado com algarismos romanos (I, II, III)", "resposta": "Inciso" },
+        { "texto": "Indicada por letras: a), b), c)", "resposta": "Alínea" },
+        { "texto": "Indicado pelo símbolo §", "resposta": "Parágrafo" }
+      ], "explicacao": "Caput é a “cabeça” do artigo; incisos usam algarismos romanos; alíneas, letras; parágrafos, o símbolo §." },
+      { "id": "EX-CON-C01-02", "tipo": "multipla", "enunciado": "Qual destes direitos NÃO está na lista do caput do art. 5º?", "alternativas": ["Vida", "Liberdade", "Saúde", "Segurança", "Propriedade"], "correta": 2, "explicacao": "O caput garante a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade. A saúde é direito social (art. 6º, Capítulo 3 deste estudo), não está nessa lista." },
+      { "id": "EX-CON-C01-03", "tipo": "certo-errado", "enunciado": "Por determinação judicial, é permitido entrar na casa de alguém, sem o seu consentimento, durante a noite.", "correta": false, "explicacao": "Errado. Por determinação judicial, somente durante o dia (art. 5º, XI). À noite, só em flagrante delito, desastre ou para prestar socorro." },
+      { "id": "EX-CON-C01-04", "tipo": "certo-errado", "enunciado": "A manifestação do pensamento é livre, sendo vedado o anonimato.", "correta": true, "explicacao": "Certo. É a literalidade do art. 5º, IV." },
+      { "id": "EX-CON-C01-05", "tipo": "lacuna", "enunciado": "Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, [1] de autorização, sendo apenas exigido [2] à autoridade competente.", "lacunas": [
+        { "opcoes": ["independentemente", "mediante pedido"], "resposta": "independentemente" },
+        { "opcoes": ["prévio aviso", "prévia autorização"], "resposta": "prévio aviso" }
+      ], "explicacao": "Art. 5º, XVI: a reunião independe de autorização; exige-se apenas prévio aviso." },
+      { "id": "EX-CON-C01-06", "tipo": "associacao", "enunciado": "Associe cada situação à forma de indenização prevista no art. 5º.", "opcoes": ["Justa e prévia, em dinheiro", "Ulterior, se houver dano"], "itens": [
+        { "texto": "Desapropriação por utilidade pública", "resposta": "Justa e prévia, em dinheiro" },
+        { "texto": "Uso de propriedade particular em iminente perigo público", "resposta": "Ulterior, se houver dano" },
+        { "texto": "Desapropriação por interesse social (regra geral do inciso XXIV)", "resposta": "Justa e prévia, em dinheiro" }
+      ], "explicacao": "Desapropriação (XXIV): justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição. Requisição (XXV): indenização ulterior, se houver dano." },
+      { "id": "EX-CON-C01-07", "tipo": "multipla", "enunciado": "Para dissolver compulsoriamente uma associação, a Constituição exige:", "alternativas": ["decisão administrativa do Poder Executivo", "decisão judicial, sem necessidade de trânsito em julgado", "decisão judicial transitada em julgado", "aprovação da maioria dos associados", "lei específica para cada associação"], "correta": 2, "explicacao": "Art. 5º, XIX: dissolução compulsória só por decisão judicial, exigindo-se o trânsito em julgado. Para suspender as atividades, basta decisão judicial." },
+      { "id": "EX-CON-C01-08", "tipo": "certo-errado", "enunciado": "A obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal, é assegurada independentemente do pagamento de taxas.", "correta": true, "explicacao": "Certo. Art. 5º, XXXIV, “b”." },
+      { "id": "EX-CON-C01-09", "tipo": "resposta-curta", "enunciado": "Explique, com suas palavras, as hipóteses em que se pode entrar na casa de alguém sem o consentimento do morador, separando as que valem a qualquer hora e a que vale só durante o dia.", "modelo": "Sem o consentimento do morador, pode-se entrar a qualquer hora em caso de flagrante delito, de desastre ou para prestar socorro. Por determinação judicial, a entrada só é permitida durante o dia (art. 5º, XI).", "criterios": ["Citei flagrante delito, desastre e prestação de socorro.", "Disse que essas três valem a qualquer hora (dia ou noite).", "Disse que a determinação judicial só autoriza a entrada durante o dia.", "Não incluí hipóteses que não estão no texto (como autorização de delegado)."] }
+    ],
+    "questoesEstiloVunesp": ["Q-CON-0001", "Q-CON-0002", "Q-CON-0003", "Q-CON-0004", "Q-CON-0005", "Q-CON-0006", "Q-CON-0007", "Q-CON-0008", "Q-CON-0009", "Q-CON-0010"],
+    "resumo": [
+      "A **Constituição** está no topo das normas; lei que a contraria é inconstitucional.",
+      "Artigo → **caput** (texto principal) → **incisos** (I, II...) → **alíneas** (a, b...) → **parágrafos** (§).",
+      "**Caput do art. 5º:** igualdade perante a lei; brasileiros e estrangeiros residentes; vida, liberdade, igualdade, segurança e propriedade.",
+      "**I a III:** igualdade entre homens e mulheres; legalidade (só a lei obriga); proibição da tortura.",
+      "**IV a IX:** pensamento livre sem anonimato; resposta proporcional ao agravo mais indenização; liberdade de crença; escusa de consciência; expressão sem censura ou licença.",
+      "**X a XII:** intimidade e imagem; casa inviolável (juiz só de dia; flagrante, desastre e socorro a qualquer hora); sigilo telefônico só por ordem judicial para fins penais.",
+      "**XIII a XXI:** trabalho, informação, locomoção; reunião sem autorização, com prévio aviso; associação livre (paramilitar vedada); dissolver exige decisão judicial transitada em julgado.",
+      "**XXII a XXVI:** propriedade com função social; desapropriação com indenização justa, prévia e em dinheiro; requisição com indenização ulterior se houver dano; pequena propriedade rural impenhorável por dívidas da atividade produtiva.",
+      "**XXVII a XXXIV:** direitos autorais e industriais, herança, consumidor, informação pública, petição e certidões independentemente de taxas."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Quais são os cinco direitos do caput do art. 5º?", "resposta": "Vida, liberdade, igualdade, segurança e propriedade." },
+      { "pergunta": "O que é o caput de um artigo?", "resposta": "O texto principal, que vem logo após o número do artigo." },
+      { "pergunta": "Por ordem judicial, pode-se entrar numa casa à noite?", "resposta": "Não. Por ordem judicial, só durante o dia." },
+      { "pergunta": "Reunião pública precisa de autorização?", "resposta": "Não. Exige apenas prévio aviso à autoridade competente." },
+      { "pergunta": "O que exige o trânsito em julgado: dissolver ou suspender associação?", "resposta": "Dissolver." },
+      { "pergunta": "Como é a indenização na desapropriação?", "resposta": "Justa, prévia e em dinheiro (ressalvados os casos previstos na Constituição)." },
+      { "pergunta": "E na requisição em iminente perigo público?", "resposta": "Ulterior, se houver dano." },
+      { "pergunta": "Certidões para defesa de direitos exigem pagamento de taxa?", "resposta": "Não: são asseguradas independentemente do pagamento de taxas." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Leitura ativa do art. 5º",
+      "instrucoes": [
+        "Leia em voz alta o caput e os incisos I a XXXIV (na seção 7 desta apostila), sublinhando as palavras que costumam ser trocadas: “anonimato”, “proporcional”, “durante o dia”, “último caso”, “prévio aviso”, “trânsito em julgado”, “prévia”, “ulterior”, “taxas”.",
+        "Faça cartões (papel ou celular) com o número do inciso de um lado e a palavra-chave do outro. Comece pelos incisos XI, XVI, XIX, XXIV e XXV.",
+        "Escreva três frases erradas “de propósito” trocando uma palavra de um inciso, e depois corrija cada uma. Isso treina o olhar para as pegadinhas.",
+        "Responda: qual inciso protege o seu trabalho futuro de expedir certidões? (Resposta: XXXIV, “b”.)"
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue dizer, para cada inciso estudado, qual é a palavra que costuma ser trocada.",
+      "checklist": [
+        "Sei identificar caput, inciso, alínea e parágrafo numa citação.",
+        "Sei de cor os cinco direitos do caput e quem é protegido.",
+        "Explico legalidade, proibição da tortura e liberdade de pensamento sem anonimato.",
+        "Sei quando perde direitos quem alega escusa de consciência.",
+        "Separo as hipóteses de entrada na casa (qualquer hora × só de dia).",
+        "Sei as três exigências para a quebra do sigilo telefônico.",
+        "Sei os requisitos da reunião e as regras de dissolução e suspensão de associações.",
+        "Diferencio desapropriação de requisição quanto à indenização."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%). Você pode refazer quantas vezes quiser.",
+      "questoes": ["Q-CON-0011", "Q-CON-0012", "Q-CON-0013", "Q-CON-0014", "Q-CON-0015", "Q-CON-0016"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

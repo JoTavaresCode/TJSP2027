@@ -1,0 +1,289 @@
+{
+  "id": "INF-C01",
+  "disciplina": "informatica",
+  "numero": 1,
+  "titulo": "Windows 10 ou superior",
+  "topicosEdital": ["INF-T01"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-10-30",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Exemplos, figuras e questões criados para fins didáticos. Microsoft, Windows, OneDrive e Microsoft 365 são marcas de seus titulares; este material não tem vínculo com a Microsoft.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco III, Informática: MS-Windows 10 ou superior (pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos do Microsoft 365).",
+    "Os atalhos e comportamentos descritos valem para as configurações padrão do Windows 10 e do Windows 11 em português. Algumas opções podem variar conforme a versão e a configuração do computador."
+  ],
+  "textos": [],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai conhecer os elementos da área de trabalho do Windows, entender a organização em pastas e arquivos, usar o Explorador de Arquivos para copiar, mover, renomear e excluir itens, saber o que são atalhos e a área de transferência, e reconhecer os atalhos de teclado mais cobrados em prova.",
+    "oQueVaiAprender": [
+      "O que são arquivos, pastas (diretórios), extensões e caminhos.",
+      "Os elementos da área de trabalho: ícones, barra de tarefas, menu Iniciar e área de notificação.",
+      "Como usar o Explorador de Arquivos.",
+      "A diferença entre **copiar** e **mover**, e o que acontece ao arrastar itens com o mouse.",
+      "Como funciona a **Lixeira** e a exclusão definitiva.",
+      "O que é um **atalho** e o que acontece quando ele é apagado.",
+      "Como funciona a **área de transferência** (copiar, recortar, colar e o histórico).",
+      "Os atalhos de teclado mais importantes.",
+      "Como o Windows se integra ao Microsoft 365 e ao OneDrive."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "O **Windows** é um **sistema operacional**: o programa principal do computador, que liga o equipamento, organiza os arquivos e permite que os outros programas (Word, Excel, navegador) funcionem. Ele é o “gerente” do computador." },
+      { "tipo": "p", "texto": "Imagine um escritório. As **pastas** são como as pastas de papelão do arquivo; os **arquivos** são os documentos dentro delas; a **área de trabalho** é a mesa onde você deixa o que está usando; a **Lixeira** é o cesto de papel, de onde ainda dá para recuperar algo jogado fora por engano. O Windows funciona com essa mesma lógica." },
+      { "tipo": "p", "texto": "Para o escrevente, o Windows é a ferramenta do dia inteiro: salvar e localizar documentos, organizar arquivos de processos, copiar textos de um lugar para outro. A prova tem 9 questões de Informática, e o edital começa justamente pelo Windows." },
+      { "tipo": "atencao", "titulo": "Estude com o computador aberto", "texto": "Informática se aprende fazendo. Sempre que a apostila citar um atalho ou um procedimento, teste no seu computador. Use uma pasta de testes com arquivos sem importância para praticar copiar, mover e excluir." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Sistema operacional", "texto": "Programa que gerencia o computador e permite o uso dos demais programas. Exemplos: Windows, Linux, macOS." },
+      { "tipo": "definicao", "termo": "Arquivo", "texto": "Conjunto de informações gravado com um nome: um documento, uma planilha, uma foto, um programa." },
+      { "tipo": "definicao", "termo": "Pasta (diretório)", "texto": "Local que agrupa arquivos e outras pastas. “Pasta” e “diretório” são sinônimos. Uma pasta dentro de outra é uma **subpasta**." },
+      { "tipo": "definicao", "termo": "Extensão", "texto": "Final do nome do arquivo, depois do ponto, que indica o tipo: relatorio**.docx** (Word), planilha**.xlsx** (Excel), contrato**.pdf** (PDF), foto**.jpg** (imagem), instalador**.exe** (programa executável)." },
+      { "tipo": "definicao", "termo": "Caminho", "texto": "Endereço completo de um arquivo ou pasta. Exemplo: C:\\Usuários\\Ana\\Documentos\\oficio.docx — unidade C:, pasta Usuários, subpasta Ana, subpasta Documentos, arquivo oficio.docx. As barras invertidas (\\) separam os níveis." },
+      { "tipo": "definicao", "termo": "Unidade de disco", "texto": "Dispositivo de armazenamento identificado por uma letra seguida de dois-pontos: C: (normalmente o disco principal), D:, E: (pen drives, outros discos)." },
+      { "tipo": "definicao", "termo": "Área de trabalho", "texto": "A tela principal que aparece depois de entrar no Windows, com o papel de parede, os ícones e a barra de tarefas." },
+      { "tipo": "definicao", "termo": "Barra de tarefas", "texto": "Barra (normalmente na parte de baixo da tela) com o botão Iniciar, a pesquisa, os programas fixados e abertos, e a área de notificação." },
+      { "tipo": "definicao", "termo": "Explorador de Arquivos", "texto": "Programa do Windows usado para navegar pelas pastas e manipular arquivos. Abre com a tecla Windows + E." },
+      { "tipo": "definicao", "termo": "Atalho", "texto": "Pequeno arquivo que aponta para outro item (programa, pasta, arquivo). Tem uma pequena seta no canto do ícone. Apagar o atalho **não** apaga o item original." },
+      { "tipo": "definicao", "termo": "Área de transferência", "texto": "Memória temporária onde o Windows guarda o que você copiou (Ctrl + C) ou recortou (Ctrl + X), até ser colado (Ctrl + V)." },
+      { "tipo": "definicao", "termo": "Lixeira", "texto": "Pasta especial para onde vão os itens excluídos do disco do computador. Dali eles podem ser restaurados ou apagados definitivamente." },
+      { "tipo": "definicao", "termo": "Microsoft 365", "texto": "Conjunto de aplicativos e serviços da Microsoft por assinatura: Word, Excel, PowerPoint, Outlook, Teams, OneDrive, OneNote e outros." },
+      { "tipo": "definicao", "termo": "OneDrive", "texto": "Serviço de armazenamento de arquivos na nuvem (na internet) da Microsoft, integrado ao Explorador de Arquivos do Windows." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. A área de trabalho e seus elementos",
+        "blocos": [
+          { "tipo": "figura", "legenda": "Esquema simplificado da área de trabalho do Windows (desenho didático, não é uma captura de tela real).", "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 300' role='img' aria-label='Esquema da área de trabalho: ícones à esquerda, janela aberta ao centro e barra de tarefas embaixo com botão Iniciar, pesquisa, programas e área de notificação'><rect width='560' height='300' fill='#e8edf6' stroke='#1b2a4a'/><g font-family='Segoe UI, Arial' font-size='11' fill='#1f2937' text-anchor='middle'><rect x='22' y='20' width='34' height='30' rx='4' fill='#ffffff' stroke='#1b2a4a'/><text x='39' y='64'>Lixeira</text><rect x='22' y='78' width='34' height='30' rx='4' fill='#fde7d5' stroke='#1b2a4a'/><text x='39' y='122'>Pasta</text><rect x='22' y='136' width='34' height='30' rx='4' fill='#ffffff' stroke='#1b2a4a'/><path d='M44,160 l8,0 l0,-8 z' fill='#1b2a4a'/><text x='39' y='180'>Atalho</text></g><rect x='120' y='30' width='330' height='190' rx='6' fill='#ffffff' stroke='#1b2a4a'/><rect x='120' y='30' width='330' height='26' rx='6' fill='#1b2a4a'/><text x='134' y='48' font-family='Segoe UI, Arial' font-size='12' fill='#ffffff'>Explorador de Arquivos</text><g font-family='Segoe UI, Arial' font-size='12' fill='#ffffff'><text x='398' y='48'>–</text><text x='414' y='48'>□</text><text x='432' y='48'>×</text></g><text x='285' y='130' text-anchor='middle' font-family='Segoe UI, Arial' font-size='12' fill='#4b5563'>Janela de um programa</text><rect x='0' y='262' width='560' height='38' fill='#1b2a4a'/><rect x='14' y='270' width='24' height='22' rx='3' fill='#c2410c'/><text x='26' y='286' text-anchor='middle' font-family='Segoe UI, Arial' font-size='11' fill='#ffffff'>⊞</text><rect x='48' y='270' width='120' height='22' rx='11' fill='#ffffff'/><text x='60' y='285' font-family='Segoe UI, Arial' font-size='11' fill='#4b5563'>Pesquisar</text><rect x='182' y='270' width='22' height='22' rx='3' fill='#e8edf6'/><rect x='212' y='270' width='22' height='22' rx='3' fill='#e8edf6'/><text x='520' y='285' text-anchor='middle' font-family='Segoe UI, Arial' font-size='11' fill='#ffffff'>10:30</text><g font-family='Segoe UI, Arial' font-size='11' fill='#9a3412'><text x='14' y='256'>Iniciar</text><text x='70' y='256'>Pesquisa</text><text x='176' y='256'>Programas</text><text x='452' y='256'>Área de notificação</text></g></svg>" },
+          { "tipo": "tabela", "cabecalho": ["Elemento", "Para que serve"], "linhas": [["Menu Iniciar (botão ⊞ ou tecla Windows)", "Acessar programas, configurações, desligar ou reiniciar o computador"], ["Caixa de pesquisa", "Encontrar programas, arquivos e configurações digitando o nome"], ["Ícones fixados / abertos na barra de tarefas", "Abrir programas rapidamente e alternar entre janelas abertas"], ["Área de notificação (canto direito)", "Relógio, volume, rede, bateria, avisos do sistema"], ["Ícones na área de trabalho", "Atalhos, pastas e arquivos colocados ali para acesso rápido"]] },
+          { "tipo": "tabela", "cabecalho": ["Botão da janela", "Função"], "linhas": [["– Minimizar", "Esconde a janela na barra de tarefas, sem fechar o programa"], ["□ Maximizar / Restaurar", "Faz a janela ocupar a tela inteira ou volta ao tamanho anterior"], ["× Fechar", "Fecha a janela (o mesmo que Alt + F4)"]] }
+        ]
+      },
+      {
+        "titulo": "2. Arquivos, pastas, extensões e caminhos",
+        "blocos": [
+          { "tipo": "p", "texto": "Todo arquivo tem um **nome** e, normalmente, uma **extensão** que indica o tipo. O Windows usa a extensão para saber qual programa vai abrir o arquivo." },
+          { "tipo": "tabela", "cabecalho": ["Extensão", "Tipo", "Programa que costuma abrir"], "linhas": [[".docx", "Documento de texto", "Word"], [".xlsx", "Planilha", "Excel"], [".pptx", "Apresentação", "PowerPoint"], [".pdf", "Documento portátil", "Leitor de PDF / navegador"], [".txt", "Texto simples", "Bloco de Notas"], [".jpg / .png", "Imagem", "Visualizador de fotos"], [".zip", "Arquivo compactado", "O próprio Windows (Extrair)"], [".exe", "Programa executável", "Executa um programa — cuidado com arquivos desconhecidos"]] },
+          { "tipo": "atencao", "titulo": "Caracteres proibidos em nomes", "texto": "Nomes de arquivos e pastas **não** podem conter os caracteres \\ / : * ? \" < > |. Espaços, acentos, hífen e números são permitidos." },
+          { "tipo": "p", "texto": "Por padrão, o Windows pode **ocultar as extensões** de tipos de arquivo conhecidos. Para exibi-las, no Explorador de Arquivos, use a opção “Extensões de nomes de arquivos” (no menu Exibir)." },
+          { "tipo": "p", "texto": "**Caminho:** em C:\\Usuários\\Ana\\Documentos\\Ofícios\\oficio-123.docx, lemos da esquerda para a direita: unidade C:, depois cada pasta, até o arquivo. No Explorador, a **barra de endereços** mostra o caminho da pasta atual." },
+          { "tipo": "atencao", "titulo": "Nome exibido × nome real", "texto": "No Windows em português, algumas pastas do sistema aparecem traduzidas no Explorador (“Usuários”, “Documentos”), mas o nome real no caminho é em inglês (C:\\Users\\Ana\\Documents). Nesta apostila, os exemplos usam os nomes em português para facilitar a leitura." }
+        ]
+      },
+      {
+        "titulo": "3. O Explorador de Arquivos",
+        "blocos": [
+          { "tipo": "p", "texto": "O Explorador de Arquivos abre com **Windows + E** (ou pelo ícone de pasta na barra de tarefas). À esquerda fica o **painel de navegação** (Acesso rápido/Início, OneDrive, Este Computador, Rede); à direita, o conteúdo da pasta aberta." },
+          { "tipo": "tabela", "cabecalho": ["Ação", "Como fazer"], "linhas": [["Criar nova pasta", "Ctrl + Shift + N, ou botão direito → Novo → Pasta"], ["Renomear", "Selecionar e pressionar **F2**, ou botão direito → Renomear"], ["Selecionar tudo", "Ctrl + A"], ["Selecionar vários itens separados", "Ctrl + clique em cada item"], ["Selecionar um intervalo contínuo", "Clique no primeiro e Shift + clique no último"], ["Atualizar a exibição", "F5"], ["Mudar o modo de exibição", "Menu Exibir: ícones grandes, lista, detalhes etc."], ["Ver propriedades (tamanho, data)", "Botão direito → Propriedades, ou Alt + Enter"]] },
+          { "tipo": "atencao", "texto": "No Windows 11, o menu do botão direito mostra as opções principais; para ver o menu completo, clique em “Mostrar mais opções” (ou use Shift + F10)." }
+        ]
+      },
+      {
+        "titulo": "4. Copiar, recortar, colar e mover",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Ação", "Atalho", "Resultado"], "linhas": [["Copiar", "Ctrl + C", "O item fica no lugar original e uma cópia vai para a área de transferência"], ["Recortar", "Ctrl + X", "O item será **movido** quando for colado"], ["Colar", "Ctrl + V", "Coloca o conteúdo da área de transferência no local atual"], ["Desfazer", "Ctrl + Z", "Desfaz a última ação"], ["Refazer", "Ctrl + Y", "Refaz a ação desfeita"]] },
+          { "tipo": "p", "texto": "**Arrastar e soltar com o mouse** tem um comportamento que é muito cobrado:" },
+          { "tipo": "tabela", "cabecalho": ["Como arrasta", "O que acontece"], "linhas": [["Para uma pasta **da mesma unidade** (ex.: de C: para C:)", "**Move** o item"], ["Para **outra unidade** (ex.: de C: para um pen drive E:)", "**Copia** o item"], ["Segurando **Ctrl**", "Sempre **copia**"], ["Segurando **Shift**", "Sempre **move**"], ["Segurando **Alt** (ou Ctrl + Shift)", "Cria um **atalho**"], ["Com o **botão direito** do mouse", "Ao soltar, aparece um menu: copiar aqui, mover aqui, criar atalhos aqui"]] },
+          { "tipo": "atencao", "titulo": "Dica de memorização", "texto": "Mesma unidade = **m**esma = **m**over. Unidade diferente = cópia (o original fica onde estava). Ctrl = **C**ópia." }
+        ]
+      },
+      {
+        "titulo": "5. Excluir, Lixeira e exclusão definitiva",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Ação", "Atalho", "Resultado"], "linhas": [["Excluir", "Delete (Del)", "Envia o item para a **Lixeira** (quando ele está no disco do computador)"], ["Excluir definitivamente", "**Shift + Delete**", "Apaga **sem passar pela Lixeira**; o Windows pede confirmação"], ["Restaurar", "Na Lixeira: botão direito → Restaurar", "Devolve o item ao **local original**"], ["Esvaziar a Lixeira", "Botão direito na Lixeira → Esvaziar Lixeira", "Apaga definitivamente tudo o que está nela"]] },
+          { "tipo": "atencao", "titulo": "Nem tudo vai para a Lixeira", "texto": "Itens excluídos de **pen drives**, **cartões de memória** e **pastas de rede** normalmente são apagados **definitivamente**, sem passar pela Lixeira. Também podem ser apagados direto itens maiores que o espaço reservado para a Lixeira." }
+        ]
+      },
+      {
+        "titulo": "6. Atalhos",
+        "blocos": [
+          { "tipo": "p", "texto": "Um **atalho** é um pequeno arquivo (com extensão .lnk) que apenas **aponta** para outro item. Ele serve para abrir rapidamente um programa, uma pasta ou um arquivo que está guardado em outro lugar. Reconhece-se o atalho pela **pequena seta** no canto inferior esquerdo do ícone." },
+          { "tipo": "tabela", "cabecalho": ["Situação", "Consequência"], "linhas": [["Apagar o atalho", "O item original **continua intacto**"], ["Apagar ou mover o item original", "O atalho pode **deixar de funcionar** (aponta para um lugar vazio)"], ["Copiar um atalho para um pen drive", "Copia apenas o “apontador”, e não o arquivo original"]] },
+          { "tipo": "p", "texto": "Para criar um atalho: botão direito no item → **Criar atalho** (no Windows 11, em “Mostrar mais opções”), ou arrastar com **Alt** pressionado." }
+        ]
+      },
+      {
+        "titulo": "7. Área de transferência e histórico",
+        "blocos": [
+          { "tipo": "p", "texto": "A **área de transferência** guarda o último item copiado ou recortado (texto, imagem, arquivo). Ao copiar outra coisa, o conteúdo anterior é substituído." },
+          { "tipo": "p", "texto": "O **histórico da área de transferência**, aberto com **Windows + V**, guarda vários itens copiados e permite escolher qual colar. Na primeira vez, o Windows pede para ativar o recurso. Itens podem ser **fixados** para não serem apagados." },
+          { "tipo": "atencao", "texto": "Ao **recortar** (Ctrl + X) um arquivo no Explorador, ele só sai do lugar original quando for **colado** em outro lugar. Se você não colar, nada acontece com o arquivo." }
+        ]
+      },
+      {
+        "titulo": "8. Atalhos de teclado essenciais",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Atalho", "Função"], "linhas": [["Windows", "Abre o menu Iniciar"], ["Windows + E", "Abre o Explorador de Arquivos"], ["Windows + D", "Mostra (ou oculta) a área de trabalho"], ["Windows + L", "Bloqueia o computador"], ["Windows + I", "Abre as Configurações"], ["Windows + R", "Abre a caixa Executar"], ["Windows + V", "Histórico da área de transferência"], ["Windows + Shift + S", "Captura de uma parte da tela (Ferramenta de Captura)"], ["Alt + Tab", "Alterna entre as janelas abertas"], ["Alt + F4", "Fecha a janela ativa (na área de trabalho, abre a opção de desligar)"], ["Ctrl + Shift + Esc", "Abre o Gerenciador de Tarefas"], ["F2", "Renomeia o item selecionado"], ["F5", "Atualiza a janela"], ["Ctrl + A / C / X / V / Z / Y", "Selecionar tudo / copiar / recortar / colar / desfazer / refazer"]] },
+          { "tipo": "atencao", "texto": "Windows + L **bloqueia** (a sessão continua aberta, exige senha para voltar). Não confunda com **desligar** nem com **sair** (encerrar a sessão)." }
+        ]
+      },
+      {
+        "titulo": "9. Programas, aplicativos e o Microsoft 365",
+        "blocos": [
+          { "tipo": "p", "texto": "Programas (aplicativos) são abertos pelo menu Iniciar, pela pesquisa ou com duplo clique num arquivo. Ao abrir um arquivo, o Windows usa o **programa padrão** para aquela extensão; para escolher outro, use botão direito → **Abrir com**." },
+          { "tipo": "p", "texto": "O **Microsoft 365** reúne Word, Excel, PowerPoint, Outlook, Teams, OneNote e o **OneDrive**. O OneDrive aparece no painel de navegação do Explorador: o que é salvo nessa pasta é sincronizado com a nuvem e pode ser acessado em outros dispositivos e compartilhado." },
+          { "tipo": "tabela", "cabecalho": ["Ícone de status no OneDrive", "Significado"], "linhas": [["Nuvem", "Disponível apenas online (baixa quando for aberto)"], ["Marca de seleção verde (contorno)", "Disponível neste dispositivo"], ["Círculo verde preenchido com marca branca", "Sempre manter neste dispositivo"], ["Setas circulares", "Sincronização em andamento"]] },
+          { "tipo": "complementar", "texto": "Word, Excel, Teams e OneDrive têm capítulos próprios (INF-C02, INF-C03 e INF-C05). Aqui basta saber como o Windows abre os arquivos e onde o OneDrive aparece." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Organizando processos", "texto": "A escrevente cria, em Documentos, uma pasta “2027” e, dentro dela, subpastas por mês. Caminho: C:\\Usuários\\Ana\\Documentos\\2027\\Março." },
+      { "tipo": "exemplo", "titulo": "Levando um arquivo para casa", "texto": "Ao arrastar um arquivo do disco C: para um pen drive (E:), o Windows copia: o original continua no computador." },
+      { "tipo": "exemplo", "titulo": "Reorganizando pastas", "texto": "Ao arrastar um arquivo de Documentos para Área de Trabalho (ambos em C:), o Windows move o arquivo." },
+      { "tipo": "exemplo", "titulo": "Deixando o computador sozinho", "texto": "Antes de sair da mesa para atender o balcão, pressione Windows + L. Os programas continuam abertos, mas ninguém acessa sem a sua senha." },
+      { "tipo": "exemplo", "titulo": "Juntando trechos de vários documentos", "texto": "Ative o histórico da área de transferência (Windows + V), copie vários trechos em sequência e depois cole cada um onde precisar, escolhendo no histórico." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Arrastar entre unidades",
+        "pergunta": "Um usuário arrasta, com o botão esquerdo do mouse e sem pressionar nenhuma tecla, o arquivo relatorio.docx da pasta C:\\Documentos para o pen drive E:. O que acontece?",
+        "passos": ["Identifique as unidades: origem C:, destino E: → **unidades diferentes**.", "Sem tecla pressionada, entre unidades diferentes o padrão é **copiar**.", "O arquivo continua em C:\\Documentos e uma cópia aparece em E:."],
+        "resposta": "O arquivo é copiado para o pen drive; o original permanece em C:."
+      },
+      {
+        "titulo": "Exemplo 2 — Atalho apagado",
+        "pergunta": "Há na área de trabalho um ícone com uma pequena seta, chamado “Planilha de prazos”. O usuário o exclui. O que acontece com a planilha?",
+        "passos": ["A seta no ícone indica que é um **atalho**.", "O atalho é só um apontador para o arquivo verdadeiro.", "Excluir o atalho não afeta o arquivo original."],
+        "resposta": "A planilha original continua intacta; apenas o atalho foi excluído."
+      },
+      {
+        "titulo": "Exemplo 3 — Exclusão definitiva",
+        "pergunta": "Qual combinação exclui um arquivo do disco C: sem enviá-lo para a Lixeira?",
+        "passos": ["Delete sozinho envia para a Lixeira.", "Shift + Delete exclui definitivamente (o Windows pede confirmação).", "Atenção: depois disso, o arquivo não aparece na Lixeira para ser restaurado."],
+        "resposta": "Shift + Delete."
+      },
+      {
+        "titulo": "Exemplo 4 — Nome de arquivo inválido",
+        "pergunta": "Qual destes nomes NÃO pode ser usado: “Ofício 12-2027.docx”, “Prazo: urgente.docx” ou “Relatório final.docx”?",
+        "passos": ["Lembre os caracteres proibidos: \\ / : * ? \" < > |", "“Ofício 12-2027.docx”: espaço, acento e hífen são permitidos.", "“Prazo: urgente.docx”: contém dois-pontos (:) → proibido.", "“Relatório final.docx”: permitido."],
+        "resposta": "“Prazo: urgente.docx”, por causa do caractere “:”."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de Informática de nível médio. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Questões costumam descrever uma situação (“um usuário selecionou um arquivo e pressionou...”) e pedir o resultado, ou pedir o atalho que realiza uma ação.",
+        "São muito cobrados: copiar × mover ao arrastar, Lixeira × Shift + Delete, efeito de apagar um atalho, F2 para renomear e os atalhos com a tecla Windows.",
+        "Alternativas erradas costumam trocar atalhos parecidos (Windows + D × Windows + L; Ctrl + X × Ctrl + C).",
+        "Pode haver perguntas sobre extensões e sobre o caminho de um arquivo.",
+        "O edital fala em “Windows 10 ou superior”: as questões costumam usar comportamentos comuns ao Windows 10 e ao 11, na configuração padrão em português."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Achar que arrastar sempre move o arquivo.", "correcao": "Na mesma unidade, move; para outra unidade, copia. Ctrl força a cópia; Shift força a movimentação." },
+      { "erro": "Achar que apagar o atalho apaga o arquivo.", "correcao": "O atalho é só um apontador; o original continua intacto." },
+      { "erro": "Achar que Shift + Delete envia para a Lixeira.", "correcao": "Shift + Delete exclui definitivamente; Delete envia para a Lixeira." },
+      { "erro": "Achar que arquivos excluídos do pen drive vão para a Lixeira.", "correcao": "De unidades removíveis e de rede, normalmente a exclusão é definitiva." },
+      { "erro": "Confundir Windows + D com Windows + L.", "correcao": "D = Desktop (área de trabalho); L = Lock (bloquear)." },
+      { "erro": "Usar dois-pontos ou barra no nome do arquivo.", "correcao": "Caracteres proibidos: \\ / : * ? \" < > |." },
+      { "erro": "Pensar que recortar apaga o arquivo imediatamente.", "correcao": "O arquivo recortado só sai do lugar quando é colado em outro local." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Ação", "Atalho / regra", "Lembre-se"],
+      "linhas": [
+        ["Explorador de Arquivos", "Windows + E", "E de Explorer"],
+        ["Área de trabalho", "Windows + D", "D de Desktop"],
+        ["Bloquear", "Windows + L", "L de Lock"],
+        ["Histórico da área de transferência", "Windows + V", "V de colar (como Ctrl + V)"],
+        ["Renomear", "F2", "—"],
+        ["Nova pasta", "Ctrl + Shift + N", "N de Nova"],
+        ["Excluir para a Lixeira", "Delete", "Dá para restaurar"],
+        ["Excluir definitivamente", "Shift + Delete", "Não passa pela Lixeira"],
+        ["Arrastar na mesma unidade", "Move", "Mesma = Move"],
+        ["Arrastar para outra unidade", "Copia", "Original fica"],
+        ["Arrastar com Ctrl / Shift / Alt", "Copia / Move / Cria atalho", "—"],
+        ["Atalho excluído", "Original intacto", "Seta no ícone"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Windows 10 ou superior",
+      "filhos": [
+        { "rotulo": "Área de trabalho", "filhos": [{ "rotulo": "Menu Iniciar" }, { "rotulo": "Barra de tarefas" }, { "rotulo": "Área de notificação" }] },
+        { "rotulo": "Arquivos e pastas", "filhos": [{ "rotulo": "Extensão: .docx, .pdf" }, { "rotulo": "Caminho: C:\\...\\arquivo" }, { "rotulo": "Proibidos: \\ / : * ? \" < > |" }] },
+        { "rotulo": "Explorador (Win + E)", "filhos": [{ "rotulo": "F2 renomeia" }, { "rotulo": "Ctrl + Shift + N nova pasta" }, { "rotulo": "Ctrl/Shift + clique seleciona" }] },
+        { "rotulo": "Copiar e mover", "filhos": [{ "rotulo": "Mesma unidade: move" }, { "rotulo": "Outra unidade: copia" }, { "rotulo": "Ctrl copia · Shift move" }] },
+        { "rotulo": "Excluir", "filhos": [{ "rotulo": "Delete: Lixeira" }, { "rotulo": "Shift + Delete: definitivo" }, { "rotulo": "Pen drive: definitivo" }] },
+        { "rotulo": "Atalhos e transferência", "filhos": [{ "rotulo": "Atalho: seta no ícone" }, { "rotulo": "Apagar atalho ≠ original" }, { "rotulo": "Win + V: histórico" }] },
+        { "rotulo": "Microsoft 365", "filhos": [{ "rotulo": "Abrir com" }, { "rotulo": "OneDrive no Explorador" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-INF-C01-01", "tipo": "associacao", "enunciado": "Associe cada atalho à sua função.", "opcoes": ["Abrir o Explorador de Arquivos", "Mostrar a área de trabalho", "Bloquear o computador", "Renomear o item selecionado"], "itens": [
+        { "texto": "Windows + E", "resposta": "Abrir o Explorador de Arquivos" },
+        { "texto": "Windows + D", "resposta": "Mostrar a área de trabalho" },
+        { "texto": "Windows + L", "resposta": "Bloquear o computador" },
+        { "texto": "F2", "resposta": "Renomear o item selecionado" }
+      ], "explicacao": "E = Explorer; D = Desktop; L = Lock; F2 = renomear." },
+      { "id": "EX-INF-C01-02", "tipo": "certo-errado", "enunciado": "Ao excluir um atalho da área de trabalho, o arquivo original também é excluído.", "correta": false, "explicacao": "Errado. O atalho é apenas um apontador; o arquivo original permanece intacto." },
+      { "id": "EX-INF-C01-03", "tipo": "multipla", "enunciado": "Qual combinação exclui um arquivo do disco do computador sem enviá-lo para a Lixeira?", "alternativas": ["Ctrl + Delete", "Alt + Delete", "Shift + Delete", "Ctrl + X", "Windows + Delete"], "correta": 2, "explicacao": "Shift + Delete exclui definitivamente, após confirmação. Ctrl + X apenas recorta." },
+      { "id": "EX-INF-C01-04", "tipo": "associacao", "enunciado": "O que acontece ao arrastar um arquivo com o botão esquerdo do mouse?", "opcoes": ["Move", "Copia", "Cria atalho"], "itens": [
+        { "texto": "De C:\\Documentos para C:\\Área de Trabalho, sem tecla", "resposta": "Move" },
+        { "texto": "De C:\\Documentos para o pen drive E:, sem tecla", "resposta": "Copia" },
+        { "texto": "Para outra pasta da mesma unidade, segurando Ctrl", "resposta": "Copia" },
+        { "texto": "Para o pen drive, segurando Shift", "resposta": "Move" },
+        { "texto": "Para a área de trabalho, segurando Alt", "resposta": "Cria atalho" }
+      ], "explicacao": "Sem tecla: mesma unidade move, outra unidade copia. Ctrl força cópia; Shift força movimentação; Alt cria atalho." },
+      { "id": "EX-INF-C01-05", "tipo": "multipla", "enunciado": "Qual nome de arquivo é inválido no Windows?", "alternativas": ["Ata da reunião.docx", "Relatório-2027.xlsx", "Prazo*urgente.pdf", "Ofício 15.docx", "Lista_de_presença.txt"], "correta": 2, "explicacao": "O asterisco (*) é um dos caracteres proibidos: \\ / : * ? \" < > |." },
+      { "id": "EX-INF-C01-06", "tipo": "certo-errado", "enunciado": "Arquivos excluídos de um pen drive normalmente vão para a Lixeira do computador.", "correta": false, "explicacao": "Errado. Itens excluídos de unidades removíveis normalmente são apagados definitivamente." },
+      { "id": "EX-INF-C01-07", "tipo": "lacuna", "enunciado": "Para copiar, uso [1]; para recortar, uso [2]; e para colar, uso Ctrl + V.", "lacunas": [
+        { "opcoes": ["Ctrl + C", "Ctrl + X", "Ctrl + Z"], "resposta": "Ctrl + C" },
+        { "opcoes": ["Ctrl + C", "Ctrl + X", "Ctrl + Z"], "resposta": "Ctrl + X" }
+      ], "explicacao": "Ctrl + C copia, Ctrl + X recorta, Ctrl + V cola e Ctrl + Z desfaz." },
+      { "id": "EX-INF-C01-08", "tipo": "multipla", "enunciado": "No caminho C:\\Usuários\\Ana\\Documentos\\oficio.docx, o que é “Documentos”?", "alternativas": ["A unidade de disco", "A extensão do arquivo", "Uma pasta", "O nome do arquivo", "Um atalho"], "correta": 2, "explicacao": "C: é a unidade; Usuários, Ana e Documentos são pastas; oficio é o nome e .docx a extensão." },
+      { "id": "EX-INF-C01-09", "tipo": "resposta-curta", "enunciado": "Explique a diferença entre copiar e recortar um arquivo, dizendo o que acontece com o arquivo original em cada caso.", "modelo": "Ao copiar (Ctrl + C) e colar, o arquivo original permanece no lugar e uma cópia é criada no destino. Ao recortar (Ctrl + X) e colar, o arquivo é movido: sai do lugar original e passa a existir só no destino — mas só depois de colado.", "criterios": ["Disse que, ao copiar, o original permanece.", "Disse que, ao recortar e colar, o arquivo é movido.", "Citei os atalhos Ctrl + C e Ctrl + X (ou equivalentes).", "Mencionei que o recorte só tem efeito ao colar."] }
+    ],
+    "questoesEstiloVunesp": ["Q-INF-0001", "Q-INF-0002", "Q-INF-0003", "Q-INF-0004", "Q-INF-0005", "Q-INF-0006", "Q-INF-0007", "Q-INF-0008", "Q-INF-0009", "Q-INF-0010"],
+    "resumo": [
+      "O **Windows** é o sistema operacional: gerencia o computador e os programas.",
+      "**Arquivos** têm nome e extensão (.docx, .xlsx, .pdf); **pastas** (diretórios) organizam arquivos; o **caminho** indica onde estão (C:\\pasta\\arquivo).",
+      "Nomes não podem ter \\ / : * ? \" < > |.",
+      "**Explorador de Arquivos:** Windows + E; F2 renomeia; Ctrl + Shift + N cria pasta; Ctrl + clique e Shift + clique selecionam.",
+      "**Arrastar:** mesma unidade move; outra unidade copia; Ctrl copia; Shift move; Alt cria atalho.",
+      "**Delete** envia para a Lixeira; **Shift + Delete** exclui definitivamente; itens de pen drive e rede normalmente não vão para a Lixeira.",
+      "**Atalho:** ícone com seta; apagar o atalho não apaga o original.",
+      "**Área de transferência:** Ctrl + C, Ctrl + X, Ctrl + V; histórico com Windows + V.",
+      "**Atalhos com a tecla Windows:** D (área de trabalho), L (bloquear), I (configurações), R (executar), Shift + S (captura).",
+      "O **OneDrive** (Microsoft 365) aparece no Explorador e sincroniza arquivos com a nuvem."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Qual atalho abre o Explorador de Arquivos?", "resposta": "Windows + E." },
+      { "pergunta": "Arrastar um arquivo de C: para um pen drive copia ou move?", "resposta": "Copia (unidades diferentes)." },
+      { "pergunta": "E arrastar entre duas pastas de C:?", "resposta": "Move (mesma unidade)." },
+      { "pergunta": "Shift + Delete faz o quê?", "resposta": "Exclui definitivamente, sem passar pela Lixeira." },
+      { "pergunta": "Como reconhecer um atalho?", "resposta": "Pela pequena seta no canto do ícone." },
+      { "pergunta": "Qual tecla renomeia um arquivo selecionado?", "resposta": "F2." },
+      { "pergunta": "O que faz Windows + L?", "resposta": "Bloqueia o computador." },
+      { "pergunta": "Como abrir o histórico da área de transferência?", "resposta": "Windows + V." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Laboratório de arquivos",
+      "instrucoes": [
+        "Crie em Documentos uma pasta chamada “Treino TJSP” (Ctrl + Shift + N) e, dentro dela, duas subpastas: “A” e “B”.",
+        "Crie um documento de texto em “A”, renomeie-o com F2 e tente usar o caractere “:” no nome para ver a mensagem do Windows.",
+        "Arraste o arquivo de “A” para “B” (move) e depois arraste segurando Ctrl (copia). Observe a diferença.",
+        "Crie um atalho do arquivo na área de trabalho, exclua o atalho e confira que o original continua em “B”.",
+        "Exclua um arquivo com Delete, restaure-o pela Lixeira; depois exclua uma cópia com Shift + Delete e veja que ela não aparece na Lixeira.",
+        "Teste Windows + D, Windows + E, Windows + V e Windows + L, anotando o que cada um faz."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue executar no computador todas as ações da tarefa prática sem consultar a apostila.",
+      "checklist": [
+        "Identifico os elementos da área de trabalho e da barra de tarefas.",
+        "Leio um caminho e reconheço unidade, pastas, nome e extensão.",
+        "Sei quais caracteres não podem ser usados em nomes.",
+        "Sei quando o arrastar copia, move ou cria atalho.",
+        "Diferencio Delete de Shift + Delete e sei o que não vai para a Lixeira.",
+        "Sei o que acontece ao excluir um atalho.",
+        "Uso copiar, recortar, colar e o histórico da área de transferência.",
+        "Conheço os atalhos com a tecla Windows mais cobrados."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Responda às 6 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%). Você pode refazer quantas vezes quiser.",
+      "questoes": ["Q-INF-0011", "Q-INF-0012", "Q-INF-0013", "Q-INF-0014", "Q-INF-0015", "Q-INF-0016"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

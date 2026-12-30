@@ -1,0 +1,23 @@
+{
+  "observacao": "Registro das consultas a textos legais oficiais usados nas apostilas. Cada trecho de lei citado nas apostilas indica a fonte e a data de consulta.",
+  "consultas": [
+    {
+      "norma": "Constituição da República Federativa do Brasil de 1988",
+      "fonte": "Portal da Legislação — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "consultadoEm": "2026-10-30",
+      "arquivoLocal": "fontes/legislacao/cf1988-planalto-consulta-2026-10-30.htm",
+      "trechosUsados": ["Art. 5º, caput e incisos I a XXXIV (capítulo CON-C01)"],
+      "observacoes": "Texto vigente extraído sem os trechos riscados (revogados). Nos incisos I a XXXIV, a página não indica redação dada por emenda; há remissões a leis nos incisos XI, XII e XXXIII."
+    },
+    {
+      "norma": "Código Penal — Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (texto compilado)",
+      "fonte": "Portal da Legislação — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "consultadoEm": "2026-11-09",
+      "arquivoLocal": "fontes/legislacao/codigo-penal-planalto-consulta-2026-11-09.htm",
+      "trechosUsados": ["Arts. 293 a 297 (capítulo PEN-C01)", "Arts. 298 a 305 (capítulo PEN-C02)","Arts. 18 e 33, caput, como apoio da introdução complementar (PEN-C01)"],
+      "observacoes": "Texto vigente extraído sem os trechos riscados (revogados). Art. 293, I e § 1º, com redação/inclusões da Lei nº 11.035/2004; art. 296, § 1º, III, e art. 297, §§ 3º e 4º, incluídos pela Lei nº 9.983/2000. Art. 298: rubrica com redação dada e parágrafo único incluído pela Lei nº 12.737/2012. Art. 299: a página remete à Lei nº 7.209/1984 (valor de multa em réis mantido no texto compilado)."
+    }
+  ]
+}

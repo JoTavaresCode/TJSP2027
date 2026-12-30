@@ -1,0 +1,326 @@
+{
+  "disciplina": "redacao",
+  "questoes": [
+    {
+      "id": "Q-RED-0049", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Conceito de tese", "dificuldade": 1,
+      "enunciado": "Em um texto dissertativo-argumentativo, a tese é",
+      "alternativas": {
+        "A": "a resposta à pergunta-problema, isto é, o ponto de vista defendido no texto.",
+        "B": "o título da redação.",
+        "C": "a frase temática copiada na introdução.",
+        "D": "o resumo dos textos da coletânea.",
+        "E": "a última frase da conclusão, sempre em forma de pergunta."
+      },
+      "correta": "A",
+      "justificativa": "A tese é o posicionamento do autor sobre o tema: a resposta à questão central que o tema propõe.",
+      "porQueErradas": {
+        "B": "O título não é avaliado e não é a tese.",
+        "C": "Copiar a frase temática não é tomar posição.",
+        "D": "Resumir a coletânea não é defender um ponto de vista.",
+        "E": "A tese é uma afirmação; não é pergunta."
+      }
+    },
+    {
+      "id": "Q-RED-0050", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Tese × constatação", "dificuldade": 2,
+      "enunciado": "Para o tema “Os desafios para reduzir o desperdício de alimentos no Brasil”, constitui uma tese, e não uma mera constatação:",
+      "alternativas": {
+        "A": "O Brasil desperdiça alimentos.",
+        "B": "Existem feiras e mercados no Brasil.",
+        "C": "O desperdício de alimentos persiste no Brasil principalmente pela falta de estrutura para redistribuir sobras.",
+        "D": "Alimentos estragam.",
+        "E": "Muitos alimentos são produzidos no campo."
+      },
+      "correta": "C",
+      "justificativa": "A frase assume uma posição (o desperdício persiste por um motivo principal), que precisa de argumentos para ser aceita.",
+      "porQueErradas": {
+        "A": "Apenas constata um fato.",
+        "B": "Apenas descreve.",
+        "D": "Constatação óbvia.",
+        "E": "Apenas descreve."
+      }
+    },
+    {
+      "id": "Q-RED-0051", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Exigência do edital", "dificuldade": 1,
+      "enunciado": "De acordo com o edital, no texto dissertativo-argumentativo é imprescindível",
+      "alternativas": {
+        "A": "a presença de um título criativo.",
+        "B": "a citação de pelo menos dois autores famosos.",
+        "C": "a proposta de intervenção detalhada na conclusão.",
+        "D": "a reprodução da frase temática no primeiro parágrafo.",
+        "E": "o posicionamento por parte do autor, a partir da defesa clara de um ponto de vista."
+      },
+      "correta": "E",
+      "justificativa": "Cap. XI, 7.1, “b”: “é imprescindível que haja um posicionamento por parte do(a) autor(a) da redação, a partir da defesa (clara) de um ponto de vista”.",
+      "porQueErradas": {
+        "A": "O título não é avaliado.",
+        "B": "Citar autores só por citar pode ser penalizado.",
+        "C": "A proposta de intervenção não é necessária (Cap. XI, 10, “f”).",
+        "D": "Não há essa exigência."
+      }
+    },
+    {
+      "id": "Q-RED-0052", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Defeitos da tese", "dificuldade": 2,
+      "enunciado": "A tese “Todos os idosos brasileiros vivem completamente isolados” apresenta o defeito de",
+      "alternativas": {
+        "A": "estar em 2ª pessoa.",
+        "B": "generalizar indevidamente, tornando a afirmação impossível de sustentar.",
+        "C": "ser uma pergunta.",
+        "D": "fugir ao tema.",
+        "E": "ser excessivamente específica."
+      },
+      "correta": "B",
+      "justificativa": "“Todos” e “completamente” tornam a afirmação absoluta; uma tese defensável usa quantificadores realistas.",
+      "porQueErradas": {
+        "A": "Não há 2ª pessoa.",
+        "C": "É uma afirmação.",
+        "D": "Trata do assunto do tema; o problema é a generalização.",
+        "E": "O defeito é o oposto: generalização."
+      }
+    },
+    {
+      "id": "Q-RED-0053", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Tese em forma de pergunta", "dificuldade": 1,
+      "enunciado": "Um candidato terminou a introdução com a frase “Por que ainda desperdiçamos tanto?”, pretendendo que ela fosse sua tese. Essa escolha",
+      "alternativas": {
+        "A": "é ideal, porque desperta o interesse do leitor.",
+        "B": "é obrigatória em textos argumentativos.",
+        "C": "substitui a necessidade de argumentos.",
+        "D": "não é adequada, pois uma pergunta não expressa posicionamento; a tese deve responder a ela.",
+        "E": "é adequada apenas se repetida na conclusão."
+      },
+      "correta": "D",
+      "justificativa": "A pergunta pode até aparecer como recurso, mas não substitui a tese, que é uma afirmação do ponto de vista defendido.",
+      "porQueErradas": {
+        "A": "Sem posição clara, falta o posicionamento exigido pelo edital.",
+        "B": "Não há essa exigência.",
+        "C": "Os argumentos continuam necessários.",
+        "E": "Repetir a pergunta não cria posicionamento."
+      }
+    },
+    {
+      "id": "Q-RED-0054", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Posição da tese", "dificuldade": 1,
+      "enunciado": "A posição mais segura para apresentar a tese em uma redação de quatro parágrafos é",
+      "alternativas": {
+        "A": "no título.",
+        "B": "apenas na conclusão.",
+        "C": "no fim da introdução, depois de uma contextualização breve.",
+        "D": "no meio do segundo parágrafo de desenvolvimento.",
+        "E": "fora do corpo do texto, nas linhas finais."
+      },
+      "correta": "C",
+      "justificativa": "No fim da introdução, o leitor já entende o assunto e passa a saber o que será defendido; os parágrafos seguintes desenvolvem as razões.",
+      "porQueErradas": {
+        "A": "O título não é avaliado.",
+        "B": "A conclusão retoma a tese; apresentá-la só no final dificulta a organização dos argumentos.",
+        "D": "O leitor ficaria sem saber o que é defendido por boa parte do texto.",
+        "E": "Fora do corpo do texto, nada é avaliado."
+      }
+    },
+    {
+      "id": "Q-RED-0055", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Coerência tese–desenvolvimento", "dificuldade": 2,
+      "enunciado": "A tese de uma redação anuncia “cidades pouco acessíveis” e “exclusão digital” como desafios para combater o isolamento de idosos. Para manter a coerência,",
+      "alternativas": {
+        "A": "cada parágrafo de desenvolvimento deve sustentar uma das razões anunciadas.",
+        "B": "o desenvolvimento deve tratar de outros desafios, para surpreender o leitor.",
+        "C": "a conclusão deve apresentar um terceiro desafio, ainda não discutido.",
+        "D": "o desenvolvimento deve tratar da história da aposentadoria no Brasil.",
+        "E": "as razões anunciadas não precisam ser retomadas."
+      },
+      "correta": "A",
+      "justificativa": "O desenvolvimento deve provar o que a tese afirma. O edital considera negativas a contradição entre as ideias e conclusões não decorrentes do que foi exposto.",
+      "porQueErradas": {
+        "B": "Desviar das razões anunciadas compromete a coerência.",
+        "C": "Conclusão com ideia nova não decorre do que foi exposto.",
+        "D": "Desvia da tese.",
+        "E": "As razões anunciadas precisam ser desenvolvidas."
+      }
+    },
+    {
+      "id": "Q-RED-0056", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Corrigindo tese genérica", "dificuldade": 2,
+      "enunciado": "A tese “O isolamento de idosos é um problema sério que merece atenção” é genérica. Uma reescrita adequada para o tema “Os desafios para combater o isolamento social de idosos no Brasil” é:",
+      "alternativas": {
+        "A": "O isolamento de idosos é um problema muito, muito sério.",
+        "B": "Eu acho que o isolamento dos idosos merece atenção de todos.",
+        "C": "Por que o isolamento de idosos é tão grave?",
+        "D": "Todos os idosos sofrem com o isolamento, sem exceção.",
+        "E": "O combate ao isolamento de idosos no Brasil esbarra em cidades pouco acessíveis e na exclusão digital de grande parte desse público."
+      },
+      "correta": "E",
+      "justificativa": "A reescrita responde à pergunta-problema (o que dificulta combater?), é específica, defensável, impessoal e anuncia duas razões.",
+      "porQueErradas": {
+        "A": "Continua genérica; apenas intensifica.",
+        "B": "Usa 1ª pessoa do singular e continua genérica.",
+        "C": "É pergunta, não posicionamento.",
+        "D": "Generaliza indevidamente."
+      }
+    },
+    {
+      "id": "Q-RED-0057", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Impessoalidade", "dificuldade": 1,
+      "enunciado": "Assinale a reescrita impessoal de “Eu defendo que você deve ler mais para entender o mundo”.",
+      "alternativas": {
+        "A": "Eu acredito que a leitura ajuda a entender o mundo.",
+        "B": "Você precisa ler mais.",
+        "C": "Na minha opinião, todos devem ler.",
+        "D": "A leitura frequente amplia a compreensão do mundo.",
+        "E": "Como eu disse, ler é bom."
+      },
+      "correta": "D",
+      "justificativa": "A frase afirma a ideia sem 1ª pessoa do singular e sem 2ª pessoa, atendendo à objetividade esperada (Cap. XI, 7.1, “b”).",
+      "porQueErradas": {
+        "A": "Mantém a 1ª pessoa do singular.",
+        "B": "Usa a 2ª pessoa.",
+        "C": "Usa a 1ª pessoa do singular (“minha opinião”).",
+        "E": "Usa a 1ª pessoa do singular."
+      }
+    },
+    {
+      "id": "Q-RED-0058", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Aspectos negativos", "dificuldade": 2,
+      "enunciado": "Entre os aspectos considerados negativos no critério “estrutura (gênero/tipo de texto e coerência)”, o edital inclui",
+      "alternativas": {
+        "A": "a apresentação da tese no fim da introdução.",
+        "B": "a contradição entre as ideias e a presença de conclusões não decorrentes do que foi previamente exposto.",
+        "C": "o uso de dois argumentos no desenvolvimento.",
+        "D": "o uso de linguagem impessoal.",
+        "E": "a retomada da tese na conclusão."
+      },
+      "correta": "B",
+      "justificativa": "Cap. XI, 7.1, “b”: são aspectos negativos, entre outros, a presença de contradição entre as ideias e a presença de conclusões não decorrentes do que foi previamente exposto.",
+      "porQueErradas": {
+        "A": "É uma estratégia adequada.",
+        "C": "Desenvolver argumentos é desejável.",
+        "D": "A objetividade é esperada.",
+        "E": "Retomar a tese dá coerência ao texto."
+      }
+    },
+    {
+      "id": "Q-RED-0059", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Identificação de tese adequada", "dificuldade": 2,
+      "textoBase": "TXT-RED-P2-FRASE",
+      "enunciado": "Para a Proposta 2 (“Os desafios para combater o isolamento social de idosos no Brasil”), a tese mais adequada é:",
+      "alternativas": {
+        "A": "Os idosos são importantes para a sociedade.",
+        "B": "O isolamento de idosos persiste no Brasil porque as cidades oferecem pouca acessibilidade e porque a inclusão digital ainda exclui grande parte desse público.",
+        "C": "Será que os idosos estão sozinhos?",
+        "D": "Todos os idosos do mundo vivem sozinhos.",
+        "E": "Eu acho triste ver idosos sozinhos."
+      },
+      "correta": "B",
+      "justificativa": "A tese responde à pergunta-problema, mantém o recorte (Brasil), é defensável, impessoal e anuncia duas razões.",
+      "porQueErradas": {
+        "A": "Genérica e fora do enfoque “desafios”.",
+        "C": "Pergunta, sem posicionamento.",
+        "D": "Generaliza e muda o delimitador.",
+        "E": "1ª pessoa do singular e sem posicionamento sobre os desafios."
+      }
+    },
+    {
+      "id": "Q-RED-0060", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Defeitos da tese", "dificuldade": 1,
+      "enunciado": "A tese “O desperdício de alimentos é um problema complexo que deve ser discutido por todos” tem como principal defeito ser",
+      "alternativas": {
+        "A": "em 1ª pessoa do singular.",
+        "B": "uma pergunta.",
+        "C": "uma fuga ao tema.",
+        "D": "genérica, sem indicar qual é o problema central nem por quê.",
+        "E": "longa demais."
+      },
+      "correta": "D",
+      "justificativa": "A frase não diz qual desafio impede a redução do desperdício nem apresenta razões: é genérica.",
+      "porQueErradas": {
+        "A": "Não há 1ª pessoa.",
+        "B": "É uma afirmação.",
+        "C": "Trata do assunto do tema; o problema é a falta de especificidade.",
+        "E": "O tamanho não é o problema."
+      }
+    },
+    {
+      "id": "Q-RED-0061", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Tese na conclusão", "dificuldade": 1,
+      "enunciado": "Na conclusão de uma redação, a tese deve ser",
+      "alternativas": {
+        "A": "retomada com outras palavras, mostrando que o desenvolvimento a confirmou.",
+        "B": "substituída por uma tese diferente.",
+        "C": "copiada exatamente como na introdução.",
+        "D": "transformada em pergunta.",
+        "E": "omitida, para não repetir ideias."
+      },
+      "correta": "A",
+      "justificativa": "A conclusão retoma a tese e fecha o raciocínio; deve decorrer do que foi exposto.",
+      "porQueErradas": {
+        "B": "Mudar a tese gera contradição.",
+        "C": "Copiar literalmente empobrece o texto; o ideal é retomar com outras palavras.",
+        "D": "Pergunta não fecha o raciocínio.",
+        "E": "Sem retomada, a conclusão fica desconectada."
+      }
+    },
+    {
+      "id": "Q-RED-0062", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03", "RED-T06"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Modelos prontos", "dificuldade": 2,
+      "enunciado": "Sobre o uso de teses e textos “coringa” memorizados, que se encaixariam em qualquer tema, o edital estabelece que",
+      "alternativas": {
+        "A": "são recomendados para ganhar tempo.",
+        "B": "valem ponto extra no critério de estrutura.",
+        "C": "só são penalizados se tiverem erros gramaticais.",
+        "D": "são permitidos se o candidato citar a fonte.",
+        "E": "a predominância de reprodução de modelos prontos leva à anulação da redação, e trechos reproduzidos de modelos são penalizados."
+      },
+      "correta": "E",
+      "justificativa": "Cap. XI, 10, “i”: serão anuladas as redações com predominância de reprodução de modelos prontos; trechos reproduzidos (copiados ou parafraseados) de modelos recebem nota mínima nos critérios “b”, “c” e “d”.",
+      "porQueErradas": {
+        "A": "O edital pune o uso de modelos prontos.",
+        "B": "Não há ponto extra; há penalização.",
+        "C": "A penalização independe de erros gramaticais.",
+        "D": "Citar a fonte não afasta a penalização."
+      }
+    },
+    {
+      "id": "Q-RED-0063", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Tese e organização", "dificuldade": 1,
+      "enunciado": "Quando a tese anuncia duas razões, a organização mais adequada para o desenvolvimento é",
+      "alternativas": {
+        "A": "um único parágrafo, com as duas razões misturadas.",
+        "B": "citar as razões apenas na conclusão.",
+        "C": "um parágrafo para cada razão, com explicação e exemplo.",
+        "D": "um parágrafo para cada razão, com uma frase em cada.",
+        "E": "não desenvolver as razões, já que foram anunciadas."
+      },
+      "correta": "C",
+      "justificativa": "Cada razão anunciada vira um parágrafo de desenvolvimento, com explicação e exemplo, o que garante coerência e desenvolvimento dos argumentos.",
+      "porQueErradas": {
+        "A": "Prejudica a organização e a coesão.",
+        "B": "As razões precisam ser desenvolvidas antes da conclusão.",
+        "D": "Parágrafos de um só período são aspecto negativo no critério coesão.",
+        "E": "A falta de desenvolvimento dos argumentos é aspecto negativo."
+      }
+    },
+    {
+      "id": "Q-RED-0064", "categoria": "autoral", "capitulo": "RED-C04", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Qualidades da tese", "dificuldade": 2,
+      "enunciado": "Para o tema “Caminhos para ampliar o acesso à leitura no Brasil”, a tese que reúne clareza, especificidade e impessoalidade é:",
+      "alternativas": {
+        "A": "Eu gosto muito de ler e acho que todos deveriam.",
+        "B": "Ler é bom.",
+        "C": "Como ampliar a leitura no Brasil?",
+        "D": "Ampliar o acesso à leitura no Brasil depende de bibliotecas públicas mais presentes nos bairros e do estímulo à leitura desde a infância.",
+        "E": "Todos os brasileiros odeiam ler."
+      },
+      "correta": "D",
+      "justificativa": "A tese responde ao enfoque “caminhos”, mantém o recorte, é impessoal e anuncia duas razões.",
+      "porQueErradas": {
+        "A": "1ª pessoa do singular e generalização.",
+        "B": "Constatação óbvia e genérica.",
+        "C": "Pergunta, não posicionamento.",
+        "E": "Generalização absurda e impossível de sustentar."
+      }
+    }
+  ]
+}

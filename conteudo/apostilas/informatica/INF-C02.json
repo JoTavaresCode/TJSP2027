@@ -1,0 +1,259 @@
+{
+  "id": "INF-C02",
+  "disciplina": "informatica",
+  "numero": 2,
+  "titulo": "Microsoft Word",
+  "topicosEdital": ["INF-T02"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-11-09",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Exemplos, figuras e questões criados para fins didáticos. Microsoft, Word e Microsoft 365 são marcas de seus titulares; este material não tem vínculo com a Microsoft.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco III, Informática: MS-Word (estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, tabelas, impressão, controle de quebras e numeração de páginas, legendas, índices, inserção de objetos, campos predefinidos, caixas de texto).",
+    "Os nomes de guias e comandos seguem o Word do Microsoft 365 em português, na configuração padrão. Nomes e posições podem variar conforme a versão.",
+    "Atalhos de teclado: a página de suporte da Microsoft em português (consultada em 09/11/2026) apresenta inconsistências entre atalhos da versão em inglês e da versão em português. Este capítulo destaca os atalhos consolidados e indica separadamente os que variam."
+  ],
+  "textos": [],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai reconhecer a estrutura da janela do Word e de suas guias, formatar fontes e parágrafos, trabalhar com marcadores, colunas, tabelas, cabeçalhos e rodapés, controlar quebras e numeração de páginas, inserir legendas, sumário, índice, campos, objetos e caixas de texto, imprimir documentos e usar os atalhos de teclado mais cobrados.",
+    "oQueVaiAprender": [
+      "A **estrutura** do Word: faixa de opções, guias, grupos e formatos de arquivo.",
+      "Formatação de **fonte** e de **parágrafo** (alinhamento, recuo, espaçamento).",
+      "**Marcadores** simbólicos e numéricos, **colunas** e **estilos**.",
+      "**Tabelas**: inserir, mesclar, dividir e converter.",
+      "**Cabeçalho, rodapé, quebras** de página e de seção e **numeração** de páginas.",
+      "**Legendas**, **sumário** e **índice**.",
+      "**Objetos, campos predefinidos e caixas de texto**.",
+      "**Impressão** e **atalhos** de teclado."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "O Word é o editor de textos do pacote Microsoft 365. No dia a dia do tribunal, ele é usado para redigir ofícios, certidões, minutas e relatórios. Na prova, as questões costumam perguntar **onde fica** um comando, **o que faz** um recurso ou **qual atalho** executa uma ação." },
+      { "tipo": "p", "texto": "Uma boa forma de estudar é associar cada recurso à **guia** em que ele aparece. Quase tudo o que a prova pergunta está em seis guias: **Página Inicial, Inserir, Layout, Referências, Revisão e Exibir**, além do menu **Arquivo**." },
+      { "tipo": "atencao", "titulo": "Sobre os atalhos", "texto": "Alguns atalhos mudam entre a versão em inglês e a versão em português do Word. Estude primeiro os atalhos **consolidados** (Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado, Ctrl+B salvar, Ctrl+P imprimir, Ctrl+Z desfazer). Os atalhos que variam estão em um quadro separado." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Faixa de Opções", "texto": "Área superior da janela que reúne os comandos, organizados em guias (Página Inicial, Inserir, Layout…) e, dentro de cada guia, em grupos (Fonte, Parágrafo, Estilos…)." },
+      { "tipo": "definicao", "termo": "Guia contextual", "texto": "Guia que só aparece quando um objeto está selecionado, por exemplo “Design da Tabela” e “Layout” ao clicar numa tabela." },
+      { "tipo": "definicao", "termo": "Formatação de fonte", "texto": "Afeta os caracteres: tipo de letra, tamanho, negrito, itálico, sublinhado, cor, tachado, sobrescrito, subscrito." },
+      { "tipo": "definicao", "termo": "Formatação de parágrafo", "texto": "Afeta o parágrafo inteiro: alinhamento, recuos, espaçamento entre linhas e antes/depois, marcadores e numeração." },
+      { "tipo": "definicao", "termo": "Estilo", "texto": "Conjunto de formatações com um nome (Normal, Título 1, Título 2…). Os estilos de título são a base do sumário automático." },
+      { "tipo": "definicao", "termo": "Quebra de seção", "texto": "Divide o documento em partes que podem ter configurações diferentes de página: orientação, margens, colunas, cabeçalhos e numeração." },
+      { "tipo": "definicao", "termo": "Campo", "texto": "Código que o Word preenche automaticamente e pode atualizar: número da página, total de páginas, data, nome do arquivo, autor." },
+      { "tipo": "definicao", "termo": ".docx", "texto": "Formato padrão de documento do Word. Outros: .dotx (modelo), .docm (documento com macros), .doc (formato antigo). O Word também salva/exporta em PDF." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Estrutura da janela e das guias",
+        "blocos": [
+          { "tipo": "figura", "legenda": "Esquema simplificado da faixa de opções do Word (desenho didático, não é uma captura de tela real).", "larguraMax": "560px", "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 200' role='img' aria-label='Esquema da janela do Word: barra de título, guias Arquivo, Página Inicial, Inserir, Design, Layout, Referências, Correspondências, Revisão e Exibir, grupos Área de Transferência, Fonte, Parágrafo e Estilos, área do documento e barra de status'><rect width='560' height='200' fill='#f4f6fb' stroke='#1b2a4a'/><rect width='560' height='24' fill='#1b4f9c'/><text x='280' y='16' font-family='Segoe UI, Arial' font-size='11' fill='#ffffff' text-anchor='middle'>Documento1 - Word</text><g font-family='Segoe UI, Arial' font-size='10' fill='#1f2937'><text x='8' y='40'>Arquivo</text><text x='54' y='40' font-weight='bold' fill='#1b4f9c'>Página Inicial</text><text x='130' y='40'>Inserir</text><text x='172' y='40'>Design</text><text x='214' y='40'>Layout</text><text x='256' y='40'>Referências</text><text x='322' y='40'>Correspondências</text><text x='414' y='40'>Revisão</text><text x='462' y='40'>Exibir</text></g><rect x='4' y='46' width='552' height='44' fill='#ffffff' stroke='#94a3b8'/><g font-family='Segoe UI, Arial' font-size='9' fill='#475569' text-anchor='middle'><rect x='10' y='50' width='96' height='36' fill='#eef2ff' stroke='#c7d2fe'/><text x='58' y='82'>Área de Transferência</text><rect x='112' y='50' width='130' height='36' fill='#eef2ff' stroke='#c7d2fe'/><text x='177' y='82'>Fonte</text><rect x='248' y='50' width='130' height='36' fill='#eef2ff' stroke='#c7d2fe'/><text x='313' y='82'>Parágrafo</text><rect x='384' y='50' width='110' height='36' fill='#eef2ff' stroke='#c7d2fe'/><text x='439' y='82'>Estilos</text><rect x='500' y='50' width='50' height='36' fill='#eef2ff' stroke='#c7d2fe'/><text x='525' y='82'>Edição</text></g><rect x='120' y='98' width='320' height='80' fill='#ffffff' stroke='#94a3b8'/><g stroke='#cbd5e1'><line x1='140' y1='116' x2='420' y2='116'/><line x1='140' y1='130' x2='420' y2='130'/><line x1='140' y1='144' x2='400' y2='144'/><line x1='140' y1='158' x2='360' y2='158'/></g><rect y='184' width='560' height='16' fill='#e2e8f0'/><text x='8' y='196' font-family='Segoe UI, Arial' font-size='9' fill='#334155'>Página 1 de 1 · 120 palavras</text><g font-family='Segoe UI, Arial' font-size='10' fill='#9a3412'><text x='452' y='140'>Área do</text><text x='452' y='152'>documento</text><text x='330' y='196'>Barra de status</text></g></svg>" },
+          { "tipo": "tabela", "cabecalho": ["Guia / menu", "O que você encontra"], "linhas": [
+            ["Arquivo", "Novo, Abrir, Salvar, Salvar como, Imprimir, Exportar (PDF), Informações"],
+            ["Página Inicial", "Área de Transferência (recortar, copiar, colar, Pincel de Formatação), Fonte, Parágrafo, Estilos, Edição (localizar, substituir)"],
+            ["Inserir", "Folha de Rosto, Página em Branco, Quebra de Página, Tabela, Imagens, Formas, SmartArt, Gráfico, Link, Cabeçalho, Rodapé, Número de Página, Caixa de Texto, Partes Rápidas (Campo), WordArt, Letra Capitular, Objeto, Símbolo, Equação"],
+            ["Design", "Temas, Marca d'Água, Cor da Página, Bordas de Página"],
+            ["Layout", "Margens, Orientação, Tamanho, Colunas, Quebras, Números de Linha, Hifenização, Recuo e Espaçamento"],
+            ["Referências", "Sumário, Notas de Rodapé, Citações e Bibliografia, Inserir Legenda, Índice de Ilustrações, Referência Cruzada, Marcar Entrada, Inserir Índice"],
+            ["Revisão", "Ortografia e Gramática (Editor), Contar Palavras, Comentários, Controlar Alterações, Comparar, Proteger"],
+            ["Exibir", "Modos de exibição (Modo de Leitura, Layout de Impressão, Layout da Web, Estrutura de Tópicos, Rascunho), Régua, Zoom"]
+          ] },
+          { "tipo": "atencao", "texto": "Em versões mais antigas, a guia **Layout** se chamava **Layout da Página**. Se a questão usar esse nome, trata-se da mesma guia." }
+        ]
+      },
+      {
+        "titulo": "2. Edição e formatação de fonte",
+        "blocos": [
+          { "tipo": "lista", "itens": ["Grupo **Fonte** (guia Página Inicial): tipo e tamanho da letra, negrito, itálico, sublinhado, tachado, subscrito (H₂O), sobrescrito (x²), cor da fonte, realce, maiúsculas e minúsculas.", "**Pincel de Formatação** (grupo Área de Transferência): copia a formatação de um trecho e aplica em outro. Com **um clique**, aplica uma vez; com **duplo clique**, fica ativo para várias aplicações até apertar Esc.", "**Localizar e Substituir** (grupo Edição): encontra palavras e troca por outras, inclusive todas de uma vez (“Substituir Tudo”)."] },
+          { "tipo": "tabela", "cabecalho": ["Atalho (consolidado)", "Ação"], "linhas": [["Ctrl+N", "Negrito"], ["Ctrl+I", "Itálico"], ["Ctrl+S", "Sublinhado"], ["Ctrl+] / Ctrl+[", "Aumentar / diminuir a fonte em 1 ponto"], ["Shift+F3", "Alternar entre maiúsculas e minúsculas"], ["Ctrl+X / Ctrl+C / Ctrl+V", "Recortar / Copiar / Colar"], ["Ctrl+Z", "Desfazer"], ["F4", "Repetir a última ação"]] }
+        ]
+      },
+      {
+        "titulo": "3. Parágrafos",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Alinhamento", "Efeito", "Atalho"], "linhas": [["À esquerda", "Texto encostado na margem esquerda", "Ctrl+Q"], ["Centralizado", "Texto no centro da linha", "Ctrl+E"], ["À direita", "Texto encostado na margem direita", "Varia (ver quadro de atalhos)"], ["Justificado", "Texto alinhado às duas margens", "Ctrl+J"]] },
+          { "tipo": "lista", "itens": ["**Recuo:** distância entre o texto e a margem (recuo à esquerda, à direita, de primeira linha e deslocamento). Pode ser ajustado na **régua**.", "**Espaçamento entre linhas:** simples, 1,5, duplo, exatamente, pelo menos, múltiplos.", "**Espaçamento antes e depois** do parágrafo.", "**Mostrar tudo (¶):** exibe marcas de parágrafo, espaços e tabulações, que não são impressas."] },
+          { "tipo": "atencao", "texto": "Para formatar um parágrafo, basta o cursor estar **dentro dele** — não é preciso selecionar todo o texto. Já a formatação de fonte só vale para o trecho selecionado (ou para o que for digitado em seguida)." }
+        ]
+      },
+      {
+        "titulo": "4. Marcadores, numeração, estilos e colunas",
+        "blocos": [
+          { "tipo": "lista", "itens": ["**Marcadores** (simbólicos): •, ▪, ✓… Grupo Parágrafo da guia Página Inicial.", "**Numeração** (numéricos): 1., a), I… no mesmo grupo.", "**Lista de vários níveis:** 1., 1.1, 1.1.1… útil para documentos com seções e subseções.", "**Estilos:** Normal, Título 1, Título 2, Citação… mudam a aparência de forma padronizada e alimentam o sumário.", "**Colunas** (guia Layout): divide o texto em duas ou mais colunas, como num jornal. Para começar uma nova coluna antes do fim da anterior, usa-se uma **quebra de coluna** (Ctrl+Shift+Enter)."] }
+        ]
+      },
+      {
+        "titulo": "5. Tabelas",
+        "blocos": [
+          { "tipo": "lista", "itens": ["**Inserir > Tabela**: escolhe-se o número de linhas e colunas.", "Ao clicar na tabela, surgem as guias contextuais **Design da Tabela** (estilos, bordas, sombreamento) e **Layout** (inserir/excluir linhas e colunas, **mesclar** e **dividir** células, alinhamento, **converter em texto**, **classificar**, **fórmula**).", "**Mesclar células:** une várias células em uma. **Dividir células:** separa uma célula em várias.", "Apertar **Tab** na última célula cria uma nova linha.", "É possível **converter texto em tabela** (Inserir > Tabela) e **tabela em texto** (guia Layout da tabela)."] }
+        ]
+      },
+      {
+        "titulo": "6. Cabeçalho, rodapé, quebras e numeração de páginas",
+        "blocos": [
+          { "tipo": "lista", "itens": ["**Cabeçalho e rodapé** (guia Inserir): área no topo e no pé de cada página, repetida automaticamente. Opções: **Primeira Página Diferente**, **Páginas Pares e Ímpares Diferentes** e **Vincular ao Anterior** (entre seções).", "**Número de Página** (guia Inserir): insere um campo que se atualiza sozinho, no início ou fim da página ou nas margens; permite formatar (1, 2, 3; i, ii, iii; a, b, c) e definir o número inicial.", "**Quebra de página** (Ctrl+Enter, ou Inserir > Quebra de Página, ou Layout > Quebras): o texto seguinte começa em nova página.", "**Quebra de seção** (Layout > Quebras): Próxima Página, Contínua, Página Par, Página Ímpar. Permite, por exemplo, uma página em paisagem no meio de um documento em retrato, ou numeração diferente em partes do documento.", "**Quebra de linha** manual (Shift+Enter): muda de linha sem criar novo parágrafo."] },
+          { "tipo": "p", "texto": "**Controle de quebras de parágrafo** (Parágrafo > Quebras de Linha e de Página): **Controle de linhas órfãs/viúvas** (evita uma linha isolada no topo ou no pé da página), **Manter com o próximo**, **Manter linhas juntas** e **Quebrar página antes**." },
+          { "tipo": "atencao", "texto": "Não use vários Enter para “empurrar” o texto para a próxima página: se o texto anterior mudar, tudo desalinha. Use **quebra de página**." }
+        ]
+      },
+      {
+        "titulo": "7. Legendas, sumário e índice",
+        "blocos": [
+          { "tipo": "lista", "itens": ["**Inserir Legenda** (guia Referências): adiciona rótulo numerado automaticamente a figuras, tabelas e equações (“Figura 1”, “Tabela 2”). Se uma figura for incluída antes, a numeração se ajusta.", "**Índice de Ilustrações** (Referências): lista as legendas com as páginas.", "**Sumário** (Referências): gerado a partir dos **estilos de título** (Título 1, Título 2…). Depois de alterar o texto, usa-se **Atualizar Sumário**.", "**Índice remissivo** (Referências): primeiro se usa **Marcar Entrada** nas palavras desejadas; depois, **Inserir Índice**, que lista as palavras em ordem alfabética com as páginas.", "**Notas de rodapé** (Referências): nota numerada no pé da página; **nota de fim** fica no final do documento."] },
+          { "tipo": "atencao", "titulo": "Sumário × índice", "texto": "**Sumário** segue a ordem do documento e se baseia nos títulos. **Índice remissivo** segue a ordem alfabética e se baseia nas entradas marcadas." }
+        ]
+      },
+      {
+        "titulo": "8. Objetos, campos predefinidos e caixas de texto",
+        "blocos": [
+          { "tipo": "lista", "itens": ["**Objetos** (guia Inserir): imagens, formas, ícones, SmartArt, gráficos, WordArt, equações e **Objeto** (insere outro arquivo, como uma planilha do Excel, incorporado ou vinculado).", "**Campos predefinidos** (Inserir > Partes Rápidas > Campo): Page (número da página), NumPages (total de páginas), Date (data), FileName (nome do arquivo), Author (autor) etc. Os campos podem ser atualizados com **F9**.", "**Caixa de Texto** (Inserir > Caixa de Texto): bloco de texto independente, que pode ser posicionado livremente na página, com bordas e preenchimento próprios.", "**Letra Capitular** (Inserir): primeira letra do parágrafo em destaque, ocupando várias linhas.", "**Disposição do texto** de imagens: Alinhado com o Texto, Quadrado, Comportamento Atrás do Texto, Na Frente do Texto etc."] }
+        ]
+      },
+      {
+        "titulo": "9. Impressão e atalhos",
+        "blocos": [
+          { "tipo": "lista", "itens": ["**Arquivo > Imprimir** (Ctrl+P): mostra a visualização de impressão e as opções — impressora, número de cópias, **imprimir todas as páginas, a página atual, a seleção ou um intervalo personalizado**, frente e verso, orientação, tamanho do papel, margens e páginas por folha.", "**Exportar** (ou Salvar como) em **PDF**: gera um arquivo que mantém a aparência do documento."] },
+          { "tipo": "tabela", "cabecalho": ["Atalho consolidado", "Ação"], "linhas": [["Ctrl+B", "Salvar"], ["F12", "Salvar como"], ["Ctrl+O", "Novo documento"], ["Ctrl+P", "Imprimir"], ["Ctrl+W", "Fechar o documento"], ["Ctrl+Enter", "Quebra de página"], ["Ctrl+Shift+Enter", "Quebra de coluna"], ["Shift+Enter", "Quebra de linha"], ["Ctrl+K", "Inserir hiperlink"], ["F7", "Ortografia e gramática (Editor)"], ["F9", "Atualizar campos selecionados"]] },
+          { "tipo": "tabela", "cabecalho": ["Ação", "Atalhos que variam conforme idioma/versão"], "linhas": [["Alinhar à direita", "Ctrl+G (português) · Ctrl+R (inglês)"], ["Selecionar tudo", "Ctrl+T (português) · Ctrl+A (inglês)"], ["Abrir", "Ctrl+A (português) · Ctrl+O (inglês)"], ["Localizar", "Ctrl+L (português) · Ctrl+F (inglês)"], ["Substituir", "Ctrl+U (português) · Ctrl+H (inglês)"], ["Refazer", "Ctrl+R (português) · Ctrl+Y (inglês)"]] },
+          { "tipo": "aviso", "texto": "A página oficial de suporte da Microsoft em português, consultada em 09/11/2026, mistura atalhos das duas versões. Quando uma questão usar um atalho desse quadro, leia com atenção o enunciado (versão e idioma indicados)." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Ofício padronizado", "texto": "Use estilos para os títulos, cabeçalho com o brasão e o nome da unidade, e rodapé com “Página X de Y” (campos Page e NumPages)." },
+      { "tipo": "exemplo", "titulo": "Anexo em paisagem", "texto": "Para incluir uma tabela larga em paisagem no meio de um relatório em retrato, insira quebras de seção (Próxima Página) antes e depois e mude a orientação só daquela seção." },
+      { "tipo": "exemplo", "titulo": "Relatório com sumário", "texto": "Aplique Título 1 aos capítulos e Título 2 às subseções; depois, Referências > Sumário. Ao final da revisão, clique em Atualizar Sumário." },
+      { "tipo": "exemplo", "titulo": "Mesma formatação em vários trechos", "texto": "Dê duplo clique no Pincel de Formatação e clique em cada trecho; aperte Esc para terminar." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Onde fica?",
+        "pergunta": "Um usuário quer dividir o texto de uma página em duas colunas. Qual guia ele deve usar?",
+        "passos": ["Colunas é uma configuração de página.", "Configurações de página ficam na guia Layout."],
+        "resposta": "Guia Layout > Colunas."
+      },
+      {
+        "titulo": "Exemplo 2 — Numeração diferente",
+        "pergunta": "Num relatório, as páginas iniciais devem ser numeradas em algarismos romanos e o corpo do texto, em arábicos, começando do 1. O que é necessário?",
+        "passos": ["Configurações diferentes de numeração exigem partes independentes do documento.", "Insere-se uma quebra de seção entre as partes.", "Na segunda seção, desmarca-se “Vincular ao Anterior” e formata-se o número de página para começar em 1."],
+        "resposta": "Quebra de seção + formatação do número de página em cada seção."
+      },
+      {
+        "titulo": "Exemplo 3 — Sumário não atualizado",
+        "pergunta": "Depois de incluir um novo capítulo, o sumário continua mostrando as páginas antigas. Por quê?",
+        "passos": ["O sumário é um campo gerado a partir dos títulos.", "Ele não se atualiza sozinho a cada alteração.", "É preciso usar Atualizar Sumário (ou F9 com ele selecionado)."],
+        "resposta": "Falta atualizar o sumário."
+      },
+      {
+        "titulo": "Exemplo 4 — Atalho",
+        "pergunta": "Qual atalho insere uma quebra de página no Word?",
+        "passos": ["Ctrl+Enter insere quebra de página.", "Shift+Enter insere quebra de linha; Ctrl+Shift+Enter, quebra de coluna."],
+        "resposta": "Ctrl+Enter."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de Informática de nível médio. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Questões de “em qual guia está o comando X?” são frequentes (Layout × Inserir × Referências).",
+        "Atalhos de formatação (negrito, itálico, sublinhado, alinhamentos) e de quebras são cobrados com frequência; observe a versão indicada no enunciado.",
+        "Recursos de documentos longos (sumário, legendas, índice, quebras de seção) aparecem em situações práticas.",
+        "As alternativas erradas costumam trocar nomes parecidos: quebra de página × quebra de seção, sumário × índice, mesclar × dividir."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Procurar Colunas, Margens e Orientação na guia Inserir.", "correcao": "Ficam na guia **Layout**." },
+      { "erro": "Procurar Sumário e Legendas na guia Inserir.", "correcao": "Ficam na guia **Referências**." },
+      { "erro": "Confundir quebra de página com quebra de seção.", "correcao": "Quebra de página só muda de página; a de seção permite configurações diferentes (orientação, numeração, colunas)." },
+      { "erro": "Achar que o sumário se atualiza sozinho.", "correcao": "É preciso usar **Atualizar Sumário**." },
+      { "erro": "Confundir sumário com índice remissivo.", "correcao": "Sumário: ordem do documento, títulos. Índice: ordem alfabética, entradas marcadas." },
+      { "erro": "Usar vários Enter para mudar de página.", "correcao": "Use **Ctrl+Enter** (quebra de página)." },
+      { "erro": "Achar que Ctrl+S salva no Word em português.", "correcao": "Ctrl+S é **sublinhado**; salvar é **Ctrl+B**." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Preciso de…", "Onde", "Atalho / dica"],
+      "linhas": [
+        ["Negrito, itálico, sublinhado", "Página Inicial > Fonte", "Ctrl+N, Ctrl+I, Ctrl+S"],
+        ["Centralizar / justificar", "Página Inicial > Parágrafo", "Ctrl+E / Ctrl+J"],
+        ["Marcadores e numeração", "Página Inicial > Parágrafo", "Lista de vários níveis"],
+        ["Colunas, margens, orientação", "Layout", "Quebra de coluna: Ctrl+Shift+Enter"],
+        ["Quebra de página", "Inserir ou Layout > Quebras", "Ctrl+Enter"],
+        ["Cabeçalho, rodapé, nº de página", "Inserir", "Primeira página diferente"],
+        ["Sumário, legenda, índice, nota de rodapé", "Referências", "Sumário depende dos estilos de título"],
+        ["Ortografia", "Revisão", "F7"],
+        ["Campos", "Inserir > Partes Rápidas > Campo", "Atualizar: F9"],
+        ["Salvar / imprimir", "Arquivo", "Ctrl+B / Ctrl+P"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Microsoft Word",
+      "filhos": [
+        { "rotulo": "Página Inicial", "filhos": [{ "rotulo": "Fonte" }, { "rotulo": "Parágrafo" }, { "rotulo": "Estilos" }, { "rotulo": "Pincel" }] },
+        { "rotulo": "Inserir", "filhos": [{ "rotulo": "Tabela" }, { "rotulo": "Cabeçalho/rodapé" }, { "rotulo": "Caixa de texto" }, { "rotulo": "Campo" }] },
+        { "rotulo": "Layout", "filhos": [{ "rotulo": "Margens" }, { "rotulo": "Colunas" }, { "rotulo": "Quebras" }] },
+        { "rotulo": "Referências", "filhos": [{ "rotulo": "Sumário" }, { "rotulo": "Legendas" }, { "rotulo": "Índice" }] },
+        { "rotulo": "Atalhos", "filhos": [{ "rotulo": "Ctrl+N/I/S" }, { "rotulo": "Ctrl+B salvar" }, { "rotulo": "Ctrl+Enter" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-INF-C02-01", "tipo": "associacao", "enunciado": "Associe cada recurso à guia em que ele se encontra no Word.", "opcoes": ["Página Inicial", "Inserir", "Layout", "Referências"], "itens": [
+        { "texto": "Colunas", "resposta": "Layout" },
+        { "texto": "Sumário", "resposta": "Referências" },
+        { "texto": "Caixa de Texto", "resposta": "Inserir" },
+        { "texto": "Pincel de Formatação", "resposta": "Página Inicial" }
+      ], "explicacao": "Colunas: Layout. Sumário: Referências. Caixa de Texto: Inserir. Pincel de Formatação: Página Inicial (Área de Transferência)." },
+      { "id": "EX-INF-C02-02", "tipo": "multipla", "enunciado": "No Word em português, o atalho Ctrl+N aplica", "alternativas": ["novo documento.", "itálico.", "negrito.", "numeração.", "sublinhado."], "correta": 2, "explicacao": "Ctrl+N é negrito na versão em português." },
+      { "id": "EX-INF-C02-03", "tipo": "certo-errado", "enunciado": "A quebra de seção permite usar orientação paisagem em apenas algumas páginas de um documento em retrato.", "correta": true, "explicacao": "Certo. Cada seção pode ter orientação, margens, colunas e cabeçalhos próprios." },
+      { "id": "EX-INF-C02-04", "tipo": "lacuna", "enunciado": "O sumário automático do Word é gerado a partir dos [1]. Já o índice remissivo é gerado a partir das [2].", "lacunas": [
+        { "opcoes": ["estilos de título", "notas de rodapé"], "resposta": "estilos de título" },
+        { "opcoes": ["entradas marcadas", "legendas"], "resposta": "entradas marcadas" }
+      ], "explicacao": "Sumário: estilos Título 1, Título 2… Índice: Marcar Entrada e depois Inserir Índice." },
+      { "id": "EX-INF-C02-05", "tipo": "multipla", "enunciado": "Para unir três células de uma tabela em uma só, usa-se o comando", "alternativas": ["Dividir Células.", "Mesclar Células.", "Converter em Texto.", "Classificar.", "Distribuir Colunas."], "correta": 1, "explicacao": "Mesclar Células une várias células; Dividir Células faz o contrário." },
+      { "id": "EX-INF-C02-06", "tipo": "certo-errado", "enunciado": "Com duplo clique no Pincel de Formatação, é possível aplicar a mesma formatação em vários trechos seguidos.", "correta": true, "explicacao": "Certo. Ele fica ativo até que se aperte Esc ou se clique novamente no botão." },
+      { "id": "EX-INF-C02-07", "tipo": "multipla", "enunciado": "O atalho Ctrl+Enter, no Word, insere", "alternativas": ["quebra de linha.", "quebra de coluna.", "quebra de seção contínua.", "quebra de página.", "novo parágrafo."], "correta": 3, "explicacao": "Ctrl+Enter: quebra de página. Shift+Enter: quebra de linha. Ctrl+Shift+Enter: quebra de coluna." },
+      { "id": "EX-INF-C02-08", "tipo": "certo-errado", "enunciado": "Para alterar o alinhamento de um parágrafo, é obrigatório selecionar todo o texto do parágrafo.", "correta": false, "explicacao": "Errado. Basta posicionar o cursor dentro do parágrafo." },
+      { "id": "EX-INF-C02-09", "tipo": "resposta-curta", "enunciado": "Descreva os passos para que um documento de 20 páginas tenha, no rodapé, a indicação “Página X de Y” e um sumário atualizado.", "modelo": "Aplico estilos de título aos capítulos; insiro o rodapé (Inserir > Rodapé) e, nele, os campos de número da página (Page) e total de páginas (NumPages), com o texto “Página … de …”; insiro o sumário em Referências > Sumário e, depois de concluir o texto, uso Atualizar Sumário.", "criterios": ["Mencionei os estilos de título como base do sumário.", "Indiquei o rodapé e os campos de número de página e total de páginas.", "Indiquei a guia Referências para o sumário.", "Lembrei de atualizar o sumário no final."] }
+    ],
+    "questoesEstiloVunesp": ["Q-INF-0017", "Q-INF-0018", "Q-INF-0019", "Q-INF-0020", "Q-INF-0021", "Q-INF-0022", "Q-INF-0023", "Q-INF-0024", "Q-INF-0025", "Q-INF-0026"],
+    "resumo": [
+      "Guias principais: **Página Inicial** (fonte, parágrafo, estilos), **Inserir** (tabela, cabeçalho, rodapé, número de página, caixa de texto, objetos, campos), **Layout** (margens, orientação, colunas, quebras), **Referências** (sumário, legendas, índice, notas), **Revisão** (ortografia, comentários) e **Exibir**.",
+      "Formatação de fonte afeta caracteres; de parágrafo, o parágrafo inteiro.",
+      "**Quebra de página** muda de página; **quebra de seção** permite configurações diferentes em partes do documento.",
+      "**Sumário** usa estilos de título e precisa ser atualizado; **índice** usa entradas marcadas.",
+      "**Campos** (número de página, data, total de páginas) se atualizam com F9.",
+      "Atalhos consolidados: Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado, Ctrl+B salvar, Ctrl+P imprimir, Ctrl+E centralizar, Ctrl+J justificar, Ctrl+Enter quebra de página, F7 ortografia."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Em que guia ficam Margens, Orientação e Colunas?", "resposta": "Layout." },
+      { "pergunta": "Em que guia fica Inserir Legenda?", "resposta": "Referências." },
+      { "pergunta": "Atalho para salvar no Word em português?", "resposta": "Ctrl+B." },
+      { "pergunta": "Atalho para quebra de página?", "resposta": "Ctrl+Enter." },
+      { "pergunta": "O que permite numeração diferente em partes do documento?", "resposta": "Quebra de seção." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Montando um relatório no Word",
+      "instrucoes": [
+        "Crie um documento com três títulos (estilo Título 1) e alguns parágrafos.",
+        "Insira rodapé com “Página X de Y”.",
+        "Insira uma tabela 3 × 3, mescle as células da primeira linha e adicione uma legenda.",
+        "Gere o sumário, acrescente mais um título e atualize o sumário.",
+        "Insira uma quebra de seção e coloque a última página em paisagem."
+      ],
+      "tempoEstimado": "40 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e diz, sem consultar, em que guia ficam os recursos do edital.",
+      "checklist": [
+        "Sei em que guia ficam fonte, parágrafo, colunas, quebras, sumário e legendas.",
+        "Diferencio formatação de fonte e de parágrafo.",
+        "Diferencio quebra de página e quebra de seção.",
+        "Sei gerar e atualizar sumário e diferenciá-lo do índice.",
+        "Sei inserir número de página, campos e caixas de texto.",
+        "Sei os atalhos consolidados de formatação, salvamento e quebras."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Resolva as 6 questões sem consultar a apostila. Considere o Word do Microsoft 365 em português, na configuração padrão. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%).",
+      "questoes": ["Q-INF-0027", "Q-INF-0028", "Q-INF-0029", "Q-INF-0030", "Q-INF-0031", "Q-INF-0032"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

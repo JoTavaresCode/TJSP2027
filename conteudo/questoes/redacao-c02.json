@@ -1,0 +1,270 @@
+{
+  "disciplina": "redacao",
+  "questoes": [
+    {
+      "id": "Q-RED-0017", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Assunto × tema", "dificuldade": 1,
+      "enunciado": "Assinale a alternativa que apresenta um tema de redação, e não apenas um assunto amplo.",
+      "alternativas": { "A": "Meio ambiente.", "B": "Os desafios para ampliar a reciclagem nas cidades brasileiras.", "C": "Tecnologia.", "D": "Educação.", "E": "Saúde." },
+      "correta": "B",
+      "justificativa": "A alternativa traz um recorte: núcleo (reciclagem), enfoque (desafios para ampliar) e delimitador (cidades brasileiras).",
+      "porQueErradas": { "A": "É um assunto amplo, sem recorte.", "C": "É um assunto amplo, sem recorte.", "D": "É um assunto amplo, sem recorte.", "E": "É um assunto amplo, sem recorte." }
+    },
+    {
+      "id": "Q-RED-0018", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Enfoque do tema", "dificuldade": 1,
+      "enunciado": "Em uma frase temática iniciada por “Os impactos de…”, o texto deve discutir principalmente",
+      "alternativas": { "A": "os obstáculos que impedem a solução de um problema.", "B": "as formas de resolver um problema.", "C": "a importância de um fenômeno.", "D": "as consequências de um fenômeno.", "E": "as causas da persistência de um problema." },
+      "correta": "D",
+      "justificativa": "“Impactos” indica efeitos, isto é, consequências.",
+      "porQueErradas": { "A": "Obstáculos correspondem ao enfoque “desafios”.", "B": "Formas de resolver correspondem ao enfoque “caminhos”.", "C": "Corresponde ao enfoque “a importância de”.", "E": "Corresponde ao enfoque “a persistência de”." }
+    },
+    {
+      "id": "Q-RED-0019", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Delimitadores", "dificuldade": 1,
+      "textoBase": "TXT-RED-P1-FRASE",
+      "enunciado": "Na frase temática “Os desafios para reduzir o desperdício de alimentos no Brasil”, a expressão que delimita o lugar a ser considerado é",
+      "alternativas": { "A": "“no Brasil”.", "B": "“Os desafios”.", "C": "“para reduzir”.", "D": "“o desperdício”.", "E": "“de alimentos”." },
+      "correta": "A",
+      "justificativa": "“No Brasil” restringe a discussão ao contexto brasileiro.",
+      "porQueErradas": { "B": "Indica o enfoque.", "C": "Indica a ação que orienta o tema.", "D": "É parte do núcleo do tema.", "E": "Completa o núcleo do tema." }
+    },
+    {
+      "id": "Q-RED-0020", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02", "RED-T06"],
+      "assunto": "Redação", "subassunto": "Fuga ao tema", "dificuldade": 1,
+      "enunciado": "De acordo com o edital, a fuga completa ao tema proposto tem como consequência",
+      "alternativas": {
+        "A": "a perda de dez pontos na nota final.",
+        "B": "a perda de pontos apenas no critério de língua.",
+        "C": "nenhuma, desde que o texto esteja bem escrito.",
+        "D": "a correção normal dos demais critérios.",
+        "E": "a não correção da prova em qualquer outro aspecto, com nota zero total."
+      },
+      "correta": "E",
+      "justificativa": "Cap. XI, 7.1, “a”: a fuga completa ao tema é motivo suficiente para que a prova não seja corrigida em qualquer outro de seus aspectos, recebendo nota zero total.",
+      "porQueErradas": { "A": "Não há previsão de perda fixa de pontos: a nota é zero.", "B": "A consequência atinge a redação inteira.", "C": "A qualidade da escrita não compensa a fuga ao tema.", "D": "Os demais critérios não são corrigidos." }
+    },
+    {
+      "id": "Q-RED-0021", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Tangenciamento", "dificuldade": 2,
+      "textoBase": "TXT-RED-P1-FRASE",
+      "enunciado": "Para a Proposta 1 (“Os desafios para reduzir o desperdício de alimentos no Brasil”), um candidato escreveu um texto sobre a fome no Brasil, mencionando o desperdício em apenas uma frase. Esse texto",
+      "alternativas": {
+        "A": "atende plenamente ao tema, pois fome e desperdício pertencem ao mesmo assunto.",
+        "B": "atende ao tema, desde que o título mencione o desperdício.",
+        "C": "aborda o tema de forma parcial (tangencia), o que tende a prejudicar a nota no critério tema.",
+        "D": "é o mais adequado, por tratar de um problema mais grave.",
+        "E": "cumpre o tema porque cita a palavra “desperdício”."
+      },
+      "correta": "C",
+      "justificativa": "O texto trata de um problema próximo (fome), mas deixa de discutir o núcleo e o enfoque do tema (desafios para reduzir o desperdício): atende ao tema apenas parcialmente.",
+      "porQueErradas": {
+        "A": "Pertencer ao mesmo assunto não basta; o recorte do tema não foi desenvolvido.",
+        "B": "O título não é avaliado; o tema é avaliado no corpo do texto.",
+        "D": "A gravidade do assunto não substitui o atendimento ao tema proposto.",
+        "E": "Citar a palavra-chave não é o mesmo que desenvolver o tema."
+      }
+    },
+    {
+      "id": "Q-RED-0022", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02", "RED-T06"],
+      "assunto": "Redação", "subassunto": "Título e tema", "dificuldade": 2,
+      "enunciado": "Um candidato copiou a frase temática como título e, no corpo do texto, desenvolveu um assunto diferente do proposto. Segundo o edital,",
+      "alternativas": {
+        "A": "o título não é considerado na avaliação, e a nota do critério tema depende do corpo do texto, que, nesse caso, não atende ao tema.",
+        "B": "o título garante a nota máxima no critério tema.",
+        "C": "o título compensa metade da nota do critério tema.",
+        "D": "a cópia da frase temática no título leva automaticamente à nota zero, mesmo que o corpo atenda ao tema.",
+        "E": "o título será considerado parte do corpo do texto."
+      },
+      "correta": "A",
+      "justificativa": "Cap. XI, 10, “c”: o título não é considerado na avaliação; a nota do critério tema é atribuída a partir do corpo do texto. A reprodução da frase temática fora do corpo é considerada título.",
+      "porQueErradas": {
+        "B": "O título não é avaliado.",
+        "C": "O título não vale pontos.",
+        "D": "Copiar a frase temática como título não gera nota zero por si só; o problema aqui é o corpo do texto fora do tema.",
+        "E": "A frase temática reproduzida fora do corpo do texto é considerada título."
+      }
+    },
+    {
+      "id": "Q-RED-0023", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Leitura da coletânea", "dificuldade": 2,
+      "textoBase": "TXT-RED-P1-T2",
+      "enunciado": "Do depoimento da feirante (Texto II da Proposta 1), pode-se extrair, como desafio para reduzir o desperdício,",
+      "alternativas": {
+        "A": "o preço alto dos alimentos nas feiras.",
+        "B": "a falta de feiras nos bairros.",
+        "C": "a má qualidade dos alimentos vendidos.",
+        "D": "a falta de estrutura para recolher e redistribuir as sobras.",
+        "E": "o excesso de compradores no fim da feira."
+      },
+      "correta": "D",
+      "justificativa": "A feirante afirma que doar “dá trabalho e ninguém passa para buscar”: falta uma estrutura que conecte as sobras a quem precisa.",
+      "porQueErradas": {
+        "A": "O texto não trata do preço.",
+        "B": "O texto não menciona falta de feiras.",
+        "C": "O texto afirma que sobra “muita coisa boa”.",
+        "E": "O texto diz o contrário: ninguém compra as sobras."
+      }
+    },
+    {
+      "id": "Q-RED-0024", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Leitura da coletânea", "dificuldade": 2,
+      "textoBase": "TXT-RED-P1-T3",
+      "enunciado": "O Texto III da Proposta 1 contribui para a compreensão do tema ao apontar, como desafios,",
+      "alternativas": {
+        "A": "a falta de terras para o plantio e o clima.",
+        "B": "a desinformação do consumidor sobre a validade dos alimentos e o receio dos comerciantes em doar.",
+        "C": "o alto custo do transporte aéreo e a importação de alimentos.",
+        "D": "o crescimento das redes sociais e o consumo de alimentos industrializados.",
+        "E": "a falta de interesse dos consumidores por alimentação saudável."
+      },
+      "correta": "B",
+      "justificativa": "O texto menciona a confusão do consumidor entre data de validade e momento ideal de consumo e os receios dos comerciantes em doar alimentos.",
+      "porQueErradas": {
+        "A": "Não há menção a terras ou clima.",
+        "C": "Não há menção a transporte aéreo ou importação.",
+        "D": "Não há menção a redes sociais ou industrializados.",
+        "E": "O texto não trata de alimentação saudável."
+      }
+    },
+    {
+      "id": "Q-RED-0025", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02", "RED-T06"],
+      "assunto": "Redação", "subassunto": "Uso da coletânea", "dificuldade": 1,
+      "enunciado": "A forma mais adequada de usar os textos da coletânea na redação é",
+      "alternativas": {
+        "A": "copiar os trechos mais importantes, para comprovar a compreensão do tema.",
+        "B": "citá-los pelo número, como “segundo o texto I”.",
+        "C": "resumir os textos em sequência, um por parágrafo.",
+        "D": "escolher o texto mais interessante e escrever apenas sobre ele, ainda que se afaste da frase temática.",
+        "E": "extrair ideias que ajudem a discutir o tema e reescrevê-las com palavras próprias, acrescentando argumentos pessoais."
+      },
+      "correta": "E",
+      "justificativa": "Os textos auxiliares servem como referencial para ampliar os argumentos do próprio candidato (Cap. XI, 7); cópia e paráfrase predominantes são punidas (Cap. XI, 10, “h”).",
+      "porQueErradas": {
+        "A": "Cópia de trechos reduz drasticamente a nota; cópia predominante zera.",
+        "B": "A referência direta à situação de produção pode ser penalizada.",
+        "C": "Predominância de paráfrase da coletânea reduz drasticamente a nota.",
+        "D": "O texto deve atender à frase temática, não a um dos textos de apoio."
+      }
+    },
+    {
+      "id": "Q-RED-0026", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Enfoque do tema", "dificuldade": 2,
+      "enunciado": "No tema “A persistência do trabalho infantil no Brasil”, a palavra “persistência” indica que o texto deve discutir, sobretudo,",
+      "alternativas": {
+        "A": "a história do trabalho infantil em outros países.",
+        "B": "os benefícios do trabalho para os jovens.",
+        "C": "por que o problema continua existindo no Brasil.",
+        "D": "a definição jurídica de criança.",
+        "E": "o trabalho dos adultos no Brasil."
+      },
+      "correta": "C",
+      "justificativa": "“Persistência” pede a discussão das causas da continuidade do problema.",
+      "porQueErradas": {
+        "A": "Muda o delimitador (Brasil) e o enfoque.",
+        "B": "Contraria o núcleo do tema, que trata o trabalho infantil como problema.",
+        "D": "É um aspecto secundário, que não responde ao enfoque.",
+        "E": "Troca o núcleo do tema."
+      }
+    },
+    {
+      "id": "Q-RED-0027", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Atendimento ao tema", "dificuldade": 2,
+      "enunciado": "Para o tema “Os impactos do uso excessivo de celulares na convivência familiar”, atende ao tema o plano de redação que discute",
+      "alternativas": {
+        "A": "a história da invenção do telefone celular.",
+        "B": "as vantagens do celular para o trabalho remoto.",
+        "C": "as consequências do uso excessivo do celular para o diálogo entre pais e filhos.",
+        "D": "a proibição de celulares nas escolas.",
+        "E": "o preço dos aparelhos celulares no Brasil."
+      },
+      "correta": "C",
+      "justificativa": "O plano respeita o enfoque (impactos = consequências), o núcleo (uso excessivo de celulares) e o recorte (convivência familiar).",
+      "porQueErradas": {
+        "A": "Trata do assunto “celular”, mas não dos impactos na convivência familiar.",
+        "B": "Muda o recorte (trabalho) e o enfoque (vantagens).",
+        "D": "Muda o recorte (escola).",
+        "E": "Trata de outro aspecto do assunto."
+      }
+    },
+    {
+      "id": "Q-RED-0028", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Enfoque do tema", "dificuldade": 1,
+      "enunciado": "Uma frase temática iniciada por “Caminhos para…” pede que o texto discuta, principalmente,",
+      "alternativas": {
+        "A": "as causas históricas de um problema.",
+        "B": "as consequências de um fenômeno.",
+        "C": "a definição de um conceito.",
+        "D": "as razões pelas quais um problema persiste.",
+        "E": "formas de alcançar um objetivo ou de enfrentar um problema."
+      },
+      "correta": "E",
+      "justificativa": "“Caminhos para” indica meios, formas de resolver ou alcançar algo.",
+      "porQueErradas": {
+        "A": "Causas históricas não são o enfoque de “caminhos”.",
+        "B": "Consequências correspondem a “impactos”.",
+        "C": "Definir conceitos não é o enfoque.",
+        "D": "Corresponde ao enfoque “persistência”."
+      }
+    },
+    {
+      "id": "Q-RED-0029", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Delimitadores", "dificuldade": 1,
+      "enunciado": "No tema “Os impactos das redes sociais na saúde mental de adolescentes”, a expressão que delimita o grupo a ser discutido é",
+      "alternativas": { "A": "“de adolescentes”.", "B": "“Os impactos”.", "C": "“das redes sociais”.", "D": "“na saúde mental”.", "E": "“Os impactos das redes sociais”." },
+      "correta": "A",
+      "justificativa": "“De adolescentes” restringe a discussão a esse grupo.",
+      "porQueErradas": { "B": "Indica o enfoque.", "C": "Indica o núcleo.", "D": "Indica o recorte de área (saúde mental), não o grupo.", "E": "Reúne enfoque e núcleo." }
+    },
+    {
+      "id": "Q-RED-0030", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Enfoque do tema", "dificuldade": 1,
+      "enunciado": "No tema “A importância do voluntariado na sociedade brasileira”, a palavra que indica o enfoque é",
+      "alternativas": { "A": "“voluntariado”.", "B": "“sociedade”.", "C": "“brasileira”.", "D": "“importância”.", "E": "“na”." },
+      "correta": "D",
+      "justificativa": "“Importância” indica o que deve ser discutido sobre o voluntariado: por que ele é relevante.",
+      "porQueErradas": { "A": "É o núcleo do tema.", "B": "Faz parte do delimitador.", "C": "Faz parte do delimitador.", "E": "É uma preposição, sem função de enfoque." }
+    },
+    {
+      "id": "Q-RED-0031", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T06"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Título", "dificuldade": 2,
+      "enunciado": "Segundo o edital, a reprodução da frase temática fora do corpo do texto (nas linhas iniciais ou finais da redação)",
+      "alternativas": {
+        "A": "garante pontuação no critério tema.",
+        "B": "é sempre considerada título e não é avaliada.",
+        "C": "é considerada corpo do texto e conta como linha autoral.",
+        "D": "é obrigatória para que a redação seja corrigida.",
+        "E": "leva automaticamente à nota zero."
+      },
+      "correta": "B",
+      "justificativa": "Cap. XI, 10, “c”: sempre será considerada título a reprodução da frase temática fora do corpo do texto, e o título não é considerado na avaliação.",
+      "porQueErradas": {
+        "A": "O título não é avaliado, nem no critério tema.",
+        "C": "É considerada título, não corpo do texto.",
+        "D": "Não há essa obrigação.",
+        "E": "O edital não prevê nota zero por esse motivo."
+      }
+    },
+    {
+      "id": "Q-RED-0032", "categoria": "autoral", "capitulo": "RED-C02", "topicosEdital": ["RED-T02"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Fuga ao tema", "dificuldade": 1,
+      "textoBase": "TXT-RED-P1-FRASE",
+      "enunciado": "Para a Proposta 1 (“Os desafios para reduzir o desperdício de alimentos no Brasil”), configura fuga ao tema um texto sobre",
+      "alternativas": {
+        "A": "a importância da prática de esportes para a saúde.",
+        "B": "a falta de estrutura para redistribuir sobras de feiras e mercados.",
+        "C": "a confusão dos consumidores com datas de validade.",
+        "D": "o receio dos comerciantes em doar alimentos.",
+        "E": "as perdas de alimentos no transporte por estradas ruins."
+      },
+      "correta": "A",
+      "justificativa": "Esportes e saúde não têm relação com o desperdício de alimentos: é outro assunto.",
+      "porQueErradas": {
+        "B": "É um desafio para reduzir o desperdício: atende ao tema.",
+        "C": "É um desafio para reduzir o desperdício: atende ao tema.",
+        "D": "É um desafio para reduzir o desperdício: atende ao tema.",
+        "E": "É um aspecto do desperdício que pode ser discutido como desafio."
+      }
+    }
+  ]
+}

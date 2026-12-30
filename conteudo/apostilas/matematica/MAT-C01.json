@@ -1,0 +1,277 @@
+{
+  "id": "MAT-C01",
+  "disciplina": "matematica",
+  "numero": 1,
+  "titulo": "Operações com números reais, MMC e MDC",
+  "topicosEdital": ["MAT-T01", "MAT-T02", "MAT-T13"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-10-30",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Todos os exemplos, figuras e questões foram criados para fins didáticos.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco III, Matemática, itens 1 (operações com números reais), 2 (MMC e MDC) e 13 (resolução de situações-problema)."
+  ],
+  "textos": [],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você vai reconhecer os conjuntos numéricos, fazer com segurança as quatro operações com inteiros, frações e decimais, resolver expressões na ordem correta, calcular MMC e MDC e saber quando usar cada um em problemas do dia a dia.",
+    "oQueVaiAprender": [
+      "O que são números naturais, inteiros, racionais, irracionais e reais.",
+      "Como somar, subtrair, multiplicar e dividir números positivos e negativos (regra de sinais).",
+      "Como operar com frações e números decimais sem errar a vírgula.",
+      "Potências e raízes quadradas básicas.",
+      "A **ordem das operações** em uma expressão numérica.",
+      "Como calcular o **MMC** (mínimo múltiplo comum) e o **MDC** (máximo divisor comum).",
+      "Como reconhecer, num problema, se a pergunta pede MMC ou MDC."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "Se a matemática da escola ficou distante, não tem problema. Esta aula começa do começo. Você já usa números o tempo todo: quando confere o troco, divide uma conta entre amigos ou calcula quantos dias faltam para a prova. A diferença é que, na prova, você vai fazer isso **com método**, para não errar por distração." },
+      { "tipo": "p", "texto": "A prova tem 4 questões de Matemática, todas classificatórias. Mesmo sendo poucas, elas ajudam na sua classificação e quase sempre aparecem como **situações-problema**: uma história curta em que você precisa descobrir qual conta fazer. Por isso, além de calcular, você vai aprender a **traduzir o texto em contas**." },
+      { "tipo": "atencao", "titulo": "Sem calculadora", "texto": "O edital proíbe calculadora na prova (Cap. IX, item 26, “e”). Todas as contas desta apostila são pensadas para serem feitas à mão, no papel de rascunho. Treine assim desde o começo." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Números naturais (ℕ)", "texto": "Os números que usamos para contar: 0, 1, 2, 3, 4, ... Não têm sinal negativo nem vírgula." },
+      { "tipo": "definicao", "termo": "Números inteiros (ℤ)", "texto": "Os naturais mais os negativos: ..., −3, −2, −1, 0, 1, 2, 3, ... Exemplo: uma temperatura de −5 °C, um saldo bancário negativo." },
+      { "tipo": "definicao", "termo": "Números racionais (ℚ)", "texto": "Todo número que pode ser escrito como **fração** de dois inteiros, com denominador diferente de zero. Incluem os inteiros (5 = 5/1), as frações (3/4), os decimais finitos (0,25 = 1/4) e as dízimas periódicas (0,333... = 1/3)." },
+      { "tipo": "definicao", "termo": "Números irracionais (𝕀)", "texto": "Números que **não** podem ser escritos como fração: têm infinitas casas decimais **sem repetição**. Exemplos: √2 = 1,4142..., √3, π = 3,14159..." },
+      { "tipo": "definicao", "termo": "Números reais (ℝ)", "texto": "A união dos racionais com os irracionais. São todos os números que podem ser marcados numa reta numérica." },
+      { "tipo": "definicao", "termo": "Fração", "texto": "Representa partes de um inteiro. Em 3/4, o **numerador** (3) diz quantas partes foram tomadas e o **denominador** (4), em quantas partes iguais o inteiro foi dividido." },
+      { "tipo": "definicao", "termo": "Potência", "texto": "Multiplicação repetida do mesmo número. 2³ = 2 × 2 × 2 = 8. O 2 é a **base** e o 3 é o **expoente** (quantas vezes a base aparece)." },
+      { "tipo": "definicao", "termo": "Raiz quadrada", "texto": "O número que, multiplicado por ele mesmo, dá o valor dentro da raiz. √49 = 7, porque 7 × 7 = 49." },
+      { "tipo": "definicao", "termo": "Múltiplo", "texto": "Resultado de multiplicar um número por 0, 1, 2, 3, ... Múltiplos de 4: 0, 4, 8, 12, 16, 20, ..." },
+      { "tipo": "definicao", "termo": "Divisor", "texto": "Número que divide outro sem deixar resto. Divisores de 12: 1, 2, 3, 4, 6, 12." },
+      { "tipo": "definicao", "termo": "Número primo", "texto": "Número natural maior que 1 que só tem dois divisores: 1 e ele mesmo. Primeiros primos: 2, 3, 5, 7, 11, 13, 17, 19, 23... O 1 **não** é primo." },
+      { "tipo": "definicao", "termo": "MMC (mínimo múltiplo comum)", "texto": "O **menor** número (diferente de zero) que é múltiplo de todos os números dados ao mesmo tempo." },
+      { "tipo": "definicao", "termo": "MDC (máximo divisor comum)", "texto": "O **maior** número que divide todos os números dados ao mesmo tempo, sem deixar resto." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. Os conjuntos numéricos",
+        "blocos": [
+          { "tipo": "p", "texto": "Os conjuntos numéricos funcionam como caixas, uma dentro da outra. Todo natural é inteiro; todo inteiro é racional; todo racional é real. Os irracionais ficam numa “caixa” separada dos racionais, mas também dentro dos reais." },
+          { "tipo": "figura", "legenda": "Os naturais estão dentro dos inteiros, que estão dentro dos racionais. Racionais e irracionais juntos formam os reais.", "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 260' role='img' aria-label='Diagrama dos conjuntos numéricos'><rect x='8' y='8' width='544' height='244' rx='14' fill='#ffffff' stroke='#1b2a4a' stroke-width='2'/><text x='24' y='34' font-family='Segoe UI, Arial' font-size='16' font-weight='700' fill='#1b2a4a'>ℝ — Reais</text><rect x='24' y='46' width='340' height='194' rx='12' fill='#f0f2f6' stroke='#1b2a4a'/><text x='38' y='70' font-family='Segoe UI, Arial' font-size='14' font-weight='700' fill='#1b2a4a'>ℚ — Racionais</text><text x='38' y='90' font-family='Segoe UI, Arial' font-size='12' fill='#374151'>3/4 · 0,25 · 0,333...</text><rect x='40' y='100' width='240' height='128' rx='10' fill='#e8edf6' stroke='#1b2a4a'/><text x='54' y='122' font-family='Segoe UI, Arial' font-size='14' font-weight='700' fill='#1b2a4a'>ℤ — Inteiros</text><text x='54' y='142' font-family='Segoe UI, Arial' font-size='12' fill='#374151'>−3 · −1</text><rect x='56' y='152' width='150' height='64' rx='8' fill='#ffffff' stroke='#c2410c' stroke-width='1.5'/><text x='70' y='176' font-family='Segoe UI, Arial' font-size='14' font-weight='700' fill='#9a3412'>ℕ — Naturais</text><text x='70' y='198' font-family='Segoe UI, Arial' font-size='12' fill='#374151'>0 · 1 · 2 · 3 ...</text><rect x='380' y='46' width='156' height='194' rx='12' fill='#ffffff' stroke='#1b2a4a' stroke-dasharray='5 4'/><text x='394' y='70' font-family='Segoe UI, Arial' font-size='14' font-weight='700' fill='#1b2a4a'>𝕀 — Irracionais</text><text x='394' y='100' font-family='Segoe UI, Arial' font-size='13' fill='#374151'>√2 = 1,4142...</text><text x='394' y='124' font-family='Segoe UI, Arial' font-size='13' fill='#374151'>√3 = 1,7320...</text><text x='394' y='148' font-family='Segoe UI, Arial' font-size='13' fill='#374151'>π = 3,1415...</text></svg>" },
+          { "tipo": "atencao", "titulo": "Raiz quadrada: racional ou irracional?", "texto": "Depende. √9 = 3, √16 = 4 e √25 = 5 são **racionais** (são inteiros). Já √2, √3, √5 e √7 são **irracionais**, porque não existe fração cujo quadrado dê exatamente esses números." },
+          { "tipo": "figura", "legenda": "Na reta numérica, os números crescem da esquerda para a direita. Cada ponto da reta corresponde a um número real.", "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 110' role='img' aria-label='Reta numérica de −3 a 3'><line x1='20' y1='60' x2='540' y2='60' stroke='#1b2a4a' stroke-width='2'/><polygon points='540,60 530,55 530,65' fill='#1b2a4a'/><g font-family='Segoe UI, Arial' font-size='13' fill='#1f2937' text-anchor='middle'><line x1='60' y1='52' x2='60' y2='68' stroke='#1b2a4a'/><text x='60' y='88'>−3</text><line x1='140' y1='52' x2='140' y2='68' stroke='#1b2a4a'/><text x='140' y='88'>−2</text><line x1='220' y1='52' x2='220' y2='68' stroke='#1b2a4a'/><text x='220' y='88'>−1</text><line x1='300' y1='52' x2='300' y2='68' stroke='#1b2a4a'/><text x='300' y='88'>0</text><line x1='380' y1='52' x2='380' y2='68' stroke='#1b2a4a'/><text x='380' y='88'>1</text><line x1='460' y1='52' x2='460' y2='68' stroke='#1b2a4a'/><text x='460' y='88'>2</text></g><g font-family='Segoe UI, Arial' font-size='12' fill='#9a3412' text-anchor='middle'><circle cx='100' cy='60' r='5' fill='#c2410c'/><text x='100' y='38'>−2,5</text><circle cx='340' cy='60' r='5' fill='#c2410c'/><text x='340' y='38'>1/2</text><circle cx='413' cy='60' r='5' fill='#c2410c'/><text x='413' y='38'>√2 ≈ 1,41</text></g></svg>" }
+        ]
+      },
+      {
+        "titulo": "2. Adição e subtração com sinais",
+        "blocos": [
+          { "tipo": "p", "texto": "Pense em dinheiro: positivo é o que você **tem**; negativo é o que você **deve**." },
+          { "tipo": "tabela", "cabecalho": ["Situação", "Regra", "Exemplo"], "linhas": [["Sinais iguais", "Soma os números e mantém o sinal", "(−3) + (−5) = −8 (devia 3, passou a dever mais 5)"], ["Sinais diferentes", "Subtrai o menor do maior e fica com o sinal do maior", "(−7) + 4 = −3 (devia 7, pagou 4)"], ["Subtrair um negativo", "Vira soma: − (−a) = + a", "10 − (−2) = 10 + 2 = 12"]] },
+          { "tipo": "atencao", "texto": "“Menos com menos dá mais” vale para **multiplicação, divisão** e para o caso de **tirar um negativo** (− (−2)). Na soma (−3) + (−5), os dois são negativos e o resultado continua negativo: −8." }
+        ]
+      },
+      {
+        "titulo": "3. Multiplicação e divisão: regra de sinais",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Sinais", "Resultado", "Exemplos"], "linhas": [["(+) × (+) ou (+) ÷ (+)", "positivo", "3 × 4 = 12 · 12 ÷ 3 = 4"], ["(−) × (−) ou (−) ÷ (−)", "positivo", "(−3) × (−4) = 12 · (−12) ÷ (−3) = 4"], ["sinais diferentes", "negativo", "(−3) × 4 = −12 · 12 ÷ (−3) = −4"]] },
+          { "tipo": "p", "texto": "Resumo: **sinais iguais dão positivo; sinais diferentes dão negativo**. Com vários fatores, conte os negativos: quantidade par de negativos → resultado positivo; quantidade ímpar → negativo." },
+          { "tipo": "exemplo", "titulo": "Contando os negativos", "itens": ["(−2) × (−3) × (−1) = −6 → três negativos (ímpar) → negativo.", "(−2) × (−3) × 4 = 24 → dois negativos (par) → positivo."] }
+        ]
+      },
+      {
+        "titulo": "4. Frações",
+        "blocos": [
+          { "tipo": "p", "texto": "**Simplificar** uma fração é dividir numerador e denominador pelo mesmo número. 12/18 → divide os dois por 6 → 2/3. A fração muda de aparência, mas não de valor." },
+          { "tipo": "tabela", "cabecalho": ["Operação", "Como fazer", "Exemplo"], "linhas": [["Soma e subtração com o mesmo denominador", "Soma (ou subtrai) os numeradores e mantém o denominador", "2/7 + 3/7 = 5/7"], ["Soma e subtração com denominadores diferentes", "Transforma as frações para o mesmo denominador (use o **MMC** dos denominadores)", "2/3 + 1/4 = 8/12 + 3/12 = 11/12"], ["Multiplicação", "Numerador × numerador e denominador × denominador", "2/3 × 4/5 = 8/15"], ["Divisão", "Mantém a primeira e multiplica pelo **inverso** da segunda", "2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12 = 5/6"]] },
+          { "tipo": "atencao", "titulo": "Erro clássico", "texto": "Nunca some os denominadores: 2/3 + 1/4 **não** é 3/7. Pense em pizza: somar um pedaço de uma pizza cortada em 3 com um pedaço de uma pizza cortada em 4 não gera uma pizza cortada em 7." },
+          { "tipo": "p", "texto": "**Fração de uma quantidade:** para calcular 3/4 de 80, divida pelo denominador e multiplique pelo numerador: 80 ÷ 4 = 20; 20 × 3 = 60." }
+        ]
+      },
+      {
+        "titulo": "5. Números decimais",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Operação", "Regra", "Exemplo"], "linhas": [["Soma e subtração", "Coloque **vírgula embaixo de vírgula** e complete com zeros", "12,5 + 3,75 → 12,50 + 3,75 = 16,25"], ["Multiplicação", "Multiplique como se não houvesse vírgula; o resultado tem tantas casas decimais quanto a soma das casas dos fatores", "2,5 × 0,4 → 25 × 4 = 100 → 1 + 1 = 2 casas → 1,00 = 1"], ["Divisão", "Iguale as casas decimais (multiplicando os dois números por 10, 100...) e divida normalmente", "7,5 ÷ 0,25 → 750 ÷ 25 = 30"], ["Multiplicar/dividir por 10, 100, 1000", "Desloque a vírgula 1, 2 ou 3 casas (direita para multiplicar, esquerda para dividir)", "3,47 × 100 = 347 · 58 ÷ 1000 = 0,058"]] },
+          { "tipo": "p", "texto": "**Decimal ↔ fração:** 0,5 = 5/10 = 1/2; 0,25 = 25/100 = 1/4; 0,75 = 3/4; 0,2 = 1/5. Vale a pena decorar essas, porque aparecem muito." }
+        ]
+      },
+      {
+        "titulo": "6. Potências e raízes",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Caso", "Regra", "Exemplo"], "linhas": [["Expoente 1", "O resultado é a própria base", "7¹ = 7"], ["Expoente 0 (base ≠ 0)", "O resultado é 1", "5⁰ = 1"], ["Base negativa, expoente par", "Resultado positivo", "(−3)² = (−3) × (−3) = 9"], ["Base negativa, expoente ímpar", "Resultado negativo", "(−2)³ = −8"], ["Sem parênteses", "O sinal fica de fora da potência", "−3² = −(3 × 3) = −9"]] },
+          { "tipo": "atencao", "texto": "2³ **não** é 2 × 3. É 2 × 2 × 2 = 8. Confundir potência com multiplicação é um dos erros mais comuns." },
+          { "tipo": "p", "texto": "Quadrados que convém saber de cor: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144. Assim você reconhece rapidamente as raízes exatas (√64 = 8, √144 = 12)." }
+        ]
+      },
+      {
+        "titulo": "7. Ordem das operações em expressões",
+        "blocos": [
+          { "tipo": "fluxo", "etapas": ["Parênteses ( ), depois colchetes [ ], depois chaves { }", "Potências e raízes", "Multiplicações e divisões, na ordem em que aparecem (da esquerda para a direita)", "Somas e subtrações, na ordem em que aparecem"] },
+          { "tipo": "passos", "itens": ["Expressão: 18 − 3 × (8 − 2²) ÷ 6", "Dentro dos parênteses, primeiro a potência: 2² = 4 → (8 − 4) = 4. Fica: 18 − 3 × 4 ÷ 6", "Multiplicação e divisão, da esquerda para a direita: 3 × 4 = 12; 12 ÷ 6 = 2. Fica: 18 − 2", "Subtração: 18 − 2 = **16**"] },
+          { "tipo": "atencao", "texto": "Não faça as contas simplesmente da esquerda para a direita. Em 18 − 3 × 4, a multiplicação vem antes: 18 − 12 = 6 (e não 15 × 4 = 60)." }
+        ]
+      },
+      {
+        "titulo": "8. MMC: o menor múltiplo comum",
+        "blocos": [
+          { "tipo": "p", "texto": "**Método da listagem** (bom para números pequenos): liste os múltiplos de cada número até encontrar o primeiro comum. Múltiplos de 4: 4, 8, **12**, 16... Múltiplos de 6: 6, **12**, 18... → MMC(4, 6) = 12." },
+          { "tipo": "p", "texto": "**Método da fatoração simultânea** (o mais usado): divida todos os números ao mesmo tempo pelos primos (2, 3, 5, 7...), começando pelo menor. Quando um número não for divisível, apenas copie-o para baixo. O MMC é o produto de todos os primos usados." },
+          { "tipo": "tabela", "cabecalho": ["12", "15", "20", "Primo"], "linhas": [["6", "15", "10", "÷ 2"], ["3", "15", "5", "÷ 2"], ["1", "5", "5", "÷ 3"], ["1", "1", "1", "÷ 5"]] },
+          { "tipo": "p", "texto": "Primos usados: 2 × 2 × 3 × 5 = **60**. Então MMC(12, 15, 20) = 60." },
+          { "tipo": "atencao", "titulo": "Quando o problema pede MMC", "texto": "Palavras-chave: “**juntos novamente**”, “**ao mesmo tempo**”, “**coincidir**”, “**próximo encontro**”, “menor quantidade que pode ser dividida em grupos de...”. São situações de **repetição em ciclos**." }
+        ]
+      },
+      {
+        "titulo": "9. MDC: o maior divisor comum",
+        "blocos": [
+          { "tipo": "p", "texto": "**Método da fatoração simultânea:** divida os números ao mesmo tempo, mas **só pelos primos que dividem todos eles**. O MDC é o produto desses primos." },
+          { "tipo": "tabela", "cabecalho": ["48", "72", "Primo (divide os dois)"], "linhas": [["24", "36", "÷ 2"], ["12", "18", "÷ 2"], ["6", "9", "÷ 2"], ["2", "3", "÷ 3"]] },
+          { "tipo": "p", "texto": "Depois do 3, não há primo que divida 2 e 3 ao mesmo tempo. Primos usados: 2 × 2 × 2 × 3 = **24**. Então MDC(48, 72) = 24." },
+          { "tipo": "p", "texto": "**Método das divisões sucessivas** (Euclides): divida o maior pelo menor; depois divida o divisor pelo resto, e assim por diante. O último divisor (quando o resto é zero) é o MDC. 72 ÷ 48 = 1, resto 24; 48 ÷ 24 = 2, resto 0 → MDC = 24." },
+          { "tipo": "atencao", "titulo": "Quando o problema pede MDC", "texto": "Palavras-chave: “**dividir em partes iguais**”, “**maior tamanho possível**”, “**sem sobras**”, “**maior número de grupos** iguais”. São situações de **repartir** coisas diferentes no maior pedaço igual possível." },
+          { "tipo": "exemplo", "titulo": "Uma relação útil", "texto": "Para **dois** números, MMC × MDC = produto dos números. 48 × 72 = 3.456 e 24 × 144 = 3.456 (MDC = 24, MMC = 144). Serve para conferir a resposta." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "Troco no mercado (decimais)", "texto": "Compra de R$ 37,80 paga com R$ 50,00: 50,00 − 37,80 = 12,20 de troco. Vírgula embaixo de vírgula." },
+      { "tipo": "exemplo", "titulo": "Saldo bancário (inteiros)", "texto": "Saldo de −R$ 120 e depósito de R$ 200: (−120) + 200 = 80. O saldo fica positivo em R$ 80." },
+      { "tipo": "exemplo", "titulo": "Receita pela metade (frações)", "texto": "Uma receita pede 3/4 de xícara de açúcar. Para fazer metade: 3/4 × 1/2 = 3/8 de xícara." },
+      { "tipo": "exemplo", "titulo": "Audiências que coincidem (MMC)", "texto": "Um cartório confere um tipo de processo a cada 6 dias e outro a cada 8 dias; hoje fez os dois. MMC(6, 8) = 24: os dois voltam a coincidir daqui a 24 dias." },
+      { "tipo": "exemplo", "titulo": "Montando pastas (MDC)", "texto": "Há 30 ofícios e 45 certidões para distribuir em pastas iguais, com a maior quantidade possível de pastas e sem sobras: MDC(30, 45) = 15 pastas, cada uma com 2 ofícios e 3 certidões." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Expressão com sinais",
+        "pergunta": "Calcule (−4) × (+3) − (−6) ÷ (−2).",
+        "passos": ["Multiplicação e divisão primeiro: (−4) × (+3) = −12 (sinais diferentes → negativo).", "(−6) ÷ (−2) = +3 (sinais iguais → positivo).", "A expressão fica: −12 − (+3) = −12 − 3.", "Dois negativos na soma: −12 − 3 = −15."],
+        "resposta": "−15"
+      },
+      {
+        "titulo": "Exemplo 2 — Soma de frações",
+        "pergunta": "Quanto é 5/6 − 1/4?",
+        "passos": ["Denominadores diferentes: calcule o MMC(6, 4) = 12.", "Converta: 5/6 = 10/12 (6 × 2 = 12, então 5 × 2 = 10); 1/4 = 3/12 (4 × 3 = 12, então 1 × 3 = 3).", "Subtraia os numeradores: 10/12 − 3/12 = 7/12.", "7 e 12 não têm divisor comum além de 1: a fração já está simplificada."],
+        "resposta": "7/12"
+      },
+      {
+        "titulo": "Exemplo 3 — Problema de MMC",
+        "pergunta": "Três ônibus partem juntos de um terminal às 6h. O primeiro volta a partir a cada 12 minutos, o segundo a cada 15 e o terceiro a cada 20. A que horas partirão juntos novamente pela primeira vez?",
+        "passos": ["“Juntos novamente” indica ciclos que se repetem → **MMC**.", "MMC(12, 15, 20) = 60 minutos (fatoração feita na seção 8).", "60 minutos = 1 hora.", "6h + 1h = 7h."],
+        "resposta": "Às 7h."
+      },
+      {
+        "titulo": "Exemplo 4 — Problema de MDC",
+        "pergunta": "Uma servidora quer montar kits iguais com 48 canetas e 72 lápis, usando todo o material e com o maior número possível de kits. Quantos kits serão montados e o que terá cada um?",
+        "passos": ["“Kits iguais”, “maior número possível”, “usando todo o material” → **MDC**.", "MDC(48, 72) = 24 (fatoração feita na seção 9).", "Canetas por kit: 48 ÷ 24 = 2. Lápis por kit: 72 ÷ 24 = 3.", "Confira: 24 kits × 2 canetas = 48 ✓; 24 × 3 lápis = 72 ✓."],
+        "resposta": "24 kits, cada um com 2 canetas e 3 lápis."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de Matemática de nível médio. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "As questões costumam ser **situações-problema** curtas (compras, escalas de trabalho, divisão de materiais), e não contas soltas.",
+        "As alternativas numéricas normalmente aparecem em **ordem crescente**, e várias delas correspondem a erros comuns (esquecer uma etapa, trocar MMC por MDC, errar a ordem das operações).",
+        "Em problemas de MMC e MDC, é comum a pergunta não ser o próprio MMC ou MDC, mas algo calculado a partir dele (um horário, a quantidade de itens em cada grupo, o número total de pedaços).",
+        "Frações e decimais aparecem misturados, exigindo converter um no outro.",
+        "Como não há calculadora, as contas são planejadas para dar números “redondos”. Se o seu resultado ficou estranho, revise."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Fazer as contas da esquerda para a direita sem respeitar a ordem das operações.", "correcao": "Parênteses → potências e raízes → multiplicação e divisão → soma e subtração." },
+      { "erro": "Somar denominadores ao somar frações (2/3 + 1/4 = 3/7).", "correcao": "Use o MMC para igualar os denominadores e só então some os numeradores." },
+      { "erro": "Achar que 2³ = 6.", "correcao": "Potência é multiplicação repetida: 2³ = 2 × 2 × 2 = 8." },
+      { "erro": "Achar que 5⁰ = 0.", "correcao": "Qualquer número diferente de zero elevado a zero é 1." },
+      { "erro": "Aplicar “menos com menos dá mais” na soma: (−3) + (−5) = 8.", "correcao": "Na soma de dois negativos, o resultado é negativo: −8. A regra de sinais vale para multiplicação e divisão." },
+      { "erro": "Usar MMC quando a pergunta pede MDC (e vice-versa).", "correcao": "Ciclos que se repetem e voltam a coincidir → MMC. Repartir em partes iguais, o maior possível → MDC." },
+      { "erro": "Parar no MMC ou no MDC e esquecer o que a pergunta realmente pede.", "correcao": "Releia a pergunta no final: ela pede o horário? a quantidade por grupo? o número de pedaços?" },
+      { "erro": "Errar a vírgula na multiplicação de decimais.", "correcao": "Conte as casas decimais dos fatores e coloque o mesmo total no resultado." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Assunto", "Regra essencial", "Exemplo"],
+      "linhas": [
+        ["Conjuntos", "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ; irracionais também estão em ℝ", "√2 é irracional; √9 = 3 é natural"],
+        ["Sinais (× e ÷)", "Iguais → +; diferentes → −", "(−3) × (−4) = 12"],
+        ["Soma de negativos", "Soma e mantém o sinal", "(−3) + (−5) = −8"],
+        ["Frações (+ e −)", "Iguale os denominadores pelo MMC", "1/2 + 1/3 = 3/6 + 2/6 = 5/6"],
+        ["Frações (÷)", "Multiplique pelo inverso da segunda", "1/2 ÷ 1/4 = 1/2 × 4 = 2"],
+        ["Potência", "a⁰ = 1; a¹ = a; (−a)² > 0", "(−2)³ = −8"],
+        ["Ordem", "( ) → potência/raiz → × ÷ → + −", "18 − 3 × 4 = 6"],
+        ["MMC", "Ciclos, coincidências, “juntos de novo”", "MMC(12, 15, 20) = 60"],
+        ["MDC", "Partes iguais, maior possível, sem sobra", "MDC(48, 72) = 24"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Números reais, MMC e MDC",
+      "filhos": [
+        { "rotulo": "Conjuntos", "filhos": [{ "rotulo": "ℕ: 0, 1, 2..." }, { "rotulo": "ℤ: inclui negativos" }, { "rotulo": "ℚ: frações e decimais" }, { "rotulo": "𝕀: √2, π" }, { "rotulo": "ℝ: ℚ + 𝕀" }] },
+        { "rotulo": "Operações", "filhos": [{ "rotulo": "Sinais iguais → +" }, { "rotulo": "Sinais diferentes → −" }, { "rotulo": "Frações: MMC nos denominadores" }, { "rotulo": "Decimais: vírgula sob vírgula" }] },
+        { "rotulo": "Potência e raiz", "filhos": [{ "rotulo": "a⁰ = 1" }, { "rotulo": "2³ = 2·2·2" }, { "rotulo": "√49 = 7" }] },
+        { "rotulo": "Ordem", "filhos": [{ "rotulo": "Parênteses" }, { "rotulo": "Potência e raiz" }, { "rotulo": "× e ÷" }, { "rotulo": "+ e −" }] },
+        { "rotulo": "MMC", "filhos": [{ "rotulo": "Menor múltiplo comum" }, { "rotulo": "Ciclos que coincidem" }] },
+        { "rotulo": "MDC", "filhos": [{ "rotulo": "Maior divisor comum" }, { "rotulo": "Partes iguais sem sobra" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-MAT-C01-01", "tipo": "associacao", "enunciado": "Classifique cada número no conjunto mais restrito a que ele pertence.", "opcoes": ["Natural", "Inteiro (negativo)", "Racional (não inteiro)", "Irracional"], "itens": [
+        { "texto": "7", "resposta": "Natural" },
+        { "texto": "−4", "resposta": "Inteiro (negativo)" },
+        { "texto": "0,75", "resposta": "Racional (não inteiro)" },
+        { "texto": "√3", "resposta": "Irracional" },
+        { "texto": "√16", "resposta": "Natural" }
+      ], "explicacao": "√16 = 4, que é natural. √3 não tem raiz exata: é irracional. 0,75 = 3/4 é racional." },
+      { "id": "EX-MAT-C01-02", "tipo": "multipla", "enunciado": "Quanto é (−6) + (−9)?", "alternativas": ["−15", "−3", "3", "15", "54"], "correta": 0, "explicacao": "Dois negativos na soma: soma-se 6 + 9 = 15 e mantém-se o sinal negativo." },
+      { "id": "EX-MAT-C01-03", "tipo": "multipla", "enunciado": "Quanto é (−6) × (−9)?", "alternativas": ["−54", "−15", "15", "54", "69"], "correta": 3, "explicacao": "Na multiplicação, sinais iguais dão resultado positivo: 6 × 9 = 54." },
+      { "id": "EX-MAT-C01-04", "tipo": "certo-errado", "enunciado": "2/5 + 1/5 = 3/10.", "correta": false, "explicacao": "Errado. Com denominadores iguais, soma-se só o numerador: 2/5 + 1/5 = 3/5." },
+      { "id": "EX-MAT-C01-05", "tipo": "certo-errado", "enunciado": "Qualquer número diferente de zero elevado a zero é igual a 1.", "correta": true, "explicacao": "Certo. Exemplos: 5⁰ = 1, 100⁰ = 1, (−3)⁰ = 1." },
+      { "id": "EX-MAT-C01-06", "tipo": "multipla", "enunciado": "Qual é o valor de 20 − 2 × 3²?", "alternativas": ["2", "14", "162", "−16", "324"], "correta": 0, "explicacao": "Primeiro a potência: 3² = 9. Depois a multiplicação: 2 × 9 = 18. Por fim: 20 − 18 = 2." },
+      { "id": "EX-MAT-C01-07", "tipo": "lacuna", "enunciado": "Para saber quando dois eventos que se repetem em ciclos vão coincidir de novo, uso o [1]. Para dividir coisas diferentes em grupos iguais, do maior tamanho possível, uso o [2].", "lacunas": [
+        { "opcoes": ["MMC", "MDC"], "resposta": "MMC" },
+        { "opcoes": ["MMC", "MDC"], "resposta": "MDC" }
+      ], "explicacao": "Coincidência de ciclos → MMC. Repartição em partes iguais, máximas, sem sobra → MDC." },
+      { "id": "EX-MAT-C01-08", "tipo": "multipla", "enunciado": "Qual é o MDC de 18 e 30?", "alternativas": ["2", "3", "6", "90", "540"], "correta": 2, "explicacao": "Divisores comuns de 18 e 30: 1, 2, 3, 6. O maior é 6. (90 é o MMC e 540 é o produto.)" },
+      { "id": "EX-MAT-C01-09", "tipo": "multipla", "enunciado": "Quanto é 1,2 × 0,5?", "alternativas": ["0,06", "0,6", "6", "1,7", "60"], "correta": 1, "explicacao": "12 × 5 = 60. Os fatores têm 1 + 1 = 2 casas decimais → 0,60 = 0,6." },
+      { "id": "EX-MAT-C01-10", "tipo": "resposta-curta", "enunciado": "Explique, com suas palavras e um exemplo do dia a dia, a diferença entre um problema de MMC e um problema de MDC.", "modelo": "No MMC, procuramos quando coisas que se repetem em intervalos diferentes vão acontecer juntas de novo (ex.: dois remédios, um a cada 6 horas e outro a cada 8, voltam a coincidir após 24 horas). No MDC, queremos repartir quantidades diferentes em grupos iguais, do maior tamanho possível e sem sobra (ex.: 30 ofícios e 45 certidões em 15 pastas iguais).", "criterios": ["Associei o MMC a ciclos ou repetições que coincidem.", "Associei o MDC a repartir em partes iguais, máximas e sem sobra.", "Dei pelo menos um exemplo correto.", "Não confundi múltiplo com divisor."] }
+    ],
+    "questoesEstiloVunesp": ["Q-MAT-0001", "Q-MAT-0002", "Q-MAT-0003", "Q-MAT-0004", "Q-MAT-0005", "Q-MAT-0006", "Q-MAT-0007", "Q-MAT-0008", "Q-MAT-0009", "Q-MAT-0010"],
+    "resumo": [
+      "**Conjuntos:** naturais ⊂ inteiros ⊂ racionais ⊂ reais; os irracionais (√2, π) também são reais, mas não racionais.",
+      "**Sinais:** na multiplicação e na divisão, sinais iguais dão positivo e sinais diferentes dão negativo. Na soma, valem as regras do “ter e dever”.",
+      "**Frações:** para somar ou subtrair, iguale os denominadores com o MMC; para dividir, multiplique pelo inverso.",
+      "**Decimais:** vírgula embaixo de vírgula na soma; na multiplicação, conte as casas decimais.",
+      "**Potências:** 2³ = 8; a⁰ = 1; base negativa com expoente par dá positivo.",
+      "**Ordem:** parênteses → potências e raízes → multiplicações e divisões → somas e subtrações.",
+      "**MMC:** menor múltiplo comum; use em ciclos que voltam a coincidir.",
+      "**MDC:** maior divisor comum; use para repartir em partes iguais, as maiores possíveis, sem sobra.",
+      "Releia a pergunta: muitas vezes ela pede algo calculado **a partir** do MMC ou do MDC."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "√2 é racional ou irracional?", "resposta": "Irracional: tem infinitas casas decimais sem repetição." },
+      { "pergunta": "(−8) ÷ (−2) = ?", "resposta": "+4 (sinais iguais na divisão → positivo)." },
+      { "pergunta": "(−8) + (−2) = ?", "resposta": "−10 (soma de dois negativos)." },
+      { "pergunta": "1/2 + 1/3 = ?", "resposta": "5/6 (3/6 + 2/6)." },
+      { "pergunta": "Quanto vale 7⁰?", "resposta": "1." },
+      { "pergunta": "Qual operação vem primeiro: soma ou multiplicação?", "resposta": "Multiplicação (depois de parênteses e potências)." },
+      { "pergunta": "“Voltarão a se encontrar” pede MMC ou MDC?", "resposta": "MMC." },
+      { "pergunta": "“Maior tamanho possível, sem sobras” pede MMC ou MDC?", "resposta": "MDC." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Matemática do seu dia",
+      "instrucoes": [
+        "Pegue um comprovante de compra (mercado, farmácia) e refaça à mão a soma dos itens e o troco, usando vírgula embaixo de vírgula.",
+        "Escreva três situações da sua rotina que se repetem em intervalos (ex.: remédio, conta de luz, reunião) e calcule quando duas delas coincidem (MMC).",
+        "Invente um problema de MDC com objetos da sua casa (ex.: 24 copos e 36 pratos em caixas iguais) e resolva.",
+        "Monte uma lista com os quadrados de 1 a 12 e cole perto do seu local de estudo."
+      ],
+      "tempoEstimado": "30 minutos"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (5 de 6 questões) e consegue explicar cada passo das suas contas.",
+      "checklist": [
+        "Classifico um número como natural, inteiro, racional ou irracional.",
+        "Aplico a regra de sinais na multiplicação e na divisão sem confundir com a soma.",
+        "Somo, subtraio, multiplico e divido frações.",
+        "Faço contas com decimais sem errar a vírgula.",
+        "Calculo potências simples, incluindo expoente zero e base negativa.",
+        "Resolvo expressões respeitando a ordem das operações.",
+        "Calculo MMC e MDC por fatoração.",
+        "Identifico se um problema pede MMC ou MDC e respondo exatamente o que foi perguntado."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Resolva as 6 questões sem consultar a apostila e sem calculadora, usando papel de rascunho. Para ser considerada dominada, a matéria exige pelo menos 5 acertos (80%). Você pode refazer quantas vezes quiser.",
+      "questoes": ["Q-MAT-0011", "Q-MAT-0012", "Q-MAT-0013", "Q-MAT-0014", "Q-MAT-0015", "Q-MAT-0016"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

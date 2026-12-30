@@ -1,0 +1,424 @@
+{
+  "id": "POR-C01",
+  "disciplina": "portugues",
+  "numero": 1,
+  "titulo": "Compreensão e interpretação de textos",
+  "topicosEdital": ["POR-T01", "POR-T02", "POR-T03"],
+  "versao": "1.0.0",
+  "atualizadoEm": "2026-10-30",
+  "autoria": "Conteúdo autoral — TJSP Aprovação 2027. Todos os textos de treino, exemplos e questões foram criados para fins didáticos.",
+  "referencias": [
+    "Edital de Abertura nº 02/2026 — Escrevente Técnico Judiciário (TJSP/VUNESP), Anexo VIII, Bloco I, itens 1, 2 e 3.",
+    "Este capítulo também introduz os itens 2 (informações literais e inferências) e 3 (ponto de vista do autor), que serão aprofundados nos Capítulos 2 e 3."
+  ],
+  "textos": [
+    {
+      "id": "TXT-POR-C01-01",
+      "titulo": "A fila da padaria",
+      "genero": "Crônica",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "Toda manhã, às sete e dez, a fila da padaria do meu bairro dobra a esquina. Não é exagero de cronista: contei, numa terça-feira, vinte e três pessoas entre a porta e a banca de jornais. Ninguém parece se importar. Há quem leia o celular, há quem converse sobre o tempo, e há o senhor de chapéu cinza que, todos os dias, cumprimenta cada pessoa da fila como se fosse a primeira vez.",
+        "Eu, que sempre tive pressa, passei anos irritado com aquela espera. Calculava os minutos perdidos, ensaiava reclamações que nunca fiz. Até que, numa manhã de chuva, o senhor de chapéu me ofereceu metade do guarda-chuva e perguntou meu nome. Respondi meio sem jeito. No dia seguinte, ele me chamou pelo nome.",
+        "Desde então, passei a chegar dez minutos mais cedo, de propósito. A fila deixou de ser um obstáculo entre mim e o pão: tornou-se o único lugar do dia em que alguém pergunta como estou sem esperar nada em troca. O pão, aliás, continua o mesmo — nem melhor nem pior do que o de qualquer outra padaria.",
+        "Talvez a pressa nos faça confundir o caminho com um atraso. Na fila da padaria, aprendi que alguns minutos de espera podem ser, na verdade, alguns minutos de convivência."
+      ]
+    },
+    {
+      "id": "TXT-POR-C01-02",
+      "titulo": "Biblioteca municipal passa a abrir aos sábados",
+      "genero": "Notícia (fictícia)",
+      "autoria": "Notícia fictícia, criada para fins didáticos. A cidade e as pessoas citadas não existem.",
+      "paragrafos": [
+        "A Biblioteca Municipal de Vila Serena passará a funcionar também aos sábados, das 9h às 13h, a partir do próximo mês. A medida foi anunciada ontem pela Secretaria de Cultura do município. Segundo o órgão, o número de empréstimos de livros cresceu 30% no último ano, e cerca de metade dos frequentadores declarou, em pesquisa interna, que não consegue visitar a biblioteca durante a semana por causa do horário de trabalho.",
+        "Para atender ao novo horário, dois servidores serão remanejados de outros setores; não haverá contratação. A secretária de Cultura, Helena Duarte, afirmou que a ampliação é “um passo necessário para aproximar a leitura de quem trabalha”. Já o vereador Paulo Antunes considera a mudança “tímida”, pois, para ele, a biblioteca deveria abrir também à noite.",
+        "A biblioteca continuará fechada aos domingos e feriados."
+      ]
+    },
+    {
+      "id": "TXT-POR-C01-03",
+      "titulo": "O celular à mesa",
+      "genero": "Artigo de opinião",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "Há pouco tempo, almoçar em família significava, antes de tudo, conversar. Hoje, em muitas casas, o almoço é dividido entre o prato e a tela. Não se trata de demonizar a tecnologia, que aproxima quem está longe e facilita a vida de quem está perto. O problema começa quando ela afasta quem está ao lado.",
+        "A refeição em família é, talvez, um dos últimos momentos do dia em que todos estão reunidos sem pressa. Quando cada um olha para o próprio aparelho, perde-se a chance de perceber o cansaço de um filho, a alegria de um avô, a preocupação de quem cozinhou. Essas pequenas percepções não aparecem em notificação alguma.",
+        "Por isso, deixar o celular longe da mesa não deveria ser visto como castigo, mas como escolha. Não é preciso abandonar o aparelho; basta lembrar que algumas conversas só acontecem quando alguém está disposto a ouvi-las."
+      ]
+    },
+    {
+      "id": "TXT-POR-C01-04",
+      "titulo": "Como os moradores do Jardim Aurora vão ao trabalho",
+      "genero": "Infográfico (texto misto)",
+      "autoria": "Infográfico autoral com dados fictícios, criado para fins didáticos.",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 300' role='img' aria-label='Infográfico: ônibus 42%, carro 25%, a pé 18%, bicicleta 15%'><rect width='560' height='300' fill='#ffffff' stroke='#c4cad4'/><text x='20' y='34' font-family='Segoe UI, Arial' font-size='18' font-weight='700' fill='#1b2a4a'>Como os moradores do Jardim Aurora vão ao trabalho</text><text x='20' y='56' font-family='Segoe UI, Arial' font-size='12' fill='#4b5563'>Pesquisa com 200 moradores · percentual de entrevistados</text><g font-family='Segoe UI, Arial' font-size='14' fill='#1f2937'><text x='20' y='99'>Ônibus</text><rect x='120' y='84' width='336' height='22' fill='#1b2a4a'/><text x='464' y='100' font-weight='700'>42%</text><text x='20' y='149'>Carro</text><rect x='120' y='134' width='200' height='22' fill='#1b2a4a'/><text x='328' y='150' font-weight='700'>25%</text><text x='20' y='199'>A pé</text><rect x='120' y='184' width='144' height='22' fill='#1b2a4a'/><text x='272' y='200' font-weight='700'>18%</text><text x='20' y='249'>Bicicleta</text><rect x='120' y='234' width='120' height='22' fill='#1b2a4a'/><text x='248' y='250' font-weight='700'>15%</text></g><text x='20' y='288' font-family='Segoe UI, Arial' font-size='11' fill='#6b7280'>Dados fictícios, criados para fins didáticos.</text></svg>"
+    },
+    {
+      "id": "TXT-POR-C01-05",
+      "titulo": "Carimbo",
+      "genero": "Poema",
+      "autoria": "Poema autoral criado para fins didáticos.",
+      "versos": true,
+      "paragrafos": [
+        "O carimbo desce sobre o papel\ncomo quem bate à porta de alguém.\nDeixa ali, em tinta azul e fiel,\num nome, uma data — e mais ninguém.",
+        "Mas há papéis que guardam, sem querer,\no tremor de uma mão, uma esperança:\nquem lê com pressa nunca vai saber\nque cada folha é uma vida que avança."
+      ]
+    },
+    {
+      "id": "TXT-POR-C01-06",
+      "titulo": "Placa afixada na entrada de uma sala",
+      "genero": "Placa (texto não verbal)",
+      "autoria": "Desenho autoral criado para fins didáticos.",
+      "larguraMax": 200,
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220' role='img' aria-label='Placa: desenho de um celular atravessado por uma faixa diagonal vermelha dentro de um círculo vermelho'><rect width='220' height='220' rx='12' fill='#ffffff' stroke='#c4cad4'/><circle cx='110' cy='110' r='86' fill='none' stroke='#b91c1c' stroke-width='14'/><rect x='84' y='56' width='52' height='100' rx='8' fill='#1f2937'/><rect x='91' y='66' width='38' height='72' rx='2' fill='#e5e7eb'/><circle cx='110' cy='147' r='4' fill='#e5e7eb'/><line x1='50' y1='50' x2='170' y2='170' stroke='#b91c1c' stroke-width='14' stroke-linecap='round'/></svg>"
+    },
+    {
+      "id": "TXT-POR-C01-07",
+      "titulo": "Ler em voz alta",
+      "genero": "Artigo de opinião",
+      "autoria": "Texto autoral criado para fins didáticos.",
+      "paragrafos": [
+        "Ler em voz alta para crianças pequenas costuma ser associado apenas à hora de dormir. No entanto, a atividade traz benefícios que vão além do sono: a criança amplia o vocabulário, aprende a acompanhar uma sequência de acontecimentos e associa o livro a um momento de afeto.",
+        "Isso não significa que pais e responsáveis precisem dedicar horas à leitura. Dez ou quinze minutos diários, com atenção verdadeira, já fazem diferença. Mais importante que a quantidade de livros é a qualidade da conversa que surge a partir deles: perguntar o que a criança achou de um personagem, por exemplo, estimula a imaginação e a capacidade de opinar.",
+        "Infelizmente, a rotina corrida tem feito com que esse hábito seja deixado para os fins de semana — quando é lembrado. Recuperá-lo talvez seja uma das formas mais simples e baratas de investir no futuro de uma criança."
+      ]
+    }
+  ],
+  "secoes": {
+    "objetivo": "Ao final desta aula, você será capaz de ler um texto com método, separar o que o texto diz do que ele permite concluir, identificar o assunto, a ideia central, o ponto de vista do autor e a intenção do texto, e resolver questões de interpretação no estilo da prova sem cair nas armadilhas mais comuns.",
+    "oQueVaiAprender": [
+      "O que é um texto e por que uma placa sem palavras também é texto.",
+      "A diferença entre textos verbais, não verbais e mistos, e entre textos literários e não literários.",
+      "A diferença entre **compreender** (entender o que está escrito) e **interpretar** (concluir o que o texto permite).",
+      "O que são informação explícita, informação implícita e inferência.",
+      "Como encontrar o assunto, a ideia central e o ponto de vista do autor.",
+      "Como distinguir fato de opinião.",
+      "Como reconhecer a intenção comunicativa de um texto.",
+      "Um método passo a passo para resolver questões de interpretação."
+    ],
+    "explicacaoInicial": [
+      { "tipo": "p", "texto": "Pense em uma conversa com uma amiga. Ela diz: “Nossa, que frio está fazendo aqui dentro!” e olha para a janela aberta. Ela não pediu nada com todas as letras, mas você entende que ela gostaria que a janela fosse fechada. Você fez duas coisas ao mesmo tempo: **entendeu o que foi dito** (está frio) e **percebeu o que estava por trás** (feche a janela)." },
+      { "tipo": "p", "texto": "Ler um texto na prova é muito parecido. Primeiro você precisa entender o que está escrito. Depois, precisa perceber o que o texto deixa a entender, **sem inventar** nada que ele não autorize. É exatamente isso que o edital chama de “compreensão e interpretação de textos”." },
+      { "tipo": "p", "texto": "A boa notícia é que interpretar texto não é um dom. É uma habilidade que se aprende com método e treino. Você não precisa saber gramática difícil nem palavras complicadas para começar. Precisa aprender a fazer as perguntas certas ao texto e a conferir as respostas **dentro dele**." },
+      { "tipo": "atencao", "titulo": "Por que este capítulo é tão importante", "texto": "Português é eliminatório na prova: é preciso acertar pelo menos 50% das 16 questões do Bloco I. Além disso, o maior número de acertos em Língua Portuguesa é o primeiro critério de desempate depois da idade (Edital, Cap. XVII). Interpretação também é a base da redação, porque a proposta traz textos de apoio que você precisa entender bem." }
+    ],
+    "conceitosFundamentais": [
+      { "tipo": "definicao", "termo": "Texto", "texto": "Qualquer conjunto de sinais (palavras, imagens, cores, gestos, sons) que transmite um sentido completo dentro de uma situação. Tamanho não importa: a palavra “Silêncio” escrita na parede de um hospital é um texto completo." },
+      { "tipo": "definicao", "termo": "Texto verbal", "texto": "Usa palavras, faladas ou escritas. Exemplos: notícia, carta, artigo, poema." },
+      { "tipo": "definicao", "termo": "Texto não verbal", "texto": "Usa apenas imagens, desenhos, cores, símbolos ou gestos, sem palavras. Exemplos: placas com desenhos, pictogramas (desenhos simplificados, como o de banheiro), semáforo." },
+      { "tipo": "definicao", "termo": "Texto misto (ou multimodal)", "texto": "Combina palavras e imagens. Exemplos: tirinha, charge, infográfico, propaganda, gráfico com título." },
+      { "tipo": "definicao", "termo": "Texto literário", "texto": "Criado com finalidade artística. Valoriza a forma, o ritmo, a sonoridade e os sentidos figurados. Exemplos: poema, conto, crônica, romance." },
+      { "tipo": "definicao", "termo": "Texto não literário", "texto": "Criado com finalidade prática: informar, explicar, orientar, convencer. A linguagem tende a ser direta. Exemplos: notícia, manual, bula, artigo de opinião, edital." },
+      { "tipo": "definicao", "termo": "Compreensão", "texto": "Entender o que está **dito** no texto: quem fez o quê, quando, onde, como, por quê. Responde à pergunta: “O que o texto diz?”." },
+      { "tipo": "definicao", "termo": "Interpretação", "texto": "Tirar conclusões **autorizadas** pelo texto, relacionando as informações. Responde à pergunta: “O que se pode concluir do texto?”." },
+      { "tipo": "definicao", "termo": "Informação explícita (literal)", "texto": "Está escrita no texto, com essas ou com outras palavras de mesmo sentido." },
+      { "tipo": "definicao", "termo": "Informação implícita", "texto": "Não está escrita diretamente, mas pode ser percebida a partir do que foi escrito. Divide-se em **pressuposto** (indicado por palavras do próprio texto) e **subentendido** (sugerido, insinuado)." },
+      { "tipo": "definicao", "termo": "Inferência", "texto": "Conclusão lógica que o leitor tira a partir das pistas do texto. Para ser válida, precisa ser **garantida** pelo texto, e não apenas possível." },
+      { "tipo": "definicao", "termo": "Assunto (ou tema)", "texto": "De que o texto fala. Normalmente cabe em uma expressão curta: “o uso do celular durante as refeições”." },
+      { "tipo": "definicao", "termo": "Ideia central (ou tese)", "texto": "O que o texto **afirma** sobre o assunto. Sempre é uma frase completa: “Afastar o celular durante as refeições favorece a convivência familiar”." },
+      { "tipo": "definicao", "termo": "Ponto de vista do autor", "texto": "A posição de quem escreveu o texto sobre o assunto: a favor, contra, com ressalvas, preocupado, otimista etc." },
+      { "tipo": "definicao", "termo": "Fato e opinião", "texto": "Fato é algo que aconteceu ou que pode ser verificado. Opinião é um julgamento, uma avaliação pessoal." },
+      { "tipo": "definicao", "termo": "Intenção comunicativa (finalidade)", "texto": "O objetivo principal do texto: informar, convencer, orientar, divertir, emocionar, denunciar, pedir etc." }
+    ],
+    "explicacaoAprofundada": [
+      {
+        "titulo": "1. O que é texto",
+        "blocos": [
+          { "tipo": "p", "texto": "Muita gente acha que texto é “um monte de parágrafos”. Não é. Texto é uma unidade de sentido: algo que comunica uma mensagem completa para alguém, em uma situação concreta." },
+          { "tipo": "exemplo", "titulo": "Três textos de tamanhos muito diferentes", "itens": ["A palavra **“Silêncio”** na parede de um hospital: pede que as pessoas não façam barulho.", "Um desenho de cigarro cortado por uma faixa vermelha: indica que é proibido fumar.", "Um romance de 400 páginas: conta uma história longa."] },
+          { "tipo": "p", "texto": "Os três são textos, porque cada um transmite um sentido completo. O que muda é o tamanho, a linguagem e a finalidade." },
+          { "tipo": "atencao", "texto": "A **situação** faz parte do sentido. A palavra “Silêncio” num hospital é um pedido. A mesma palavra na capa de um livro pode ser apenas o título de uma história." }
+        ]
+      },
+      {
+        "titulo": "2. Textos verbais, não verbais e mistos",
+        "blocos": [
+          { "tipo": "p", "texto": "O edital pede que você saiba ler “diversos tipos de textos verbais, não verbais, literários e não literários”. Isso significa que a prova pode trazer, além de textos escritos, imagens, tirinhas, gráficos e infográficos." },
+          { "tipo": "tabela", "cabecalho": ["Tipo", "O que usa", "Exemplos"], "linhas": [["Verbal", "Somente palavras (escritas ou faladas)", "Notícia, carta, crônica, edital"], ["Não verbal", "Somente imagens, cores, símbolos", "Placa de proibido fumar, pictograma de banheiro, semáforo"], ["Misto", "Palavras + imagens", "Tirinha, charge, infográfico, propaganda, gráfico com título"]] },
+          { "tipo": "texto", "ref": "TXT-POR-C01-06" },
+          { "tipo": "p", "texto": "A placa acima não tem nenhuma palavra, mas qualquer pessoa entende a mensagem: **é proibido usar celular naquele lugar**. O círculo vermelho com a faixa diagonal é um símbolo conhecido de proibição. Por isso, ela é um texto **não verbal**." },
+          { "tipo": "texto", "ref": "TXT-POR-C01-04" },
+          { "tipo": "p", "texto": "Já o infográfico combina **palavras** (título, rótulos, a observação no rodapé) e **elementos visuais** (as barras, cujo tamanho representa os percentuais). Por isso, é um texto **misto**." },
+          { "tipo": "atencao", "titulo": "Como ler gráficos e infográficos", "texto": "Leia primeiro o **título** (do que trata), depois a **legenda ou a unidade** (são números absolutos ou porcentagens? de quantas pessoas?) e só então compare as barras. Muitas questões erram de propósito a unidade: o gráfico mostra 25% e a alternativa fala em “25 pessoas”." }
+        ]
+      },
+      {
+        "titulo": "3. Textos literários e não literários",
+        "blocos": [
+          { "tipo": "p", "texto": "O texto **literário** é feito para ser apreciado como arte. Ele brinca com o sentido das palavras, cria imagens, usa ritmo e, às vezes, rima. O texto **não literário** é feito para resolver uma necessidade prática: informar, orientar, convencer." },
+          { "tipo": "tabela", "cabecalho": ["", "Literário", "Não literário"], "linhas": [["Finalidade", "Artística, estética, expressiva", "Prática: informar, explicar, orientar, convencer"], ["Linguagem", "Predomina o **sentido figurado** (conotação)", "Predomina o **sentido próprio** (denotação)"], ["Exemplos", "Poema, conto, crônica, romance", "Notícia, bula, manual, artigo de opinião, edital"]] },
+          { "tipo": "definicao", "termo": "Sentido próprio (denotação)", "texto": "O sentido comum, de dicionário. “A porta da sala estava aberta.”" },
+          { "tipo": "definicao", "termo": "Sentido figurado (conotação)", "texto": "Um sentido novo, criado pela comparação ou pela associação de ideias. “Ela abriu as portas do coração para a família.”" },
+          { "tipo": "texto", "ref": "TXT-POR-C01-05" },
+          { "tipo": "p", "texto": "No poema “Carimbo”, o carimbo desce “como quem bate à porta de alguém”: é uma comparação, um sentido figurado. Na segunda estrofe, os papéis “guardam o tremor de uma mão, uma esperança”. Papéis não guardam sentimentos no sentido próprio; o poema sugere que **por trás de cada documento existe uma pessoa e uma história**. Essa é a interpretação que o texto autoriza." },
+          { "tipo": "atencao", "texto": "A **crônica** fica na fronteira: parte de um fato do cotidiano, mas tem linguagem pessoal e reflexiva, muitas vezes literária. O texto “A fila da padaria”, usado nesta aula, é uma crônica." }
+        ]
+      },
+      {
+        "titulo": "4. Compreender: o que o texto diz",
+        "blocos": [
+          { "tipo": "p", "texto": "Compreender é o primeiro passo. É perceber as informações que estão na superfície do texto. Uma forma simples de testar a compreensão é responder às perguntas básicas: **quem? o quê? quando? onde? como? por quê?**" },
+          { "tipo": "texto", "ref": "TXT-POR-C01-02" },
+          { "tipo": "tabela", "cabecalho": ["Pergunta", "Resposta (compreensão da notícia)"], "linhas": [["O quê?", "A biblioteca passará a abrir aos sábados."], ["Quando?", "A partir do próximo mês, das 9h às 13h."], ["Quem anunciou?", "A Secretaria de Cultura do município."], ["Por quê?", "Os empréstimos cresceram 30% e cerca de metade dos frequentadores não consegue ir durante a semana."], ["Como?", "Remanejando dois servidores, sem contratação."]] },
+          { "tipo": "atencao", "titulo": "Paráfrase", "texto": "A prova raramente copia o texto palavra por palavra. Ela usa **paráfrase**: diz a mesma coisa com outras palavras. “Não consegue visitar a biblioteca durante a semana” pode aparecer como “tem dificuldade de ir à biblioteca em dias úteis”. É a mesma informação explícita." }
+        ]
+      },
+      {
+        "titulo": "5. Interpretar: o que se pode concluir",
+        "blocos": [
+          { "tipo": "p", "texto": "Interpretar é relacionar as informações e chegar a conclusões. Mas atenção: a conclusão precisa estar **apoiada no texto**. Interpretar não é dar a própria opinião nem completar o texto com o que você sabe sobre o mundo." },
+          { "tipo": "frase", "rotulo": "Exemplo", "partes": [{ "t": "“Para atender ao novo horário, dois servidores serão remanejados de outros setores; " }, { "t": "não haverá contratação", "marca": "informação explícita" }, { "t": ".”" }] },
+          { "tipo": "p", "texto": "Conclusão **autorizada**: a ampliação do horário será feita com servidores que já trabalham na prefeitura. Conclusão **não autorizada**: “a prefeitura está sem dinheiro”. Pode até ser verdade, mas o texto não diz isso e não dá pistas suficientes para concluir isso." },
+          { "tipo": "atencao", "titulo": "Os três desvios de interpretação", "texto": "**Extrapolação**: ir além do que o texto permite (acrescentar informação). **Redução**: tomar uma parte como se fosse o todo (ficar só num detalhe). **Contradição**: afirmar o contrário do que o texto diz. Quase todas as alternativas erradas de interpretação caem em um desses três." }
+        ]
+      },
+      {
+        "titulo": "6. Informação explícita, implícita e inferência",
+        "blocos": [
+          { "tipo": "p", "texto": "A informação **explícita** está escrita. A **implícita** não está escrita, mas o texto dá sinais dela. Há dois tipos de informação implícita:" },
+          { "tipo": "definicao", "termo": "Pressuposto", "texto": "Informação que se deduz de uma **palavra ou expressão do próprio texto**. Não depende do contexto: está “dentro” da frase. Palavras que costumam criar pressupostos: deixar de, parar de, passar a, voltar a, continuar, ainda, já, também, até, outra vez." },
+          { "tipo": "frase", "rotulo": "Pressuposto", "partes": [{ "t": "“A fila " }, { "t": "deixou de", "marca": "marcador" }, { "t": " ser um obstáculo.” → Pressupõe-se que **antes a fila era vista como um obstáculo**." }] },
+          { "tipo": "frase", "rotulo": "Pressuposto", "partes": [{ "t": "“Desde então, " }, { "t": "passei a", "marca": "marcador" }, { "t": " chegar dez minutos mais cedo.” → Pressupõe-se que **antes o narrador não chegava mais cedo de propósito**." }] },
+          { "tipo": "frase", "rotulo": "Pressuposto", "partes": [{ "t": "“O pão, aliás, " }, { "t": "continua", "marca": "marcador" }, { "t": " o mesmo.” → Pressupõe-se que **o pão já era assim antes**: a mudança não foi no pão." }] },
+          { "tipo": "definicao", "termo": "Subentendido", "texto": "Informação **insinuada** pelo contexto, que o leitor percebe, mas que o autor poderia negar. Exemplo: alguém diz “Hoje eu não atrasei, viu?”. Subentende-se que a pessoa costuma atrasar." },
+          { "tipo": "definicao", "termo": "Inferência", "texto": "É o raciocínio que você faz para chegar a uma informação implícita. Toda inferência válida passa no teste: **“O texto me obriga a concluir isso?”**. Se a resposta for “talvez”, não é uma inferência segura." },
+          { "tipo": "exemplo", "titulo": "Inferência válida × inferência inválida (texto “A fila da padaria”)", "itens": ["✅ Válida: o narrador hoje valoriza a convivência proporcionada pela espera. (Ele diz que a fila é “o único lugar do dia em que alguém pergunta como estou”.)", "❌ Inválida: o senhor de chapéu é o dono da padaria. (Nada no texto indica isso.)", "❌ Inválida: o narrador passou a gostar mais da padaria por causa do pão. (O texto diz o contrário: o pão “continua o mesmo”.)"] }
+        ]
+      },
+      {
+        "titulo": "7. Assunto e ideia central",
+        "blocos": [
+          { "tipo": "p", "texto": "Esses dois conceitos são muito confundidos. Use esta regra: o **assunto** é uma etiqueta (uma expressão); a **ideia central** é uma afirmação (uma frase completa, com verbo)." },
+          { "tipo": "tabela", "cabecalho": ["Texto", "Assunto", "Ideia central"], "linhas": [["A fila da padaria", "A espera na fila da padaria", "A espera, vista com outros olhos, pode se transformar em oportunidade de convivência."], ["O celular à mesa", "O uso do celular nas refeições em família", "Afastar o celular durante as refeições é uma escolha que favorece a convivência familiar."], ["Biblioteca municipal...", "A ampliação do horário da biblioteca", "A biblioteca passará a abrir aos sábados para atender quem trabalha durante a semana."]] },
+          { "tipo": "atencao", "titulo": "Onde procurar a ideia central", "texto": "Em textos argumentativos, ela costuma aparecer na **introdução** e ser retomada na **conclusão** (muitas vezes depois de expressões como “por isso”, “portanto”, “assim”). Em crônicas, costuma estar na reflexão final. Desconfie de alternativas que trazem apenas um **detalhe** do texto: isso é redução." }
+        ]
+      },
+      {
+        "titulo": "8. Ponto de vista do autor",
+        "blocos": [
+          { "tipo": "p", "texto": "Identificar o ponto de vista é descobrir **o que quem escreveu pensa** sobre o assunto. Para isso, procure as marcas de opinião, chamadas de **modalizadores**: palavras que mostram a avaliação do autor." },
+          { "tipo": "tabela", "cabecalho": ["Marca de opinião", "Exemplos"], "linhas": [["Adjetivos avaliativos", "excelente, preocupante, tímida, necessário, injusto"], ["Advérbios avaliativos", "infelizmente, felizmente, lamentavelmente, talvez, certamente"], ["Verbos de dever ou recomendação", "deve, deveria, é preciso, é necessário, convém"], ["Comparações e escolhas de palavras", "“não deveria ser visto como castigo, mas como escolha”"]] },
+          { "tipo": "atencao", "titulo": "Cuidado com as vozes do texto", "texto": "Nem toda opinião que aparece no texto é do autor. Na notícia da biblioteca, a secretária acha a medida “necessária” e o vereador a acha “tímida”. Essas opiniões são **das pessoas citadas**, não do jornalista. O redator da notícia apenas relata as duas posições. A prova adora trocar a voz de uma personagem pela voz do autor." },
+          { "tipo": "p", "texto": "No artigo “O celular à mesa”, a voz é do próprio autor, e o ponto de vista é claro: ele **não é contra a tecnologia** (“Não se trata de demonizar a tecnologia”), mas defende afastar o celular durante as refeições." }
+        ]
+      },
+      {
+        "titulo": "9. Fato e opinião",
+        "blocos": [
+          { "tipo": "tabela", "cabecalho": ["Fato", "Opinião"], "linhas": [["Pode ser verificado ou comprovado", "É um julgamento pessoal"], ["“A biblioteca abrirá aos sábados, das 9h às 13h.”", "“A mudança é tímida.”"], ["“Os empréstimos cresceram 30%.”", "“A ampliação é um passo necessário.”"], ["“Contei vinte e três pessoas na fila.”", "“A espera é irritante.”"]] },
+          { "tipo": "atencao", "texto": "Um fato pode ser falso e continuar sendo fato no sentido da prova: “A biblioteca tem dez mil livros” é uma afirmação verificável, mesmo que o número esteja errado. O que define a opinião é a **avaliação**, não a verdade." }
+        ]
+      },
+      {
+        "titulo": "10. Intenção comunicativa",
+        "blocos": [
+          { "tipo": "p", "texto": "Todo texto é escrito para alguma coisa. Descobrir a intenção ajuda a entender o texto inteiro e a acertar questões do tipo “o texto tem como objetivo principal...”." },
+          { "tipo": "tabela", "cabecalho": ["Intenção", "Gêneros típicos", "Pistas"], "linhas": [["Informar", "Notícia, reportagem, aviso", "Dados, datas, linguagem impessoal"], ["Convencer (argumentar)", "Artigo de opinião, editorial, propaganda", "Tese, argumentos, conclusões como “por isso”"], ["Orientar (instruir)", "Manual, receita, bula, edital", "Verbos no imperativo, passos numerados"], ["Emocionar, expressar, divertir", "Poema, crônica, conto, piada", "Sentido figurado, humor, reflexão pessoal"]] },
+          { "tipo": "atencao", "texto": "Um texto pode ter mais de uma intenção. A prova costuma perguntar a **predominante** (a principal). A notícia da biblioteca cita opiniões, mas sua intenção principal é **informar** sobre a mudança de horário." }
+        ]
+      },
+      {
+        "titulo": "11. Estratégias de leitura",
+        "blocos": [
+          { "tipo": "passos", "itens": ["**Leitura global:** leia o texto inteiro uma vez, sem marcar nada, só para entender do que ele trata (assunto) e qual é o tipo de texto.", "**Leitura das perguntas:** leia os enunciados das questões (sem as alternativas) para saber o que procurar.", "**Leitura atenta:** releia o texto marcando a ideia principal de cada parágrafo, os conectivos (mas, porém, portanto, por isso) e as marcas de opinião.", "**Resumo mental:** em uma frase, diga para você mesma qual é a ideia central do texto.", "**Vocabulário pelo contexto:** se não souber uma palavra, leia a frase inteira e a frase seguinte. Quase sempre o contexto explica o sentido."] },
+          { "tipo": "atencao", "titulo": "Conectivos são placas de trânsito do texto", "texto": "“Mas”, “porém”, “no entanto” anunciam uma ideia contrária, que geralmente é a mais importante. “Por isso”, “portanto”, “assim” anunciam uma conclusão. Marcar essas palavras ajuda a enxergar o caminho do raciocínio do autor." }
+        ]
+      },
+      {
+        "titulo": "12. Como resolver questões de interpretação",
+        "blocos": [
+          { "tipo": "fluxo", "etapas": ["Leia o **comando** da questão", "Localize o **trecho** do texto", "Compare cada alternativa com o trecho", "Elimine as que **extrapolam, reduzem ou contradizem**", "Escolha a mais **fiel** ao texto"] },
+          { "tipo": "tabela", "cabecalho": ["Comando da questão", "O que ele pede"], "linhas": [["“De acordo com o texto...”, “Segundo o texto...”", "Informação explícita (pode vir em paráfrase)"], ["“Infere-se...”, “Conclui-se...”, “Depreende-se...”", "Informação implícita, mas garantida pelo texto"], ["“O autor defende...”, “Na opinião do autor...”", "Ponto de vista de quem escreveu (não de personagens citados)"], ["“O texto tem como finalidade...”", "Intenção comunicativa predominante"], ["“A ideia central do texto é...”", "A afirmação principal sobre o assunto (frase completa)"]] },
+          { "tipo": "atencao", "titulo": "Palavras que acendem o alerta", "texto": "Alternativas com palavras absolutas — **sempre, nunca, todos, nenhum, apenas, somente, qualquer, totalmente** — costumam extrapolar o texto. Não elimine automaticamente, mas confira: o texto também usa essa palavra ou uma equivalente?" },
+          { "tipo": "atencao", "titulo": "O conhecimento de mundo atrapalha", "texto": "Se uma alternativa traz uma informação verdadeira no mundo real, mas que não está no texto nem pode ser deduzida dele, ela está **errada** em questões de interpretação. A pergunta é sempre sobre o texto." }
+        ]
+      }
+    ],
+    "exemplosPraticos": [
+      { "tipo": "exemplo", "titulo": "No dia a dia do escrevente", "texto": "Um servidor do Judiciário lê despachos, ofícios, petições e normas o dia inteiro. Ler um despacho que diz “Intime-se a parte para se manifestar no prazo legal” exige compreender (quem deve ser intimado, para quê) e interpretar (qual é o prazo aplicável, já que o texto diz “legal” e não o número de dias). Interpretar bem é uma habilidade do próprio cargo." },
+      { "tipo": "exemplo", "titulo": "Em uma conversa", "texto": "“Você ainda está usando aquele celular antigo?” — o “ainda” pressupõe que o celular é antigo e que a pessoa já o usava antes. O tom pode sugerir (subentendido) que está na hora de trocar." },
+      { "tipo": "exemplo", "titulo": "Em uma placa de rua", "texto": "Um desenho de criança atravessando a rua, dentro de um triângulo, avisa: “atenção, área escolar”. É um texto não verbal com intenção de alertar." },
+      { "tipo": "exemplo", "titulo": "Em um aviso de condomínio", "texto": "“A partir de segunda-feira, a piscina voltará a funcionar aos domingos.” Pressuposto: antes a piscina funcionava aos domingos e deixou de funcionar por algum tempo." }
+    ],
+    "exemplosResolvidos": [
+      {
+        "titulo": "Exemplo 1 — Fazendo uma inferência",
+        "texto": "Marcos olhou para o céu escuro, voltou para casa, pegou o guarda-chuva e só então saiu para o trabalho.",
+        "pergunta": "O que se pode inferir sobre o que Marcos pensou?",
+        "passos": [
+          "**Leia o que está escrito (compreensão):** o céu estava escuro; Marcos voltou, pegou o guarda-chuva e saiu.",
+          "**Procure a relação entre as informações:** por que alguém volta para pegar um guarda-chuva depois de olhar um céu escuro?",
+          "**Faça o teste da inferência:** o texto obriga a concluir que ele achou que poderia chover? Sim: céu escuro + guarda-chuva é uma relação direta.",
+          "**Descarte o que vai além:** “Choveu naquele dia” não pode ser concluído. O texto não diz se choveu."
+        ],
+        "resposta": "Marcos acreditou que poderia chover. (Não se pode concluir que choveu de fato.)"
+      },
+      {
+        "titulo": "Exemplo 2 — Separando fato de opinião",
+        "texto": "(1) O novo fórum tem três andares. (2) O prédio é moderno e muito bonito. (3) A inauguração está marcada para março. (4) Deveriam ter construído mais salas de audiência.",
+        "pergunta": "Quais frases expressam opinião?",
+        "passos": [
+          "**Pergunte a cada frase:** “Posso verificar isso?”",
+          "(1) Três andares: posso contar → **fato**.",
+          "(2) “Moderno e muito bonito”: são avaliações (adjetivos avaliativos) → **opinião**.",
+          "(3) Data marcada: posso conferir na agenda → **fato**.",
+          "(4) “Deveriam”: verbo de recomendação, revela o que alguém acha melhor → **opinião**."
+        ],
+        "resposta": "As frases 2 e 4 expressam opinião; as frases 1 e 3 expressam fatos."
+      },
+      {
+        "titulo": "Exemplo 3 — Assunto × ideia central",
+        "texto": "Muitas pessoas acreditam que estudar exige longas horas seguidas. No entanto, sessões curtas e frequentes, com revisões programadas, costumam ser mais eficientes do que maratonas ocasionais. Por isso, quem tem pouco tempo não deve desanimar: duas horas bem organizadas por dia podem render mais do que um fim de semana inteiro de estudo.",
+        "pergunta": "Qual é o assunto e qual é a ideia central?",
+        "passos": [
+          "**Assunto (etiqueta):** de que o texto fala? → a organização do tempo de estudo.",
+          "**Procure as placas do texto:** “No entanto” anuncia a ideia que o autor quer destacar; “Por isso” anuncia a conclusão.",
+          "**Ideia central (frase completa):** junte o que vem depois de “no entanto” com a conclusão.",
+          "**Confira se não é só um detalhe:** “duas horas por dia” é um exemplo; a ideia central é mais ampla."
+        ],
+        "resposta": "Assunto: a organização do tempo de estudo. Ideia central: sessões curtas, frequentes e com revisões tendem a ser mais eficientes que longas maratonas, por isso quem tem pouco tempo pode estudar bem."
+      },
+      {
+        "titulo": "Exemplo 4 — Resolvendo uma questão completa por eliminação",
+        "texto": "Texto “A fila da padaria” (veja na seção 6 ou na lista de textos).",
+        "pergunta": "Conclui-se corretamente do texto que: (A) todos os moradores do bairro frequentam a mesma padaria. (B) o narrador deixou de ter pressa em todas as situações da vida. (C) o narrador passou a ver a espera de modo diferente depois de um gesto de gentileza. (D) a qualidade do pão melhorou depois que o narrador mudou de atitude. (E) o senhor de chapéu cinza trabalha na padaria.",
+        "passos": [
+          "**Comando:** “conclui-se corretamente” → inferência garantida pelo texto.",
+          "(A) “Todos os moradores” → palavra absoluta; o texto fala de 23 pessoas numa fila. **Extrapolação.**",
+          "(B) “Em todas as situações da vida” → o texto fala só da fila. **Extrapolação (generalização).**",
+          "(D) O texto diz que o pão “continua o mesmo”. **Contradição.**",
+          "(E) Nada indica que ele trabalhe na padaria. **Extrapolação.**",
+          "(C) O guarda-chuva oferecido e o nome lembrado mudaram a forma como o narrador via a fila. **Fiel ao texto.**"
+        ],
+        "resposta": "Alternativa C."
+      }
+    ],
+    "comoVunespCobra": [
+      { "tipo": "aviso", "texto": "Orientação didática baseada em padrões comuns de provas de interpretação. Não se trata de informação oficial da banca." },
+      { "tipo": "lista", "itens": [
+        "Questões de interpretação geralmente vêm em grupos ligados a um mesmo texto, que pode ser crônica, artigo de opinião, notícia, reportagem, tirinha ou charge.",
+        "Os comandos mais frequentes são do tipo “De acordo com o texto...”, “Conclui-se do texto que...”, “Infere-se...”, “No texto, o autor...”, “Assinale a alternativa que...”.",
+        "As alternativas corretas costumam ser **paráfrases** do texto, e não cópias. As erradas costumam copiar palavras do texto, mas mudar o sentido.",
+        "É comum aparecerem alternativas com **extrapolação** (informação que o texto não dá), **generalização** (palavras como “todos”, “sempre”), **troca de sujeito** (atribuir ao autor a opinião de uma personagem) e **inversão de causa e consequência**.",
+        "Textos não verbais e mistos (tirinhas, charges, gráficos) exigem relacionar a imagem com as palavras. O humor de uma tirinha costuma depender de uma informação implícita.",
+        "Questões de interpretação muitas vezes se misturam com vocabulário (“a expressão X, no contexto, significa...”) e com relações entre ideias (“o termo ‘no entanto’ introduz...”), conteúdos dos próximos capítulos."
+      ] }
+    ],
+    "errosComuns": [
+      { "erro": "Responder com base no que você sabe ou acha, e não no que o texto diz.", "correcao": "Pergunte sempre: “Onde está isso no texto?”. Se não encontrar nem puder deduzir, a alternativa está errada." },
+      { "erro": "Confundir assunto com ideia central.", "correcao": "Assunto é uma expressão (etiqueta). Ideia central é uma frase completa, com verbo, que diz o que o texto afirma." },
+      { "erro": "Atribuir ao autor a opinião de uma pessoa citada no texto.", "correcao": "Identifique quem está falando: aspas, “segundo fulano”, “para ele” indicam outra voz." },
+      { "erro": "Marcar a alternativa que traz um detalhe verdadeiro como se fosse a ideia central.", "correcao": "Detalhe verdadeiro não é ideia central. A ideia central resume o texto inteiro, não um parágrafo." },
+      { "erro": "Ler o texto rápido demais e ir direto às alternativas.", "correcao": "Faça a leitura global primeiro. As alternativas erradas foram feitas para parecer certas para quem não leu com atenção." },
+      { "erro": "Ignorar palavras pequenas como “ainda”, “já”, “deixou de”, “apenas”.", "correcao": "Essas palavras criam pressupostos e mudam o sentido da frase. Sublinhe-as durante a leitura." },
+      { "erro": "Confundir porcentagem com quantidade em gráficos.", "correcao": "Confira a unidade do gráfico antes de comparar números." }
+    ],
+    "quadroMemorizacao": {
+      "titulo": "Quadro de memorização",
+      "cabecalho": ["Conceito", "Pergunta-chave", "Lembre-se"],
+      "linhas": [
+        ["Compreensão", "O que o texto diz?", "Está escrito (com essas ou outras palavras)"],
+        ["Interpretação", "O que o texto permite concluir?", "Precisa ser garantido pelo texto"],
+        ["Pressuposto", "Que palavra do texto indica isso?", "deixar de, passar a, ainda, já, voltar a, continuar"],
+        ["Subentendido", "O que está sendo insinuado?", "Depende do contexto; o autor poderia negar"],
+        ["Assunto", "De que o texto fala?", "Uma expressão"],
+        ["Ideia central", "O que o texto afirma sobre o assunto?", "Uma frase completa"],
+        ["Ponto de vista", "O que o autor pensa?", "Cuidado com as vozes citadas"],
+        ["Fato × opinião", "Dá para verificar?", "Opinião = avaliação"],
+        ["Intenção", "Para que o texto foi escrito?", "Pergunte pela predominante"],
+        ["Armadilhas", "A alternativa vai além, reduz ou contradiz?", "Extrapolação, redução, contradição"]
+      ]
+    },
+    "mapaMental": {
+      "rotulo": "Interpretação de textos",
+      "filhos": [
+        { "rotulo": "Tipos de texto", "filhos": [{ "rotulo": "Verbal: palavras" }, { "rotulo": "Não verbal: imagens" }, { "rotulo": "Misto: palavras + imagens" }, { "rotulo": "Literário: finalidade artística" }, { "rotulo": "Não literário: finalidade prática" }] },
+        { "rotulo": "Compreender", "filhos": [{ "rotulo": "O que o texto diz" }, { "rotulo": "Informação explícita" }, { "rotulo": "Paráfrase = mesmo sentido" }] },
+        { "rotulo": "Interpretar", "filhos": [{ "rotulo": "O que se pode concluir" }, { "rotulo": "Pressuposto: marcado na frase" }, { "rotulo": "Subentendido: insinuado" }, { "rotulo": "Inferência: garantida pelo texto" }] },
+        { "rotulo": "Núcleo do texto", "filhos": [{ "rotulo": "Assunto: uma expressão" }, { "rotulo": "Ideia central: uma frase" }, { "rotulo": "Ponto de vista do autor" }, { "rotulo": "Intenção comunicativa" }] },
+        { "rotulo": "Fato × opinião", "filhos": [{ "rotulo": "Fato: verificável" }, { "rotulo": "Opinião: avaliação" }] },
+        { "rotulo": "Armadilhas", "filhos": [{ "rotulo": "Extrapolação" }, { "rotulo": "Redução" }, { "rotulo": "Contradição" }, { "rotulo": "Palavras absolutas" }] }
+      ]
+    },
+    "exerciciosFixacao": [
+      { "id": "EX-POR-C01-01", "tipo": "certo-errado", "enunciado": "Uma placa com apenas um desenho, sem nenhuma palavra, pode ser considerada um texto.", "correta": true, "explicacao": "Certo. Texto é qualquer conjunto de sinais que transmite um sentido completo. A placa é um texto não verbal." },
+      { "id": "EX-POR-C01-02", "tipo": "associacao", "enunciado": "Classifique cada texto quanto à linguagem.", "opcoes": ["Verbal", "Não verbal", "Misto"], "itens": [
+        { "texto": "Notícia de jornal sem fotos", "resposta": "Verbal" },
+        { "texto": "Desenho de banheiro na porta de um sanitário", "resposta": "Não verbal" },
+        { "texto": "Tirinha com balões de fala", "resposta": "Misto" },
+        { "texto": "Infográfico com título e barras", "resposta": "Misto" },
+        { "texto": "Carta pessoal", "resposta": "Verbal" }
+      ], "explicacao": "Verbal usa só palavras; não verbal, só imagens; misto combina as duas linguagens." },
+      { "id": "EX-POR-C01-03", "tipo": "certo-errado", "enunciado": "Compreender um texto é tirar conclusões que vão além do que está escrito.", "correta": false, "explicacao": "Errado. Compreender é entender o que está dito. Tirar conclusões é interpretar, e mesmo as conclusões precisam ser garantidas pelo texto, sem ir além dele." },
+      { "id": "EX-POR-C01-04", "tipo": "lacuna", "enunciado": "Complete: a informação [1] está escrita no texto; a informação [2] precisa ser deduzida a partir de pistas.", "lacunas": [
+        { "opcoes": ["explícita", "implícita"], "resposta": "explícita" },
+        { "opcoes": ["explícita", "implícita"], "resposta": "implícita" }
+      ], "explicacao": "Explícita = escrita (literal). Implícita = não escrita, mas sinalizada pelo texto." },
+      { "id": "EX-POR-C01-05", "tipo": "multipla", "enunciado": "Na frase “Ana parou de fumar”, qual é o pressuposto?", "alternativas": ["Ana fuma muito.", "Ana fumava antes.", "Ana nunca fumou.", "Ana vai voltar a fumar.", "Ana não gosta de cigarro."], "correta": 1, "explicacao": "A expressão “parou de” pressupõe que a ação acontecia antes. As demais alternativas não são indicadas pela frase." },
+      { "id": "EX-POR-C01-06", "tipo": "multipla", "enunciado": "Qual frase expressa uma opinião?", "alternativas": ["O fórum fica na rua principal.", "A audiência foi marcada para as 14h.", "O atendimento do cartório é excelente.", "O processo tem duzentas páginas.", "O prazo termina na sexta-feira."], "correta": 2, "explicacao": "“Excelente” é um adjetivo avaliativo: revela um julgamento. As outras frases trazem informações verificáveis." },
+      { "id": "EX-POR-C01-07", "tipo": "associacao", "enunciado": "Associe cada palavra ou expressão ao que ela indica no texto.", "opcoes": ["Avaliação do autor", "Recomendação", "Informação atribuída a uma fonte"], "itens": [
+        { "texto": "“Infelizmente”", "resposta": "Avaliação do autor" },
+        { "texto": "“Deveria”", "resposta": "Recomendação" },
+        { "texto": "“Segundo a Secretaria de Cultura”", "resposta": "Informação atribuída a uma fonte" },
+        { "texto": "“Preocupante”", "resposta": "Avaliação do autor" }
+      ], "explicacao": "Advérbios e adjetivos avaliativos mostram o julgamento de quem escreve; “deveria” indica recomendação; “segundo...” atribui a informação a outra voz." },
+      { "id": "EX-POR-C01-08", "tipo": "multipla", "enunciado": "Qual é a intenção comunicativa predominante de uma bula de remédio?", "alternativas": ["Emocionar o leitor.", "Divertir o leitor.", "Orientar sobre o uso do medicamento.", "Contar uma história.", "Criticar a indústria farmacêutica."], "correta": 2, "explicacao": "A bula é um texto instrucional: orienta como usar o medicamento, quais cuidados tomar etc." },
+      { "id": "EX-POR-C01-09", "tipo": "certo-errado", "enunciado": "Em uma questão que pede “de acordo com o texto”, deve-se marcar uma alternativa verdadeira no mundo real, mesmo que o texto não trate do assunto.", "correta": false, "explicacao": "Errado. A pergunta é sobre o texto. Informação verdadeira que não está no texto (nem pode ser deduzida dele) é extrapolação." },
+      { "id": "EX-POR-C01-10", "tipo": "resposta-curta", "enunciado": "Releia o texto “O celular à mesa”. Escreva, com suas palavras, o assunto (uma expressão) e a ideia central (uma frase completa).", "textoBase": "TXT-POR-C01-03", "modelo": "Assunto: o uso do celular durante as refeições em família. Ideia central: afastar o celular durante as refeições não é um castigo, mas uma escolha que permite perceber as pessoas próximas e conversar com elas.", "criterios": ["O assunto está em forma de expressão curta, sem verbo principal.", "A ideia central é uma frase completa.", "A ideia central não diz que o autor é contra a tecnologia (ele afirma que não se trata de demonizá-la).", "A ideia central não se limita a um detalhe do texto."] }
+    ],
+    "questoesEstiloVunesp": ["Q-POR-0001", "Q-POR-0002", "Q-POR-0003", "Q-POR-0004", "Q-POR-0005", "Q-POR-0006", "Q-POR-0007", "Q-POR-0008", "Q-POR-0009", "Q-POR-0010", "Q-POR-0011", "Q-POR-0012", "Q-POR-0013", "Q-POR-0014", "Q-POR-0015", "Q-POR-0016"],
+    "resumo": [
+      "**Texto** é qualquer unidade de sentido: pode ser verbal (palavras), não verbal (imagens) ou misto (palavras + imagens), literário (finalidade artística) ou não literário (finalidade prática).",
+      "**Compreender** é entender o que o texto diz; **interpretar** é concluir o que ele permite, sempre com apoio no próprio texto.",
+      "A informação **explícita** está escrita (muitas vezes em paráfrase); a **implícita** pode ser um **pressuposto** (marcado por palavras como “deixar de”, “passar a”, “ainda”) ou um **subentendido** (insinuado).",
+      "**Inferência** válida é a que o texto garante, não a que é apenas possível.",
+      "**Assunto** é uma expressão; **ideia central** é uma frase completa que resume o que o texto afirma.",
+      "O **ponto de vista do autor** aparece nas marcas de opinião (adjetivos, advérbios, verbos como “dever”). Não confunda a voz do autor com a das pessoas citadas.",
+      "**Fato** é verificável; **opinião** é avaliação.",
+      "A **intenção comunicativa** é o objetivo principal do texto: informar, convencer, orientar, emocionar.",
+      "Nas questões, leia o comando, localize o trecho e elimine as alternativas que **extrapolam, reduzem ou contradizem** o texto."
+    ],
+    "revisaoRapida": [
+      { "pergunta": "Uma placa só com desenho é texto?", "resposta": "Sim. É um texto não verbal, porque transmite um sentido completo." },
+      { "pergunta": "Tirinha com balões de fala é texto verbal, não verbal ou misto?", "resposta": "Misto: combina imagens e palavras." },
+      { "pergunta": "Qual é a diferença entre compreender e interpretar?", "resposta": "Compreender é entender o que está dito; interpretar é tirar conclusões autorizadas pelo texto." },
+      { "pergunta": "O que é pressuposto?", "resposta": "Informação implícita indicada por uma palavra da própria frase (ex.: “parou de fumar” → fumava antes)." },
+      { "pergunta": "Assunto é expressão ou frase?", "resposta": "Expressão. A ideia central é que é uma frase completa." },
+      { "pergunta": "“Infelizmente” indica fato ou opinião?", "resposta": "Opinião: é um advérbio que revela a avaliação de quem fala." },
+      { "pergunta": "Quais são os três desvios de interpretação?", "resposta": "Extrapolação, redução e contradição." },
+      { "pergunta": "Um gráfico mostra 25%. A alternativa diz “25 pessoas”. O que fazer?", "resposta": "Desconfiar e conferir a unidade e o total de entrevistados antes de aceitar." }
+    ],
+    "tarefaPratica": {
+      "titulo": "Leitura com método em um texto real",
+      "instrucoes": [
+        "Escolha uma notícia e um artigo de opinião de um jornal ou portal de notícias de sua preferência (de preferência sobre o mesmo assunto).",
+        "Faça a leitura global de cada um e escreva, para cada texto: o assunto (uma expressão), a ideia central (uma frase) e a intenção comunicativa predominante.",
+        "Na notícia, sublinhe duas informações explícitas e reescreva-as com outras palavras (paráfrase).",
+        "No artigo, circule três marcas de opinião (adjetivos, advérbios ou verbos de recomendação) e escreva qual é o ponto de vista do autor.",
+        "Procure em qualquer um dos textos uma palavra que crie pressuposto (ainda, já, deixar de, passar a, voltar a) e escreva qual é a informação pressuposta.",
+        "Guarde suas anotações: elas serão úteis no Capítulo 3 (Ponto de vista do autor)."
+      ],
+      "tempoEstimado": "30 minutos (pode ser feita na etapa de exemplos e anotações da sessão)"
+    },
+    "criterioDominio": {
+      "acertoMinimo": 0.8,
+      "descricao": "Você domina este conteúdo quando acerta pelo menos 80% da avaliação final (7 de 8 questões) e consegue explicar, com suas palavras, por que cada alternativa errada está errada.",
+      "checklist": [
+        "Sei explicar a diferença entre texto verbal, não verbal e misto, com exemplos.",
+        "Sei explicar a diferença entre compreender e interpretar.",
+        "Reconheço pressupostos a partir de palavras como “deixar de”, “passar a”, “ainda”, “continuar”.",
+        "Diferencio assunto (expressão) de ideia central (frase).",
+        "Separo a opinião do autor das opiniões de pessoas citadas.",
+        "Classifico frases como fato ou opinião.",
+        "Identifico a intenção comunicativa predominante de um texto.",
+        "Aplico o método de eliminação: extrapolação, redução, contradição."
+      ]
+    },
+    "avaliacaoFinal": {
+      "instrucoes": "Leia o texto “Ler em voz alta” e responda às 8 questões sem consultar a apostila. Para ser considerada dominada, a matéria exige pelo menos 7 acertos (80%). Você pode refazer a avaliação quantas vezes quiser; cada tentativa fica registrada.",
+      "textoBase": "TXT-POR-C01-07",
+      "questoes": ["Q-POR-0017", "Q-POR-0018", "Q-POR-0019", "Q-POR-0020", "Q-POR-0021", "Q-POR-0022", "Q-POR-0023", "Q-POR-0024"],
+      "acertoMinimo": 0.8
+    }
+  }
+}

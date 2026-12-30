@@ -1,0 +1,61 @@
+/* Versão para impressão/PDF das apostilas (imprimir.html): A4, fundo branco, texto escuro, economia de tinta. */
+.pagina-impressao { background: #e9ecf1; }
+.barra-impressao { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; background: var(--marinho); color: #fff; padding: 10px 20px; }
+.barra-impressao span { display: block; font-size: 0.85rem; color: #c9d3e6; }
+#documento { max-width: 210mm; margin: 20px auto; background: #fff; padding: 18mm 16mm; box-shadow: var(--sombra); font-size: 11pt; line-height: 1.55; }
+#documento .secao-apostila { border: 0; padding: 0; margin: 0 0 18px; background: none; }
+#documento .secao-apostila > h2 { font-size: 15pt; }
+
+.capa { min-height: 240mm; display: flex; flex-direction: column; justify-content: center; text-align: center; border: 3px solid var(--marinho); padding: 20mm 14mm; }
+.capa-logo { width: 64px; height: 64px; margin: 0 auto 10px; }
+.capa-marca { font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--marinho); margin: 0; }
+.capa-cargo { color: var(--texto-suave); margin: 0 0 30mm; }
+.capa h1 { font-size: 28pt; margin: 0; }
+.capa-capitulo { font-size: 14pt; color: var(--laranja-escuro); font-weight: 700; margin: 6mm 0 0; }
+.capa-titulo { font-size: 20pt; color: var(--marinho); font-weight: 700; margin: 2mm 0 18mm; }
+.capa-edital { text-align: left; border: 1px solid var(--borda-forte); padding: 8px 14px; font-size: 10pt; }
+.capa-edital ul { margin: 4px 0 0; padding-left: 18px; }
+.capa-versao { font-size: 9pt; color: var(--texto-fraco); margin-top: 10mm; }
+.capa-aviso { font-size: 8.5pt; color: var(--texto-suave); margin: 4mm 0 0; }
+.sumario-impresso ol { columns: 2; column-gap: 12mm; }
+.questao-impressa { break-inside: avoid; margin: 0 0 12px; }
+.alternativas-impressas { margin: 4px 0 0; padding-left: 26px; }
+.instrucao-texto { font-style: italic; margin-top: 14px; }
+.linhas-resposta { margin-top: 6px; }
+.linha-resposta { border-bottom: 1px solid #999; height: 9mm; }
+.gabarito-tabela td { text-align: center; border: 1px solid var(--borda-forte); padding: 4px; }
+.gabarito-item { break-inside: avoid; margin-bottom: 8px; }
+.revisao-impressa dt { font-weight: 700; margin-top: 8px; }
+.revisao-impressa dd { margin: 2px 0 0 14px; }
+.checklist-impresso { list-style: none; padding-left: 0; }
+
+@page {
+  size: A4;
+  margin: 16mm 14mm 18mm;
+  @bottom-center { content: "Página " counter(page) " de " counter(pages); font-size: 8.5pt; color: #555; }
+  @bottom-right { content: "Material independente — sem vínculo com TJSP ou VUNESP"; font-size: 7pt; color: #777; }
+}
+@page :first {
+  @top-left { content: none; }
+  @bottom-center { content: none; }
+  @bottom-right { content: none; }
+}
+
+@media print {
+  .pagina-impressao { background: #fff; }
+  .barra-impressao { display: none; }
+  #documento { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+  .capa { break-after: page; min-height: 255mm; }
+  .sumario-impresso { break-after: page; }
+  .quebra-antes { break-before: page; }
+  .secao-apostila > h2 { break-after: avoid; }
+  h3, h4 { break-after: avoid; }
+  .texto-treino, .bloco-atencao, .bloco-exemplo, .bloco-definicao, .exemplo-resolvido, table, .mapa-container { break-inside: avoid; }
+  /* Economia de tinta: sem fundos coloridos, só bordas */
+  .bloco-atencao, .bloco-exemplo, .bloco-definicao, .resposta-final, .texto-cabecalho, mark, .marcado, th { background: none !important; }
+  .secao-num { background: none; color: #000; border: 1.5px solid #000; }
+  .mapa-raiz { fill: #fff; stroke: #000; stroke-width: 2; }
+  .mapa-raiz-texto { fill: #000; }
+  .mapa-mental { min-width: 0; }
+  a { color: #000; text-decoration: none; }
+}

@@ -1,0 +1,341 @@
+{
+  "disciplina": "portugues",
+  "questoes": [
+    {
+      "id": "Q-POR-0025", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Informação literal (paráfrase)", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-01",
+      "enunciado": "De acordo com a notícia,",
+      "alternativas": {
+        "A": "18% dos moradores de Vale Claro usam a bicicleta todos os dias para ir ao trabalho.",
+        "B": "o percentual de entrevistados que pedalam até o trabalho triplicou em cinco anos.",
+        "C": "o percentual de entrevistados que vão de bicicleta ao trabalho ao menos três vezes por semana dobrou em relação ao levantamento feito cinco anos antes.",
+        "D": "a ausência de bicicletários foi o motivo mais citado por quem não usa a bicicleta.",
+        "E": "a prefeitura informou quantos quilômetros de ciclovias pretende construir."
+      },
+      "correta": "C",
+      "justificativa": "O texto informa 18% hoje e 9% há cinco anos, para o uso “pelo menos três vezes por semana”. De 9% para 18%, o percentual dobrou.",
+      "porQueErradas": {
+        "A": "O texto fala em “pelo menos três vezes por semana”, não “todos os dias”, e o dado se refere aos 1.200 entrevistados.",
+        "B": "De 9% para 18% o percentual dobrou; para triplicar, seria 27%.",
+        "D": "O motivo mais citado foi a falta de segurança no trânsito; os bicicletários foram mencionados por “alguns”.",
+        "E": "O texto diz o contrário: “A prefeitura não informou quantos quilômetros de novas ciclovias pretende construir.”"
+      }
+    },
+    {
+      "id": "Q-POR-0026", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Inferência e modalização", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-01",
+      "enunciado": "A partir do terceiro parágrafo, conclui-se corretamente que",
+      "alternativas": {
+        "A": "a ampliação das ciclovias está condicionada a uma decisão orçamentária ainda pendente.",
+        "B": "o orçamento do próximo ano já foi aprovado.",
+        "C": "o número de ciclistas certamente aumentará no próximo ano.",
+        "D": "a ciclovia da Avenida Central foi construída porque o número de ciclistas aumentou.",
+        "E": "o secretário de Mobilidade é contrário à ampliação das ciclovias."
+      },
+      "correta": "A",
+      "justificativa": "Segundo o secretário, a ampliação “pode aumentar” o número de ciclistas, “mas depende da aprovação do orçamento do próximo ano”. A ampliação depende de uma aprovação que ainda não ocorreu.",
+      "porQueErradas": {
+        "B": "O texto diz que a ampliação depende da aprovação, o que indica que ela ainda não ocorreu.",
+        "C": "“Pode aumentar” indica possibilidade, não certeza.",
+        "D": "Inverte a relação: segundo os entrevistados, muitos começaram a pedalar depois da ciclovia.",
+        "E": "O secretário aponta benefícios da ampliação; não há indicação de que seja contrário a ela."
+      }
+    },
+    {
+      "id": "Q-POR-0027", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Quantificadores", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-01",
+      "enunciado": "Assinale a alternativa que reescreve corretamente uma informação da notícia.",
+      "alternativas": {
+        "A": "Todos os entrevistados que pedalam começaram a fazê-lo depois da inauguração da ciclovia da Avenida Central.",
+        "B": "Entre os que não usam a bicicleta, a distância até o trabalho foi o motivo mais citado.",
+        "C": "A maioria dos moradores de Vale Claro usa a bicicleta para ir ao trabalho.",
+        "D": "Nenhum entrevistado mencionou a segurança no trânsito.",
+        "E": "Parte dos entrevistados mencionou a falta de bicicletários nos locais de trabalho."
+      },
+      "correta": "E",
+      "justificativa": "“Alguns entrevistados também mencionaram a ausência de bicicletários nos locais de trabalho.” “Alguns” corresponde a “parte dos entrevistados”.",
+      "porQueErradas": {
+        "A": "O texto diz “a maioria”, não “todos”.",
+        "B": "A distância foi o segundo motivo; o mais citado foi a falta de segurança.",
+        "C": "Apenas 18% dos entrevistados pedalam com essa frequência.",
+        "D": "A falta de segurança no trânsito foi o motivo mais citado."
+      }
+    },
+    {
+      "id": "Q-POR-0028", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Pressuposto", "dificuldade": 1,
+      "textoBase": "TXT-POR-C02-02",
+      "enunciado": "No trecho “Seu Antônio esqueceu o guarda-chuva no ônibus pela terceira vez este ano”, a expressão “pela terceira vez” permite afirmar que",
+      "alternativas": {
+        "A": "Seu Antônio esquece objetos em todos os lugares por onde passa.",
+        "B": "Seu Antônio já havia esquecido o guarda-chuva no ônibus outras duas vezes naquele ano.",
+        "C": "Seu Antônio nunca usa guarda-chuva.",
+        "D": "Seu Antônio esqueceu três guarda-chuvas no mesmo dia.",
+        "E": "Seu Antônio perderá o guarda-chuva novamente."
+      },
+      "correta": "B",
+      "justificativa": "O ordinal “terceira” pressupõe duas ocorrências anteriores, limitadas a “este ano”.",
+      "porQueErradas": {
+        "A": "Generalização: o texto fala apenas do guarda-chuva no ônibus.",
+        "C": "O texto mostra que ele costuma levar o guarda-chuva (e esquecê-lo).",
+        "D": "As três ocorrências se distribuem ao longo do ano, não num único dia.",
+        "E": "Previsão sobre o futuro que o texto não autoriza."
+      }
+    },
+    {
+      "id": "Q-POR-0029", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Inferência garantida × possível", "dificuldade": 3,
+      "textoBase": "TXT-POR-C02-02",
+      "enunciado": "Infere-se corretamente da crônica que",
+      "alternativas": {
+        "A": "Seu Antônio esqueceu o guarda-chuva de propósito, para ter um motivo de usar a capa.",
+        "B": "a neta ficou surpresa ao saber que o avô usou a capa.",
+        "C": "os vizinhos elogiaram a capa amarela de Seu Antônio.",
+        "D": "o esquecimento do guarda-chuva acabou levando Seu Antônio a usar o presente que ele dissera que jamais usaria.",
+        "E": "Seu Antônio voltou para casa resmungando, como nas outras vezes."
+      },
+      "correta": "D",
+      "justificativa": "O texto informa que ele jurou nunca usar a capa e que, ao esquecer o guarda-chuva e começar a chover, vestiu-a. A conclusão é garantida pelos fatos narrados.",
+      "porQueErradas": {
+        "A": "É uma hipótese possível, mas o texto não permite afirmar que o esquecimento foi intencional.",
+        "B": "A neta comentou que o avô “continuava o mesmo”, o que indica que não houve surpresa.",
+        "C": "Os vizinhos “estranharam”; não há elogio.",
+        "E": "O texto diz: “Desta vez, porém, não voltou para casa resmungando.”"
+      }
+    },
+    {
+      "id": "Q-POR-0030", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Subentendido", "dificuldade": 3,
+      "textoBase": "TXT-POR-C02-02",
+      "enunciado": "Com o comentário de que o avô “continuava o mesmo: teimoso até a primeira chuva”, a neta",
+      "alternativas": {
+        "A": "sugere, com humor, que a teimosia do avô costuma ceder quando as circunstâncias mudam.",
+        "B": "afirma que o avô nunca muda de opinião, em nenhuma situação.",
+        "C": "critica o avô por ter esquecido o guarda-chuva no ônibus.",
+        "D": "indica que o avô só usa a capa em dias de sol.",
+        "E": "revela que não esperava que o avô usasse a capa."
+      },
+      "correta": "A",
+      "justificativa": "“Teimoso até a primeira chuva” delimita a teimosia: ela dura até a situação concreta aparecer. “Continuava o mesmo” indica que esse comportamento já era conhecido. É um subentendido construído com humor.",
+      "porQueErradas": {
+        "B": "Contradiz o comentário: a teimosia vai só “até a primeira chuva”.",
+        "C": "O comentário trata da teimosia do avô, não do esquecimento.",
+        "D": "Leitura sem apoio no texto: ele usou a capa justamente na chuva.",
+        "E": "“Continuava o mesmo” indica que ela já conhecia esse comportamento."
+      }
+    },
+    {
+      "id": "Q-POR-0031", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T01", "POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Inferência em tirinha", "dificuldade": 1,
+      "textoBase": "TXT-POR-C02-03",
+      "enunciado": "O humor da tirinha decorre",
+      "alternativas": {
+        "A": "da desconfiança declarada da mãe em relação ao filho.",
+        "B": "do pedido de ajuda que o filho faz à mãe.",
+        "C": "do contraste entre a afirmação do filho e a imagem final, que revela que o quarto não estava arrumado.",
+        "D": "do fato de a mãe já ter visto o quarto bagunçado.",
+        "E": "do cuidado com que o filho arrumou o quarto antes de chamar a mãe."
+      },
+      "correta": "C",
+      "justificativa": "No 1º quadro, o filho afirma que arrumou o quarto; no 3º, a imagem o mostra escondendo roupas debaixo da cama. A informação implícita (ele mentiu) produz o humor.",
+      "porQueErradas": {
+        "A": "A mãe reage com entusiasmo (“Que ótimo!”); não há desconfiança declarada.",
+        "B": "O filho não pede ajuda.",
+        "D": "A mãe ainda vai “subir para ver”; ela não viu o quarto.",
+        "E": "A imagem mostra o contrário: ele esconde a bagunça às pressas."
+      }
+    },
+    {
+      "id": "Q-POR-0032", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Pressuposto em tirinha", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-03",
+      "enunciado": "No último quadro, o pensamento “Ainda dá tempo...” indica que o filho",
+      "alternativas": {
+        "A": "já havia arrumado o quarto muito antes de falar com a mãe.",
+        "B": "desistiu de arrumar o quarto.",
+        "C": "acredita que a mãe está atrasada para o trabalho.",
+        "D": "concluiu a arrumação com bastante antecedência.",
+        "E": "conta com um curto intervalo antes da chegada da mãe para disfarçar a bagunça."
+      },
+      "correta": "E",
+      "justificativa": "“Ainda dá tempo” pressupõe um prazo prestes a terminar (a chegada da mãe) e uma tarefa não concluída. A imagem mostra o filho escondendo as roupas.",
+      "porQueErradas": {
+        "A": "Contradiz a imagem: ele ainda está escondendo a bagunça.",
+        "B": "Ele está agindo para disfarçar a bagunça; não desistiu.",
+        "C": "Não há nenhuma referência ao trabalho da mãe.",
+        "D": "“Ainda dá tempo” indica pressa, não antecedência."
+      }
+    },
+    {
+      "id": "Q-POR-0033", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02", "POR-T03"],
+      "assunto": "Interpretação de textos", "subassunto": "Modalizadores", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-04",
+      "enunciado": "No último parágrafo, ao empregar “Talvez a solução não esteja em voltar ao modelo antigo, mas em criar regras claras”, o autor",
+      "alternativas": {
+        "A": "afirma ter certeza de que regras claras resolverão definitivamente o problema.",
+        "B": "apresenta a criação de regras como uma hipótese de solução, sem afirmá-la como certa.",
+        "C": "defende o retorno imediato ao trabalho presencial.",
+        "D": "sustenta que o trabalho remoto é sempre prejudicial.",
+        "E": "propõe proibir o envio de mensagens de trabalho."
+      },
+      "correta": "B",
+      "justificativa": "“Talvez” é um modalizador de possibilidade: o autor propõe a criação de regras como hipótese, não como certeza.",
+      "porQueErradas": {
+        "A": "Transforma a hipótese (“talvez”) em certeza.",
+        "C": "O autor diz que a solução “não esteja em voltar ao modelo antigo”.",
+        "D": "O autor afirma que o trabalho remoto “pode ser uma boa notícia”.",
+        "E": "O autor propõe o “direito de não responder fora do expediente”, não a proibição de mensagens."
+      }
+    },
+    {
+      "id": "Q-POR-0034", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"],
+      "assunto": "Interpretação de textos", "subassunto": "Generalização", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-04",
+      "enunciado": "A frase “Sem uma porta para fechar, muitos já não sabem quando param de trabalhar” permite concluir que",
+      "alternativas": {
+        "A": "todos os trabalhadores remotos trabalham durante a noite.",
+        "B": "nenhum trabalhador remoto consegue encerrar o expediente.",
+        "C": "as empresas obrigam os trabalhadores remotos a trabalhar à noite.",
+        "D": "parte significativa dos trabalhadores em casa tem dificuldade de delimitar o fim da jornada.",
+        "E": "os trabalhadores remotos trabalham menos do que os presenciais."
+      },
+      "correta": "D",
+      "justificativa": "“Muitos” indica uma parte significativa, não todos; “já não sabem quando param” indica dificuldade de delimitar o fim do trabalho.",
+      "porQueErradas": {
+        "A": "Generalização: o texto diz “muitos”, não “todos”.",
+        "B": "Generalização: “nenhum” contradiz “muitos”.",
+        "C": "Cria uma causa (obrigação imposta pelas empresas) que o texto não menciona.",
+        "E": "O texto sugere o contrário: o trabalho se estende."
+      }
+    },
+    {
+      "id": "Q-POR-0035", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Informação literal", "dificuldade": 1,
+      "textoBase": "TXT-POR-C02-05",
+      "enunciado": "Segundo a reportagem,",
+      "alternativas": {
+        "A": "a horta foi criada pela prefeitura.",
+        "B": "a horta surgiu por iniciativa de um grupo de moradores aposentados.",
+        "C": "todas as famílias do bairro participam do projeto.",
+        "D": "a rua da horta recebeu iluminação nova.",
+        "E": "a caixa-d’água já foi instalada."
+      },
+      "correta": "B",
+      "justificativa": "“A iniciativa partiu de um grupo de moradores aposentados, que limpou a área e passou a cultivar alface, couve e temperos.”",
+      "porQueErradas": {
+        "A": "A iniciativa foi dos moradores, não da prefeitura.",
+        "C": "Participam “cerca de trinta famílias”, não todas.",
+        "D": "O texto diz que “ainda faltam iluminação na rua”.",
+        "E": "A caixa-d’água é “o próximo passo”, ainda não alcançado."
+      }
+    },
+    {
+      "id": "Q-POR-0036", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Inferência", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-05",
+      "enunciado": "Do segundo parágrafo, conclui-se corretamente que",
+      "alternativas": {
+        "A": "a horta não trouxe nenhum benefício ao bairro.",
+        "B": "todos os problemas do bairro foram resolvidos com a horta.",
+        "C": "a iluminação da rua foi instalada graças à horta.",
+        "D": "os organizadores consideram a horta um fracasso.",
+        "E": "a horta trouxe alguma melhoria para a convivência, embora o bairro ainda tenha demandas."
+      },
+      "correta": "E",
+      "justificativa": "O parágrafo admite que a horta “não resolveu todos os problemas” e cita o que ainda falta, “Mas” afirma que “algo mudou” na convivência entre vizinhos.",
+      "porQueErradas": {
+        "A": "Contradiz o texto: a convivência melhorou.",
+        "B": "Contradiz o texto: a horta “não resolveu todos os problemas”.",
+        "C": "A iluminação “ainda falta”.",
+        "D": "Nada indica que os organizadores considerem o projeto um fracasso."
+      }
+    },
+    {
+      "id": "Q-POR-0037", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Pressuposto", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-05",
+      "enunciado": "O trecho “vizinhos que antes mal se cumprimentavam agora dividem ferramentas, sementes e receitas” permite afirmar que",
+      "alternativas": {
+        "A": "antes da horta, havia pouca convivência entre esses vizinhos.",
+        "B": "esses vizinhos eram inimigos antes do projeto.",
+        "C": "todos os moradores do bairro brigavam entre si.",
+        "D": "esses vizinhos nunca tinham se visto antes.",
+        "E": "a convivência entre os vizinhos piorou com a horta."
+      },
+      "correta": "A",
+      "justificativa": "“Antes mal se cumprimentavam” indica pouca convivência no passado, em contraste com a situação “agora”.",
+      "porQueErradas": {
+        "B": "Exagero: “mal se cumprimentar” não significa inimizade.",
+        "C": "Generalização e exagero: o texto fala de alguns vizinhos e não menciona brigas.",
+        "D": "Se mal se cumprimentavam, eles se conheciam ao menos de vista.",
+        "E": "Contradiz o texto: a convivência melhorou."
+      }
+    },
+    {
+      "id": "Q-POR-0038", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Relação de causa", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-05",
+      "enunciado": "De acordo com o último parágrafo, a caixa-d’água é desejada porque",
+      "alternativas": {
+        "A": "a horta foi criada por causa da seca.",
+        "B": "ela servirá para iluminar a rua.",
+        "C": "os baldes acabaram com os problemas da seca.",
+        "D": "nos meses de seca a irrigação depende de baldes trazidos de casa.",
+        "E": "a irrigação nunca foi um problema para a horta."
+      },
+      "correta": "D",
+      "justificativa": "A coordenadora explica o motivo com “porque”: nos meses de seca, a irrigação depende de baldes trazidos de casa.",
+      "porQueErradas": {
+        "A": "Cria uma causa para a origem da horta que o texto não menciona.",
+        "B": "Não há relação entre a caixa-d’água e a iluminação.",
+        "C": "Os baldes são a dificuldade atual, não a solução definitiva.",
+        "E": "Contradiz o texto, que aponta a irrigação na seca como dificuldade."
+      }
+    },
+    {
+      "id": "Q-POR-0039", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Quantificadores", "dificuldade": 1,
+      "textoBase": "TXT-POR-C02-05",
+      "enunciado": "A expressão “cerca de trinta famílias” equivale, no contexto, a",
+      "alternativas": {
+        "A": "exatamente trinta famílias.",
+        "B": "mais de cem famílias.",
+        "C": "aproximadamente trinta famílias.",
+        "D": "a maioria das famílias do bairro.",
+        "E": "trinta moradores aposentados."
+      },
+      "correta": "C",
+      "justificativa": "“Cerca de” indica aproximação.",
+      "porQueErradas": {
+        "A": "“Cerca de” não indica número exato.",
+        "B": "Distorce o número informado.",
+        "D": "O texto não compara o número com o total de famílias do bairro.",
+        "E": "Troca famílias por moradores aposentados (que foram os iniciadores do projeto)."
+      }
+    },
+    {
+      "id": "Q-POR-0040", "categoria": "autoral", "capitulo": "POR-C02", "topicosEdital": ["POR-T02"], "avaliacaoFinal": true,
+      "assunto": "Interpretação de textos", "subassunto": "Pressuposto", "dificuldade": 2,
+      "textoBase": "TXT-POR-C02-05",
+      "enunciado": "Em “Ainda faltam iluminação na rua e uma praça para as crianças”, o termo “Ainda”",
+      "alternativas": {
+        "A": "pressupõe que essas melhorias são esperadas e não foram feitas até o momento.",
+        "B": "indica que essas melhorias já foram concluídas.",
+        "C": "indica que essas melhorias nunca serão feitas.",
+        "D": "indica que essas melhorias foram feitas antes da horta.",
+        "E": "indica um fato ocorrido num passado distante."
+      },
+      "correta": "A",
+      "justificativa": "“Ainda” indica a continuidade de uma situação até o presente: as melhorias continuam faltando, e o texto as apresenta como necessidades do bairro.",
+      "porQueErradas": {
+        "B": "Contradiz o sentido: elas “faltam”.",
+        "C": "“Ainda” não indica impossibilidade futura; indica que, até agora, não foram feitas.",
+        "D": "Contradiz o texto: elas continuam faltando.",
+        "E": "“Ainda” se refere ao presente, não a um passado distante."
+      }
+    }
+  ]
+}

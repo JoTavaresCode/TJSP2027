@@ -1,0 +1,307 @@
+{
+  "disciplina": "raciocinio-logico",
+  "questoes": [
+    {
+      "id": "Q-RL-0001", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Proposições", "dificuldade": 1,
+      "enunciado": "Assinale a alternativa que apresenta uma proposição.",
+      "alternativas": {
+        "A": "Que horas começa a audiência?",
+        "B": "Feche a porta da sala.",
+        "C": "x + 3 = 10",
+        "D": "Brasília é a capital do Brasil.",
+        "E": "Que dia lindo!"
+      },
+      "correta": "D",
+      "justificativa": "É uma frase declarativa que pode ser classificada como verdadeira ou falsa (no caso, verdadeira).",
+      "porQueErradas": {
+        "A": "Pergunta não é proposição.",
+        "B": "Ordem não é proposição.",
+        "C": "Sentença aberta: seu valor depende de x.",
+        "E": "Exclamação não é proposição."
+      }
+    },
+    {
+      "id": "Q-RL-0002", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Valor lógico", "dificuldade": 2,
+      "enunciado": "Sabendo que a proposição p é verdadeira e a proposição q é falsa, é verdadeira a proposição",
+      "alternativas": { "A": "p ∨ q.", "B": "p ∧ q.", "C": "p → q.", "D": "p ↔ q.", "E": "~p ∨ q." },
+      "correta": "A",
+      "justificativa": "Na disjunção, basta uma parte verdadeira: V ∨ F = V.",
+      "porQueErradas": {
+        "B": "V ∧ F = F: a conjunção exige as duas verdadeiras.",
+        "C": "V → F = F: é o único caso em que a condicional é falsa.",
+        "D": "V ↔ F = F: a bicondicional exige valores iguais.",
+        "E": "~p é F; F ∨ F = F."
+      }
+    },
+    {
+      "id": "Q-RL-0003", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Negação da conjunção", "dificuldade": 2,
+      "enunciado": "A negação da proposição “João é advogado e Maria é escrevente” é",
+      "alternativas": {
+        "A": "João não é advogado e Maria não é escrevente.",
+        "B": "João é advogado ou Maria é escrevente.",
+        "C": "João não é advogado ou Maria não é escrevente.",
+        "D": "João não é advogado, mas Maria é escrevente.",
+        "E": "Nem João é advogado nem Maria é escrevente."
+      },
+      "correta": "C",
+      "justificativa": "Lei de De Morgan: ~(p ∧ q) = ~p ∨ ~q. Negam-se as duas partes e troca-se “e” por “ou”.",
+      "porQueErradas": {
+        "A": "Negou as partes, mas manteve o “e”.",
+        "B": "Não negou as partes.",
+        "D": "Afirma ~p ∧ q, que é só um dos casos da negação.",
+        "E": "“Nem… nem” equivale a ~p ∧ ~q, que é a negação de “p ou q”."
+      }
+    },
+    {
+      "id": "Q-RL-0004", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Negação da condicional", "dificuldade": 2,
+      "enunciado": "Uma negação lógica da afirmação “Se chove, então a rua fica molhada” é",
+      "alternativas": {
+        "A": "Se não chove, então a rua não fica molhada.",
+        "B": "Se a rua não fica molhada, então não chove.",
+        "C": "Não chove e a rua fica molhada.",
+        "D": "Não chove ou a rua não fica molhada.",
+        "E": "Chove e a rua não fica molhada."
+      },
+      "correta": "E",
+      "justificativa": "~(p → q) = p ∧ ~q: mantém-se a primeira parte, nega-se a segunda e usa-se “e”.",
+      "porQueErradas": {
+        "A": "É a inversa (~p → ~q), que não é a negação.",
+        "B": "É a contrapositiva, equivalente à afirmação original, não sua negação.",
+        "C": "~p ∧ q não nega a condicional (com ~p, a condicional é verdadeira).",
+        "D": "~p ∨ ~q é a negação de “chove e a rua fica molhada”."
+      }
+    },
+    {
+      "id": "Q-RL-0005", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Equivalência (contrapositiva)", "dificuldade": 2,
+      "enunciado": "Uma afirmação logicamente equivalente a “Se estudo, então passo” é",
+      "alternativas": {
+        "A": "Se passo, então estudo.",
+        "B": "Se não passo, então não estudo.",
+        "C": "Se não estudo, então não passo.",
+        "D": "Estudo e não passo.",
+        "E": "Estudo ou passo."
+      },
+      "correta": "B",
+      "justificativa": "Contrapositiva: p → q ≡ ~q → ~p.",
+      "porQueErradas": {
+        "A": "É a recíproca (q → p), que não é equivalente.",
+        "C": "É a inversa (~p → ~q), que não é equivalente.",
+        "D": "É a negação (p ∧ ~q).",
+        "E": "p ∨ q não é equivalente a p → q (a equivalente com “ou” seria “Não estudo ou passo”)."
+      }
+    },
+    {
+      "id": "Q-RL-0006", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Tabela-verdade", "dificuldade": 1,
+      "enunciado": "A tabela-verdade de uma proposição composta formada por 3 proposições simples distintas tem",
+      "alternativas": { "A": "3 linhas.", "B": "6 linhas.", "C": "8 linhas.", "D": "9 linhas.", "E": "16 linhas." },
+      "correta": "C",
+      "justificativa": "Número de linhas = 2ⁿ = 2³ = 8.",
+      "porQueErradas": {
+        "A": "Confundiu o número de proposições com o de linhas.",
+        "B": "Calculou 2 × 3.",
+        "D": "Calculou 3².",
+        "E": "16 = 2⁴, que corresponde a 4 proposições."
+      }
+    },
+    {
+      "id": "Q-RL-0007", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Condicional", "dificuldade": 1,
+      "enunciado": "A proposição condicional “Se p, então q” é falsa somente quando",
+      "alternativas": {
+        "A": "p é verdadeira e q é falsa.",
+        "B": "p é falsa e q é verdadeira.",
+        "C": "p e q são falsas.",
+        "D": "p e q são verdadeiras.",
+        "E": "p é falsa, independentemente de q."
+      },
+      "correta": "A",
+      "justificativa": "Pela tabela-verdade, a condicional só é falsa no caso V → F.",
+      "porQueErradas": {
+        "B": "F → V é verdadeira.",
+        "C": "F → F é verdadeira.",
+        "D": "V → V é verdadeira.",
+        "E": "Com antecedente falso, a condicional é sempre verdadeira."
+      }
+    },
+    {
+      "id": "Q-RL-0008", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Disjunção exclusiva", "dificuldade": 2,
+      "enunciado": "Considere a afirmação “Ou Ana vai ao fórum, ou Ana vai ao cartório”. Se Ana foi ao fórum e também ao cartório, a afirmação é",
+      "alternativas": {
+        "A": "verdadeira, porque pelo menos uma das partes é verdadeira.",
+        "B": "verdadeira, porque as duas partes são verdadeiras.",
+        "C": "verdadeira, porque não há conectivo na frase.",
+        "D": "indeterminada, pois não é uma proposição.",
+        "E": "falsa, porque, na disjunção exclusiva, as duas partes não podem ser verdadeiras ao mesmo tempo."
+      },
+      "correta": "E",
+      "justificativa": "“Ou… ou” indica disjunção exclusiva: é verdadeira apenas quando exatamente uma das partes é verdadeira. Com as duas verdadeiras, é falsa.",
+      "porQueErradas": {
+        "A": "Essa regra vale para a disjunção inclusiva (“ou” simples), não para a exclusiva.",
+        "B": "Na exclusiva, V ⊻ V = F.",
+        "C": "“Ou… ou” é um conectivo.",
+        "D": "A frase é uma proposição composta e tem valor lógico definido."
+      }
+    },
+    {
+      "id": "Q-RL-0009", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Bicondicional", "dificuldade": 2,
+      "enunciado": "Sabendo que as proposições p e q são ambas falsas, é verdadeira a proposição",
+      "alternativas": { "A": "p ∧ q.", "B": "p ∨ q.", "C": "p ⊻ q.", "D": "p ↔ q.", "E": "~(p → q)." },
+      "correta": "D",
+      "justificativa": "A bicondicional é verdadeira quando as partes têm o mesmo valor: F ↔ F = V.",
+      "porQueErradas": {
+        "A": "F ∧ F = F.",
+        "B": "F ∨ F = F.",
+        "C": "F ⊻ F = F (valores iguais).",
+        "E": "p → q = F → F = V; a negação é F."
+      }
+    },
+    {
+      "id": "Q-RL-0010", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"],
+      "assunto": "Estruturas lógicas", "subassunto": "Dupla negação", "dificuldade": 1,
+      "enunciado": "A afirmação “Não é verdade que Pedro não estudou” é logicamente equivalente a",
+      "alternativas": {
+        "A": "Pedro não estudou.",
+        "B": "Pedro estudou.",
+        "C": "Pedro estudou pouco.",
+        "D": "Não se sabe se Pedro estudou.",
+        "E": "Pedro não estudou e não passou."
+      },
+      "correta": "B",
+      "justificativa": "Dupla negação: ~(~p) = p.",
+      "porQueErradas": {
+        "A": "Mantém apenas uma negação, invertendo o sentido.",
+        "C": "Acrescenta informação (“pouco”) que não está na frase.",
+        "D": "A frase tem valor definido: afirma que Pedro estudou.",
+        "E": "Acrescenta informação e inverte o sentido."
+      }
+    },
+    {
+      "id": "Q-RL-0011", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"], "avaliacaoFinal": true,
+      "assunto": "Estruturas lógicas", "subassunto": "Proposições", "dificuldade": 1,
+      "enunciado": "Entre as frases a seguir, a única que NÃO é uma proposição é:",
+      "alternativas": {
+        "A": "Leia o processo com atenção.",
+        "B": "O fórum fica no centro da cidade.",
+        "C": "5 é maior que 8.",
+        "D": "Todo escrevente é servidor público.",
+        "E": "Ana não compareceu à audiência."
+      },
+      "correta": "A",
+      "justificativa": "É uma ordem: não pode ser classificada como verdadeira ou falsa.",
+      "porQueErradas": {
+        "B": "Declarativa, pode ser V ou F.",
+        "C": "Declarativa e falsa — continua sendo proposição.",
+        "D": "Declarativa, pode ser V ou F.",
+        "E": "Declarativa, pode ser V ou F."
+      }
+    },
+    {
+      "id": "Q-RL-0012", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"], "avaliacaoFinal": true,
+      "assunto": "Estruturas lógicas", "subassunto": "Condicional com antecedente falso", "dificuldade": 2,
+      "enunciado": "A proposição “Se 2 + 2 = 5, então a Terra é plana” é",
+      "alternativas": {
+        "A": "falsa, porque o consequente é falso.",
+        "B": "falsa, porque as duas partes são falsas.",
+        "C": "uma sentença aberta, e não uma proposição.",
+        "D": "verdadeira, porque o antecedente é falso.",
+        "E": "indeterminada."
+      },
+      "correta": "D",
+      "justificativa": "Antecedente F e consequente F: F → F = V. A condicional só é falsa em V → F.",
+      "porQueErradas": {
+        "A": "O consequente falso só torna a condicional falsa se o antecedente for verdadeiro.",
+        "B": "F → F é verdadeira.",
+        "C": "Não há variável: as duas partes têm valor definido.",
+        "E": "O valor é determinado pela tabela-verdade: verdadeira."
+      }
+    },
+    {
+      "id": "Q-RL-0013", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"], "avaliacaoFinal": true,
+      "assunto": "Estruturas lógicas", "subassunto": "Negação da disjunção", "dificuldade": 2,
+      "enunciado": "A negação de “Ana estuda ou trabalha” é",
+      "alternativas": {
+        "A": "Ana não estuda ou não trabalha.",
+        "B": "Ana não estuda e não trabalha.",
+        "C": "Ana estuda e trabalha.",
+        "D": "Se Ana estuda, então não trabalha.",
+        "E": "Ana estuda e não trabalha."
+      },
+      "correta": "B",
+      "justificativa": "De Morgan: ~(p ∨ q) = ~p ∧ ~q.",
+      "porQueErradas": {
+        "A": "Negou as partes, mas manteve o “ou”.",
+        "C": "Não negou as partes.",
+        "D": "Uma condicional não é a negação de uma disjunção.",
+        "E": "Afirma que Ana estuda, o que torna a disjunção original verdadeira."
+      }
+    },
+    {
+      "id": "Q-RL-0014", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"], "avaliacaoFinal": true,
+      "assunto": "Estruturas lógicas", "subassunto": "Equivalência com “ou”", "dificuldade": 3,
+      "enunciado": "É logicamente equivalente a “Se o prazo vence hoje, então o servidor trabalha até mais tarde” a afirmação:",
+      "alternativas": {
+        "A": "Se o servidor trabalha até mais tarde, então o prazo vence hoje.",
+        "B": "Se o prazo não vence hoje, então o servidor não trabalha até mais tarde.",
+        "C": "O prazo vence hoje e o servidor não trabalha até mais tarde.",
+        "D": "O prazo vence hoje ou o servidor não trabalha até mais tarde.",
+        "E": "O prazo não vence hoje ou o servidor trabalha até mais tarde."
+      },
+      "correta": "E",
+      "justificativa": "p → q ≡ ~p ∨ q: nega-se a primeira parte, mantém-se a segunda e usa-se “ou”.",
+      "porQueErradas": {
+        "A": "É a recíproca (q → p), não equivalente.",
+        "B": "É a inversa (~p → ~q), não equivalente.",
+        "C": "É a negação (p ∧ ~q).",
+        "D": "p ∨ ~q equivale a q → p (a recíproca), e não à original."
+      }
+    },
+    {
+      "id": "Q-RL-0015", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"], "avaliacaoFinal": true,
+      "assunto": "Estruturas lógicas", "subassunto": "Valor de proposição composta", "dificuldade": 2,
+      "enunciado": "Considere p: “Hoje é sábado”, verdadeira, e q: “O fórum está aberto”, falsa. A proposição (p → q) ∨ ~q é",
+      "alternativas": {
+        "A": "falsa, pois p → q é falsa.",
+        "B": "falsa, pois ~q é falsa.",
+        "C": "verdadeira, pois ~q é verdadeira.",
+        "D": "verdadeira, pois p → q é verdadeira.",
+        "E": "indeterminada."
+      },
+      "correta": "C",
+      "justificativa": "p → q = V → F = F. ~q = V. F ∨ V = V: na disjunção, basta uma parte verdadeira.",
+      "porQueErradas": {
+        "A": "p → q é falsa, mas a disjunção é verdadeira porque ~q é verdadeira.",
+        "B": "Como q é falsa, ~q é verdadeira.",
+        "D": "p → q é falsa (V → F).",
+        "E": "Os valores de p e q determinam o valor da composta."
+      }
+    },
+    {
+      "id": "Q-RL-0016", "categoria": "autoral", "capitulo": "RL-C01", "topicosEdital": ["RL-T01"], "avaliacaoFinal": true,
+      "assunto": "Estruturas lógicas", "subassunto": "Conjunção", "dificuldade": 1,
+      "enunciado": "A conjunção p ∧ q é verdadeira",
+      "alternativas": {
+        "A": "quando pelo menos uma das proposições é verdadeira.",
+        "B": "somente quando p e q são verdadeiras.",
+        "C": "quando p e q têm o mesmo valor lógico.",
+        "D": "quando p é verdadeira e q é falsa.",
+        "E": "quando p e q são falsas."
+      },
+      "correta": "B",
+      "justificativa": "Pela tabela-verdade, a conjunção só é verdadeira quando as duas partes são verdadeiras.",
+      "porQueErradas": {
+        "A": "Essa é a regra da disjunção inclusiva.",
+        "C": "Essa é a regra da bicondicional.",
+        "D": "V ∧ F = F.",
+        "E": "F ∧ F = F."
+      }
+    }
+  ]
+}

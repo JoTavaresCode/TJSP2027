@@ -1,0 +1,329 @@
+{
+  "disciplina": "redacao",
+  "questoes": [
+    {
+      "id": "Q-RED-0001", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T01"],
+      "assunto": "Redação", "subassunto": "Tipo de texto exigido", "dificuldade": 1,
+      "enunciado": "De acordo com o Edital nº 02/2026, na prova discursiva, espera-se que o candidato produza um texto",
+      "alternativas": {
+        "A": "narrativo, em primeira pessoa, relatando uma experiência pessoal.",
+        "B": "expositivo, apenas informando dados sobre o tema, sem tomar posição.",
+        "C": "poético, em versos, a partir dos textos auxiliares.",
+        "D": "dissertativo-argumentativo, em prosa, coerente, coeso e de acordo com a norma-padrão.",
+        "E": "em forma de carta formal dirigida a uma autoridade."
+      },
+      "correta": "D",
+      "justificativa": "Cap. XI, item 7: texto dissertativo-argumentativo (em prosa), coerente, coeso (bem articulado) e de acordo com a norma-padrão da língua portuguesa.",
+      "porQueErradas": {
+        "A": "Narração é fuga ao tipo de texto; além disso, a 1ª pessoa do singular pode ser penalizada.",
+        "B": "O edital exige posicionamento claro; só expor é insuficiente.",
+        "C": "O texto deve ser em prosa, não em versos.",
+        "E": "O edital não pede carta, e sim texto dissertativo-argumentativo."
+      }
+    },
+    {
+      "id": "Q-RED-0002", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T01", "RED-T03"],
+      "assunto": "Redação", "subassunto": "Fuga ao tipo de texto", "dificuldade": 1,
+      "enunciado": "Se um candidato entregar como redação um texto semelhante ao trecho “O primeiro dia”, a principal consequência, segundo o edital, será",
+      "alternativas": {
+        "A": "a perda de alguns pontos apenas no critério de língua.",
+        "B": "a atribuição de nota zero, por fuga ao gênero/tipo de texto.",
+        "C": "nenhuma, pois o edital aceita qualquer tipo de texto em prosa.",
+        "D": "a perda de pontos apenas no critério de coesão.",
+        "E": "a correção normal, desde que o texto tenha mais de 20 linhas."
+      },
+      "correta": "B",
+      "justificativa": "O trecho é narrativo (personagem, tempo, lugar, sequência de ações). O edital prevê que a fuga completa ao gênero/tipo de texto leva à nota zero total (Cap. XI, 7.1, “b”, e item 8, “a”).",
+      "porQueErradas": {
+        "A": "A fuga ao tipo zera a redação; não se trata de perda pontual.",
+        "C": "O edital exige especificamente o tipo dissertativo-argumentativo.",
+        "D": "A fuga ao tipo zera a redação inteira.",
+        "E": "O número de linhas não corrige a fuga ao tipo de texto."
+      }
+    },
+    {
+      "id": "Q-RED-0003", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Identificação da tese", "dificuldade": 2,
+      "textoBase": "TXT-RED-C01-01",
+      "enunciado": "No texto “Ler com atenção em tempos de excesso”, a tese defendida está mais bem expressa em:",
+      "alternativas": {
+        "A": "O excesso de estímulos e a leitura fragmentada enfraquecem a capacidade de compreender textos longos, o que exige uma reação consciente.",
+        "B": "Notificações interrompem a leitura a cada poucos minutos.",
+        "C": "Muitas pessoas leem apenas títulos e resumos.",
+        "D": "Contratos e decisões judiciais são textos difíceis.",
+        "E": "Nunca se leu tanto quanto hoje."
+      },
+      "correta": "A",
+      "justificativa": "A tese aparece na última frase da introdução e é retomada na conclusão (“Portanto...”). As demais alternativas são argumentos, exemplos ou contextualização.",
+      "porQueErradas": {
+        "B": "É parte do primeiro argumento (desenvolvimento), não a tese.",
+        "C": "É parte do segundo argumento.",
+        "D": "É apenas um exemplo usado no segundo parágrafo, e o texto não afirma isso dessa forma.",
+        "E": "É a frase de contextualização da introdução, não o ponto de vista defendido."
+      }
+    },
+    {
+      "id": "Q-RED-0004", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Objetividade", "dificuldade": 1,
+      "enunciado": "Considerando as orientações do edital sobre objetividade e autonomia do texto, a frase mais adequada para uma redação é:",
+      "alternativas": {
+        "A": "Eu penso que a leitura deveria ser mais valorizada.",
+        "B": "Você precisa entender que ler é fundamental.",
+        "C": "Como afirma o texto I da coletânea, a leitura está em crise.",
+        "D": "Na minha opinião, todos deveriam ler mais.",
+        "E": "A valorização da leitura contribui para a formação de cidadãos mais críticos."
+      },
+      "correta": "E",
+      "justificativa": "A frase é impessoal e não depende da proposta para ser compreendida, atendendo à objetividade e à autonomia exigidas (Cap. XI, 7.1, “b”).",
+      "porQueErradas": {
+        "A": "Usa a 1ª pessoa do singular, que pode ser penalizada.",
+        "B": "Usa a 2ª pessoa (“você”), que pode ser penalizada.",
+        "C": "Faz referência direta à coletânea, o que pode ser penalizado por falta de autonomia.",
+        "D": "Usa 1ª pessoa do singular (“na minha opinião”)."
+      }
+    },
+    {
+      "id": "Q-RED-0005", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T06"],
+      "assunto": "Redação", "subassunto": "Título", "dificuldade": 1,
+      "enunciado": "Sobre o título da redação, o edital estabelece que",
+      "alternativas": {
+        "A": "é obrigatório, e sua ausência gera nota zero.",
+        "B": "vale pontos no critério de tema.",
+        "C": "em hipótese alguma será considerado na avaliação do texto.",
+        "D": "deve repetir a frase temática para comprovar que o tema foi atendido.",
+        "E": "conta como linha do texto para atingir o mínimo de linhas."
+      },
+      "correta": "C",
+      "justificativa": "Cap. XI, item 10, “c”: em hipótese alguma o título será considerado na avaliação; a nota de tema é atribuída a partir do corpo do texto.",
+      "porQueErradas": {
+        "A": "O título não é obrigatório e não é avaliado.",
+        "B": "A nota de tema considera apenas o corpo do texto.",
+        "D": "A reprodução da frase temática fora do corpo do texto é considerada título e não é avaliada.",
+        "E": "O limite de linhas é contado sem o título (Cap. XI, 8, “h”)."
+      }
+    },
+    {
+      "id": "Q-RED-0006", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Conclusão", "dificuldade": 1,
+      "enunciado": "Em relação à conclusão da redação, o edital afirma que",
+      "alternativas": {
+        "A": "deve obrigatoriamente apresentar uma proposta de intervenção detalhada.",
+        "B": "não é necessário elaborar conclusões com proposta de intervenção.",
+        "C": "pode ser omitida, desde que o desenvolvimento seja bem feito.",
+        "D": "deve ter, no mínimo, dez linhas.",
+        "E": "deve trazer um argumento novo, ainda não apresentado no texto."
+      },
+      "correta": "B",
+      "justificativa": "Cap. XI, item 10, “f”: “Não é necessário elaborar conclusões com proposta de intervenção”.",
+      "porQueErradas": {
+        "A": "O edital diz o contrário: a proposta de intervenção não é necessária.",
+        "C": "A falta de partes da macroestrutura (introdução, desenvolvimento e conclusão) é aspecto negativo.",
+        "D": "O edital não fixa número de linhas para a conclusão.",
+        "E": "Conclusões não decorrentes do que foi exposto são consideradas aspecto negativo."
+      }
+    },
+    {
+      "id": "Q-RED-0007", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T01"],
+      "assunto": "Redação", "subassunto": "Critérios de avaliação", "dificuldade": 2,
+      "enunciado": "Os critérios de avaliação da prova discursiva previstos no edital são:",
+      "alternativas": {
+        "A": "criatividade, caligrafia, tamanho do texto e título.",
+        "B": "tema, proposta de intervenção, repertório e caligrafia.",
+        "C": "tese, argumentos, conclusão e número de parágrafos.",
+        "D": "tema; estrutura (gênero/tipo de texto e coerência); língua (modalidade e registro); coesão.",
+        "E": "ortografia, pontuação, acentuação e concordância."
+      },
+      "correta": "D",
+      "justificativa": "Cap. XI, item 7.1: a) tema; b) estrutura (gênero/tipo de texto e coerência); c) língua (modalidade e registro); d) coesão.",
+      "porQueErradas": {
+        "A": "Nenhum desses é critério do edital; o título nem é avaliado.",
+        "B": "Proposta de intervenção não é exigida; caligrafia não é critério (embora a ilegibilidade prejudique).",
+        "C": "São elementos avaliados dentro do critério de estrutura, não os critérios do edital.",
+        "E": "São aspectos avaliados dentro do critério de língua, não a lista de critérios."
+      }
+    },
+    {
+      "id": "Q-RED-0008", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T06"],
+      "assunto": "Redação", "subassunto": "Nota zero", "dificuldade": 2,
+      "enunciado": "Segundo o edital, recebe nota zero a redação que",
+      "alternativas": {
+        "A": "apresentar 7 (sete) linhas ou menos, sem contar o título.",
+        "B": "apresentar 20 linhas ou menos.",
+        "C": "não tiver título.",
+        "D": "não apresentar proposta de intervenção.",
+        "E": "for escrita com caneta de tinta azul-escura."
+      },
+      "correta": "A",
+      "justificativa": "Cap. XI, item 8, “h”: nota zero para a redação que apresentar 7 linhas ou menos (sem contar o título).",
+      "porQueErradas": {
+        "B": "Com 20 linhas ou menos, a redação não alcança a nota máxima nos critérios “c” e “d”, mas não recebe nota zero por isso.",
+        "C": "O título não é avaliado; sua ausência não zera a redação.",
+        "D": "A proposta de intervenção não é necessária.",
+        "E": "Recebe nota zero a redação escrita totalmente a lápis ou com tinta de cor diferente de preta ou azul-escura; a azul-escura não gera nota zero (embora o edital oriente o uso de caneta preta)."
+      }
+    },
+    {
+      "id": "Q-RED-0009", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T01", "RED-T06"],
+      "assunto": "Redação", "subassunto": "Uso da coletânea", "dificuldade": 2,
+      "enunciado": "Quanto aos textos auxiliares (coletânea) que acompanham a proposta, é correto afirmar, de acordo com o edital, que",
+      "alternativas": {
+        "A": "devem ser copiados integralmente, para demonstrar compreensão do tema.",
+        "B": "devem ser citados pelo número (“texto I”, “texto II”) para valorizar a redação.",
+        "C": "servem como referencial para ampliar os argumentos do próprio candidato, e a cópia predominante leva à nota zero.",
+        "D": "podem ser parafraseados à vontade, sem prejuízo para a nota.",
+        "E": "são obrigatórios apenas para quem escolher texto narrativo."
+      },
+      "correta": "C",
+      "justificativa": "Cap. XI, item 7: os textos auxiliares servem como referencial para ampliar os argumentos produzidos pelo candidato. Item 10, “h”: redações predominantemente copiadas da coletânea recebem nota zero.",
+      "porQueErradas": {
+        "A": "A cópia predominante da coletânea leva à nota zero.",
+        "B": "A referência direta à situação de produção (como “texto I”) pode ser penalizada.",
+        "D": "A predominância de paráfrase dos textos motivadores reduz drasticamente a nota.",
+        "E": "Não há opção de texto narrativo; o tipo exigido é dissertativo-argumentativo."
+      }
+    },
+    {
+      "id": "Q-RED-0010", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Função dos parágrafos", "dificuldade": 2,
+      "textoBase": "TXT-RED-C01-01",
+      "enunciado": "No texto “Ler com atenção em tempos de excesso”, o terceiro parágrafo tem a função de",
+      "alternativas": {
+        "A": "apresentar o tema e a tese pela primeira vez.",
+        "B": "concluir o texto, retomando a tese.",
+        "C": "contar uma história pessoal do autor.",
+        "D": "contradizer o argumento apresentado no segundo parágrafo.",
+        "E": "desenvolver um segundo argumento que sustenta a tese."
+      },
+      "correta": "E",
+      "justificativa": "Introduzido por “Além disso”, o terceiro parágrafo acrescenta um novo argumento (o hábito da leitura fragmentada) em favor da tese.",
+      "porQueErradas": {
+        "A": "Essa é a função da introdução (primeiro parágrafo).",
+        "B": "Essa é a função do quarto parágrafo, iniciado por “Portanto”.",
+        "C": "Não há narrativa pessoal no texto.",
+        "D": "“Além disso” indica acréscimo, não oposição."
+      }
+    },
+    {
+      "id": "Q-RED-0011", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T01"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Pontuação da prova", "dificuldade": 1,
+      "enunciado": "De acordo com o edital, a prova discursiva (redação) é avaliada na escala de",
+      "alternativas": {
+        "A": "0 a 10 pontos, com aprovação a partir de 5 pontos.",
+        "B": "0 a 40 pontos, com aprovação a partir de 24 pontos, para a lista geral.",
+        "C": "0 a 100 pontos, com aprovação a partir de 60 pontos.",
+        "D": "0 a 40 pontos, com caráter apenas classificatório.",
+        "E": "0 a 20 pontos, com aprovação a partir de 10 pontos."
+      },
+      "correta": "B",
+      "justificativa": "Cap. XI, item 4: escala de 0 a 40 pontos, aprovação com 24 pontos ou mais (19,2 para as vagas reservadas). Item 6: caráter somente eliminatório.",
+      "porQueErradas": {
+        "A": "A escala de 0 a 10 é a da prova objetiva.",
+        "C": "Não corresponde ao edital.",
+        "D": "A redação é eliminatória, não classificatória.",
+        "E": "Não corresponde ao edital."
+      }
+    },
+    {
+      "id": "Q-RED-0012", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T01", "RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Exposição × argumentação", "dificuldade": 2,
+      "textoBase": "TXT-RED-C01-03",
+      "enunciado": "O trecho “Bibliotecas públicas”, se usado como redação, seria inadequado porque",
+      "alternativas": {
+        "A": "está escrito em versos.",
+        "B": "conta uma história com personagens.",
+        "C": "usa a 1ª pessoa do singular.",
+        "D": "apenas informa sobre o assunto, sem defender um ponto de vista.",
+        "E": "contém erros de concordância."
+      },
+      "correta": "D",
+      "justificativa": "O trecho é expositivo: define e descreve bibliotecas públicas. O edital considera imprescindível o posicionamento do autor, com a defesa clara de um ponto de vista.",
+      "porQueErradas": {
+        "A": "O trecho está em prosa.",
+        "B": "Não há personagens nem narração.",
+        "C": "O trecho é impessoal.",
+        "E": "O trecho não apresenta erros de concordância."
+      }
+    },
+    {
+      "id": "Q-RED-0013", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Autonomia do texto", "dificuldade": 2,
+      "enunciado": "Um candidato inicia seu desenvolvimento com a frase: “Como mostra o gráfico do texto II da coletânea, a leitura diminuiu.” Segundo o edital, essa construção",
+      "alternativas": {
+        "A": "pode ser penalizada, porque faz referência direta à situação de produção e compromete a autonomia do texto.",
+        "B": "é recomendada, porque demonstra que o candidato leu a coletânea.",
+        "C": "leva automaticamente à nota zero, por ser cópia da coletânea.",
+        "D": "é obrigatória em pelo menos um parágrafo.",
+        "E": "só é penalizada se o gráfico for copiado."
+      },
+      "correta": "A",
+      "justificativa": "Cap. XI, 7.1, “b”: pode ser penalizada a referência direta à situação imediata de produção textual (ex.: “como afirma o autor do texto I”), porque o texto deve ter autonomia.",
+      "porQueErradas": {
+        "B": "O edital indica que esse tipo de referência pode ser penalizado.",
+        "C": "A nota zero por cópia exige predominância de cópia; a referência isolada pode gerar penalização, não necessariamente zero.",
+        "D": "Não há obrigação de citar a coletânea.",
+        "E": "A penalização decorre da falta de autonomia, independentemente de copiar o gráfico."
+      }
+    },
+    {
+      "id": "Q-RED-0014", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Função da conclusão", "dificuldade": 1,
+      "textoBase": "TXT-RED-C01-01",
+      "enunciado": "No texto “Ler com atenção em tempos de excesso”, o último parágrafo, iniciado por “Portanto”,",
+      "alternativas": {
+        "A": "apresenta pela primeira vez o tema do texto.",
+        "B": "contradiz a tese da introdução.",
+        "C": "retoma a tese e fecha o raciocínio desenvolvido nos parágrafos anteriores.",
+        "D": "narra um fato ocorrido com o autor.",
+        "E": "apresenta dados estatísticos sobre leitura."
+      },
+      "correta": "C",
+      "justificativa": "“Portanto” introduz a conclusão, que retoma a ideia central (a dificuldade de ler com atenção resulta de um ambiente que estimula a pressa) e encerra o texto.",
+      "porQueErradas": {
+        "A": "O tema foi apresentado na introdução.",
+        "B": "A conclusão confirma a tese; não a contradiz.",
+        "D": "Não há narração no parágrafo.",
+        "E": "Não há dados estatísticos no texto."
+      }
+    },
+    {
+      "id": "Q-RED-0015", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Repertório", "dificuldade": 2,
+      "enunciado": "Sobre o uso de repertório (conhecimento de mundo) na redação, o edital estabelece que",
+      "alternativas": {
+        "A": "a citação de qualquer pensador garante nota máxima no critério de estrutura.",
+        "B": "o repertório é proibido, pois o texto deve se basear apenas na coletânea.",
+        "C": "o repertório só é aceito se vier acompanhado de referência bibliográfica completa.",
+        "D": "quanto mais autores citados, maior a nota, independentemente da relação com o tema.",
+        "E": "o repertório deve estabelecer relação consistente com o tema e contribuir para a defesa da tese; a mera referência a pensadores, obras ou teorias não garante nota alta."
+      },
+      "correta": "E",
+      "justificativa": "Cap. XI, item 10, “g”: o conhecimento de mundo é considerado, mas o repertório deve se relacionar de forma consistente com o tema e a tese; citações soltas são penalizadas.",
+      "porQueErradas": {
+        "A": "A mera referência a pensadores não garante nota alta e pode ser penalizada.",
+        "B": "O conhecimento de mundo é considerado no critério “b”.",
+        "C": "O edital não exige referência bibliográfica.",
+        "D": "Repertório desconectado do tema e da tese é penalizado."
+      }
+    },
+    {
+      "id": "Q-RED-0016", "categoria": "autoral", "capitulo": "RED-C01", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Macroestrutura", "dificuldade": 1,
+      "enunciado": "Entre os aspectos considerados negativos no critério “estrutura (gênero/tipo de texto e coerência)”, o edital inclui",
+      "alternativas": {
+        "A": "o uso de conectivos entre os parágrafos.",
+        "B": "a falta de partes da macroestrutura dissertativa e a falta de posicionamento do autor.",
+        "C": "a divisão do texto em quatro parágrafos.",
+        "D": "a ausência de título.",
+        "E": "o uso de linguagem impessoal."
+      },
+      "correta": "B",
+      "justificativa": "Cap. XI, 7.1, “b”: são aspectos negativos a falta de partes da macroestrutura, a falta de posicionamento, a falta de autonomia, a contradição entre as ideias, a falta de desenvolvimento dos argumentos e conclusões não decorrentes do que foi exposto.",
+      "porQueErradas": {
+        "A": "Conectivos adequados são positivos (critério de coesão).",
+        "C": "Dividir em parágrafos é desejável; o monobloco é que é negativo.",
+        "D": "O título não é avaliado.",
+        "E": "A linguagem impessoal atende à objetividade esperada."
+      }
+    }
+  ]
+}

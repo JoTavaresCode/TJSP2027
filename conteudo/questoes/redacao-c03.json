@@ -1,0 +1,329 @@
+{
+  "disciplina": "redacao",
+  "questoes": [
+    {
+      "id": "Q-RED-0033", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Pergunta-problema", "dificuldade": 1,
+      "textoBase": "TXT-RED-P2-FRASE",
+      "enunciado": "Para o tema “Os desafios para combater o isolamento social de idosos no Brasil”, a pergunta-problema mais adequada é:",
+      "alternativas": {
+        "A": "O que é isolamento social?",
+        "B": "Quantos idosos existem no Brasil?",
+        "C": "Quais são as vantagens da velhice?",
+        "D": "Como era a vida dos idosos antigamente?",
+        "E": "O que dificulta combater o isolamento social de idosos no Brasil?"
+      },
+      "correta": "E",
+      "justificativa": "A pergunta nasce do enfoque (“desafios para combater” → “o que dificulta combater”) e mantém núcleo e delimitador.",
+      "porQueErradas": {
+        "A": "Pede apenas uma definição, sem o enfoque “desafios”.",
+        "B": "Pede um dado, não problematiza.",
+        "C": "Muda o núcleo e o enfoque.",
+        "D": "Muda o recorte temporal e o enfoque."
+      }
+    },
+    {
+      "id": "Q-RED-0034", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02", "RED-T03"],
+      "assunto": "Redação", "subassunto": "Problematizar × descrever", "dificuldade": 2,
+      "enunciado": "Assinale a frase que problematiza o tema do isolamento de idosos, em vez de apenas descrevê-lo.",
+      "alternativas": {
+        "A": "Embora existam centros de convivência, a distância e a falta de acessibilidade impedem que muitos idosos os frequentem.",
+        "B": "Existem muitos idosos no Brasil.",
+        "C": "A velhice é uma fase da vida.",
+        "D": "Muitos idosos moram em cidades.",
+        "E": "Os idosos merecem respeito."
+      },
+      "correta": "A",
+      "justificativa": "A frase relaciona um recurso existente com o obstáculo que impede seu uso, mostrando um desafio.",
+      "porQueErradas": {
+        "B": "Apenas descreve uma situação.",
+        "C": "Constatação óbvia, sem relação com o tema.",
+        "D": "Apenas descreve.",
+        "E": "Afirmação genérica, que não problematiza o isolamento."
+      }
+    },
+    {
+      "id": "Q-RED-0035", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Leitura da coletânea", "dificuldade": 1,
+      "textoBase": "TXT-RED-P2-T2",
+      "enunciado": "No depoimento do Sr. Osvaldo (Texto II da Proposta 2), a distância do centro de convivência e as calçadas esburacadas são apresentadas como",
+      "alternativas": {
+        "A": "consequências do isolamento.",
+        "B": "vantagens da vida na cidade.",
+        "C": "obstáculos que dificultam o contato social do idoso.",
+        "D": "soluções para o isolamento.",
+        "E": "informações sem relação com o tema."
+      },
+      "correta": "C",
+      "justificativa": "O depoimento mostra que esses fatores dificultam que ele chegue ao centro de convivência: são obstáculos (desafios).",
+      "porQueErradas": {
+        "A": "Não são efeitos do isolamento, mas fatores que contribuem para ele.",
+        "B": "São apresentados como problemas.",
+        "D": "São obstáculos, não soluções.",
+        "E": "Relacionam-se diretamente com o tema."
+      }
+    },
+    {
+      "id": "Q-RED-0036", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Consequências", "dificuldade": 1,
+      "textoBase": "TXT-RED-P2-T1",
+      "enunciado": "Segundo o Texto I da Proposta 2, o isolamento prolongado costuma estar associado a",
+      "alternativas": {
+        "A": "aumento da renda.",
+        "B": "tristeza, perda de autonomia e piora da saúde.",
+        "C": "melhora da mobilidade.",
+        "D": "maior uso de tecnologia.",
+        "E": "redução do número de idosos."
+      },
+      "correta": "B",
+      "justificativa": "O texto afirma que o isolamento prolongado costuma estar associado a tristeza, perda de autonomia e piora da saúde.",
+      "porQueErradas": {
+        "A": "Não há menção a renda.",
+        "C": "Não há menção a melhora da mobilidade.",
+        "D": "O uso de tecnologia é tema do Texto III, e não consequência apontada no Texto I.",
+        "E": "O texto diz que a população está envelhecendo."
+      }
+    },
+    {
+      "id": "Q-RED-0037", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Leitura da coletânea", "dificuldade": 2,
+      "textoBase": "TXT-RED-P2-T3",
+      "enunciado": "O Texto III da Proposta 2 revela, como desafio,",
+      "alternativas": {
+        "A": "o fato de os idosos não terem família.",
+        "B": "o excesso de centros de convivência.",
+        "C": "a recusa dos netos em fazer chamadas de vídeo.",
+        "D": "o fato de que a tecnologia, que poderia aproximar, também pode afastar o idoso, por causa de golpes e falta de orientação.",
+        "E": "a proibição do uso de celulares por idosos."
+      },
+      "correta": "D",
+      "justificativa": "O texto afirma que, para muitos idosos, o celular é “mais uma barreira do que uma ponte”, por aplicativos confusos, golpes e falta de quem ensine.",
+      "porQueErradas": {
+        "A": "O texto menciona avós e netos; não diz que os idosos não têm família.",
+        "B": "O texto não trata de centros de convivência.",
+        "C": "Não há menção a recusa dos netos.",
+        "E": "Não há menção a proibição."
+      }
+    },
+    {
+      "id": "Q-RED-0038", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Perguntas de investigação", "dificuldade": 2,
+      "enunciado": "Em um tema com o enfoque “Os desafios para…”, a pergunta de investigação mais importante para construir os argumentos é:",
+      "alternativas": {
+        "A": "Desde quando o problema existe?",
+        "B": "Qual é a definição do problema?",
+        "C": "Em quais países o problema existe?",
+        "D": "Quem inventou a expressão?",
+        "E": "O que impede a solução do problema?"
+      },
+      "correta": "E",
+      "justificativa": "Desafios são obstáculos à solução; por isso, a pergunta central é o que impede a solução.",
+      "porQueErradas": {
+        "A": "Pode contextualizar, mas não responde ao enfoque.",
+        "B": "Definição é útil, mas não é o foco.",
+        "C": "Pode desviar do delimitador (Brasil).",
+        "D": "Não tem relação com o enfoque."
+      }
+    },
+    {
+      "id": "Q-RED-0039", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02", "RED-T03"],
+      "assunto": "Redação", "subassunto": "Papel da coletânea", "dificuldade": 1,
+      "enunciado": "Em relação à identificação do problema, a coletânea de textos de apoio",
+      "alternativas": {
+        "A": "traz a tese pronta, que deve ser copiada na introdução.",
+        "B": "oferece pistas e informações, cabendo ao candidato relacioná-las e construir sua tese.",
+        "C": "deve ser ignorada, pois atrapalha a criatividade.",
+        "D": "deve ser resumida integralmente no desenvolvimento.",
+        "E": "substitui a frase temática."
+      },
+      "correta": "B",
+      "justificativa": "Os textos auxiliares servem como referencial para ampliar os argumentos do próprio candidato (Cap. XI, 7).",
+      "porQueErradas": {
+        "A": "A tese é do candidato; copiar a coletânea é penalizado.",
+        "C": "A coletânea ajuda a compreender o tema e o problema.",
+        "D": "Predominância de paráfrase da coletânea reduz drasticamente a nota.",
+        "E": "O tema é definido pela frase temática."
+      }
+    },
+    {
+      "id": "Q-RED-0040", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"],
+      "assunto": "Redação", "subassunto": "Pergunta-problema", "dificuldade": 1,
+      "enunciado": "Para o tema “Caminhos para ampliar o acesso à leitura no Brasil”, a pergunta-problema adequada é:",
+      "alternativas": {
+        "A": "Por que a leitura é chata?",
+        "B": "Quais livros são mais vendidos no mundo?",
+        "C": "Como ampliar o acesso à leitura no Brasil?",
+        "D": "O que é literatura?",
+        "E": "Quem escreveu o primeiro livro brasileiro?"
+      },
+      "correta": "C",
+      "justificativa": "“Caminhos para” pede formas de alcançar algo; a pergunta mantém núcleo (acesso à leitura) e delimitador (Brasil).",
+      "porQueErradas": {
+        "A": "Parte de um julgamento e muda o enfoque.",
+        "B": "Muda o delimitador e o enfoque.",
+        "D": "Pede definição, sem o enfoque.",
+        "E": "Pergunta histórica, fora do enfoque."
+      }
+    },
+    {
+      "id": "Q-RED-0041", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Seleção de desafios", "dificuldade": 2,
+      "enunciado": "Ao planejar a redação, um candidato listou sete desafios diferentes para o tema e pretende citar todos, cada um em uma frase. A melhor orientação é",
+      "alternativas": {
+        "A": "escolher poucos desafios (por exemplo, dois) e desenvolver cada um com explicação e exemplo.",
+        "B": "citar todos, porque a quantidade de ideias aumenta a nota.",
+        "C": "citar todos no título.",
+        "D": "escrever um parágrafo por desafio, ainda que com uma frase cada.",
+        "E": "não citar nenhum desafio, para evitar erros."
+      },
+      "correta": "A",
+      "justificativa": "O edital considera negativa a falta de desenvolvimento dos argumentos e a predominância de parágrafos muito curtos, de um só período (Cap. XI, 7.1, “b” e “d”).",
+      "porQueErradas": {
+        "B": "Argumentos apenas citados, sem desenvolvimento, são aspecto negativo.",
+        "C": "O título não é avaliado.",
+        "D": "Parágrafos de um só período são aspecto negativo no critério coesão.",
+        "E": "Sem discutir os desafios, o texto não atende ao enfoque do tema."
+      }
+    },
+    {
+      "id": "Q-RED-0042", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T03"],
+      "assunto": "Redação", "subassunto": "Constatação óbvia", "dificuldade": 2,
+      "enunciado": "A frase “O isolamento é ruim para os idosos”, usada como centro da discussão, é inadequada porque",
+      "alternativas": {
+        "A": "está em 1ª pessoa do singular.",
+        "B": "contém erro gramatical.",
+        "C": "foge completamente ao tema.",
+        "D": "é uma constatação que não precisa de argumentos e não problematiza o tema.",
+        "E": "é longa demais."
+      },
+      "correta": "D",
+      "justificativa": "A frase afirma algo que ninguém discute; não mostra o que dificulta combater o isolamento, que é o foco do tema.",
+      "porQueErradas": {
+        "A": "Não há 1ª pessoa na frase.",
+        "B": "A frase está gramaticalmente correta.",
+        "C": "A frase trata do assunto do tema; o problema é ser óbvia e não problematizar.",
+        "E": "A frase é curta; o problema é de conteúdo."
+      }
+    },
+    {
+      "id": "Q-RED-0043", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Pergunta-problema", "dificuldade": 1,
+      "enunciado": "Para o tema “A persistência do trabalho infantil no Brasil”, a pergunta-problema adequada é:",
+      "alternativas": {
+        "A": "O que é trabalho?",
+        "B": "Quais profissões as crianças querem ter?",
+        "C": "Como as crianças brincavam antigamente?",
+        "D": "Por que o trabalho infantil continua existindo no Brasil?",
+        "E": "Quantas crianças existem no mundo?"
+      },
+      "correta": "D",
+      "justificativa": "“Persistência” pede o motivo de o problema continuar existindo.",
+      "porQueErradas": {
+        "A": "Pede definição genérica.",
+        "B": "Muda o núcleo do tema.",
+        "C": "Muda o núcleo e o recorte temporal.",
+        "E": "Muda o delimitador e não problematiza."
+      }
+    },
+    {
+      "id": "Q-RED-0044", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Causa × consequência", "dificuldade": 1,
+      "enunciado": "No tema do isolamento de idosos, o fato de os filhos morarem longe é, em relação ao isolamento,",
+      "alternativas": {
+        "A": "uma consequência.",
+        "B": "uma causa.",
+        "C": "uma solução.",
+        "D": "um fato sem relação.",
+        "E": "o próprio tema."
+      },
+      "correta": "B",
+      "justificativa": "A distância dos filhos contribui para que o idoso fique isolado: é uma causa.",
+      "porQueErradas": {
+        "A": "Consequência seria um efeito do isolamento (como a tristeza).",
+        "C": "Não resolve o problema.",
+        "D": "Relaciona-se diretamente com o isolamento.",
+        "E": "É um aspecto do tema, não o tema inteiro."
+      }
+    },
+    {
+      "id": "Q-RED-0045", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02", "RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Problematizar × descrever", "dificuldade": 2,
+      "enunciado": "Para o tema “Os desafios para reduzir o desperdício de alimentos no Brasil”, a frase que melhor problematiza é:",
+      "alternativas": {
+        "A": "O Brasil produz muitos alimentos.",
+        "B": "Alimentos são importantes.",
+        "C": "Existem feiras em todo o país.",
+        "D": "O desperdício é ruim.",
+        "E": "Embora muitas sobras ainda estejam próprias para consumo, a falta de estrutura para recolhê-las faz com que sejam descartadas."
+      },
+      "correta": "E",
+      "justificativa": "A frase relaciona dois fatos por contraste e consequência, revelando um obstáculo à redução do desperdício.",
+      "porQueErradas": {
+        "A": "Apenas descreve.",
+        "B": "Constatação genérica.",
+        "C": "Apenas descreve.",
+        "D": "Constatação óbvia."
+      }
+    },
+    {
+      "id": "Q-RED-0046", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T02"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Pergunta-problema", "dificuldade": 1,
+      "enunciado": "Para o tema “Os impactos da automação no mercado de trabalho brasileiro”, a pergunta-problema adequada é:",
+      "alternativas": {
+        "A": "Quais as consequências da automação para o mercado de trabalho no Brasil?",
+        "B": "O que é um robô?",
+        "C": "Como surgiram os computadores?",
+        "D": "Quais empresas são as maiores do mundo?",
+        "E": "Por que as pessoas gostam de tecnologia?"
+      },
+      "correta": "A",
+      "justificativa": "“Impactos” pede consequências; a pergunta mantém núcleo, recorte e delimitador.",
+      "porQueErradas": {
+        "B": "Pede definição, fora do enfoque.",
+        "C": "Pergunta histórica, fora do enfoque.",
+        "D": "Muda o tema.",
+        "E": "Muda o núcleo e o enfoque."
+      }
+    },
+    {
+      "id": "Q-RED-0047", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Problematizar × descrever", "dificuldade": 1,
+      "enunciado": "Entre as frases abaixo, a que apenas DESCREVE uma situação, sem problematizá-la, é:",
+      "alternativas": {
+        "A": "A falta de acessibilidade impede que muitos idosos frequentem espaços de convivência.",
+        "B": "A exclusão digital agrava o isolamento de idosos que vivem longe da família.",
+        "C": "Há muitos idosos que moram sozinhos.",
+        "D": "Embora a tecnologia possa aproximar, o medo de golpes afasta muitos idosos dos celulares.",
+        "E": "Cidades pensadas para carros dificultam a circulação de pedestres idosos."
+      },
+      "correta": "C",
+      "justificativa": "A frase apenas informa um fato, sem relação de causa, consequência ou obstáculo.",
+      "porQueErradas": {
+        "A": "Estabelece relação de obstáculo.",
+        "B": "Estabelece relação de consequência.",
+        "D": "Estabelece contraste e obstáculo.",
+        "E": "Estabelece relação de causa e obstáculo."
+      }
+    },
+    {
+      "id": "Q-RED-0048", "categoria": "autoral", "capitulo": "RED-C03", "topicosEdital": ["RED-T03"], "avaliacaoFinal": true,
+      "assunto": "Redação", "subassunto": "Relação com o edital", "dificuldade": 2,
+      "enunciado": "Um problema mal identificado costuma gerar, na redação, dois aspectos que o edital considera negativos no critério estrutura e coerência:",
+      "alternativas": {
+        "A": "uso de conectivos e divisão em parágrafos.",
+        "B": "falta de posicionamento e falta de desenvolvimento dos argumentos.",
+        "C": "uso de título e de letra cursiva.",
+        "D": "excesso de linhas e caneta preta.",
+        "E": "uso de linguagem impessoal e de repertório pertinente."
+      },
+      "correta": "B",
+      "justificativa": "Cap. XI, 7.1, “b”: são aspectos negativos, entre outros, a falta de posicionamento e a falta de desenvolvimento dos argumentos.",
+      "porQueErradas": {
+        "A": "São aspectos positivos (coesão).",
+        "C": "O título não é avaliado; a letra só prejudica se ilegível.",
+        "D": "A caneta preta é a orientada pelo edital; não há penalização por texto longo dentro do espaço.",
+        "E": "São aspectos positivos."
+      }
+    }
+  ]
+}
